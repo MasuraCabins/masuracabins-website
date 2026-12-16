@@ -14,7 +14,12 @@
   </picture>
 </div>
 
-<section class="wrap section">
+<section class="wrap section split" style="align-items:flex-start">
+  <h2 class="txt" style="flex:1 1 320px">{{ c.lage.titel }}</h2>
+  <p class="muted" style="flex:1 1 520px">{{ c.lage.text }}</p>
+</section>
+
+<section class="wrap section" style="padding-top:0">
   <div class="grid3 highlights">
     {% for h in c.highlights %}
     <figure>
@@ -23,11 +28,6 @@
     </figure>
     {% endfor %}
   </div>
-</section>
-
-<section class="wrap section split" style="align-items:flex-start;padding-top:0">
-  <h2 class="txt" style="flex:1 1 320px">{{ c.lage.titel }}</h2>
-  <p class="muted" style="flex:1 1 520px">{{ c.lage.text }}</p>
 </section>
 
 <section class="soft">
