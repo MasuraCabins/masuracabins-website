@@ -28,6 +28,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("tel", (s) => String(s || "").replace(/[^\d+]/g, ""));
   eleventyConfig.addFilter("wa", (s) => String(s || "").replace(/[^\d]/g, ""));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
+  eleventyConfig.addGlobalData("buildVersion", () => Date.now().toString(36));
 
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
