@@ -71,16 +71,18 @@ schritte:
   liste:
     - titel: Buche deine Auszeit.
       text: Suche dir deine Cabin und deine Reisezeit aus. Du bist nur ein paar Klicks entfernt ;)
-      bild: /assets/img/schritt-buchen.jpg
-      bild_motiv: Gedeckter Tisch in der Cabin mit Blick über das Nebelmeer
     - titel: Wir machen den Rest.
       text: Wir melden uns mit allem, was du wissen musst für deine Verschnaufpause bei uns.
-      bild: /assets/img/schritt-kaffee.jpg
-      bild_motiv: Moccamaster-Kaffeemaschine und Leseecke in der Cabin
     - titel: Ankommen und Füße hoch.
       text: Mach’s dir gemütlich oder verbringe Zeit in der Natur. Wir haben alles, was du brauchst, und nichts, was du nicht brauchst.
-      bild: /assets/img/schritt-ankommen.jpg
-      bild_motiv: Gast mit Tasse und Decke im Panoramafenster einer Cabin
+
+lifestyle:
+  kicker: Erlebe den Cabin Lifestyle
+  titel: Ankommen und wohlfühlen.
+  button: Preise und Verfügbarkeiten
+  bild: /assets/img/lifestyle.jpg
+  bild_klein: /assets/img/lifestyle-mobil.jpg
+  alt: Moccamaster-Kaffeemaschine vor dem Bücherregal in einer Masura Cabin
 
 saison:
   titel_sommer: Den Sommer im Brandnertal erleben

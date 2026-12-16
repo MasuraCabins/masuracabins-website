@@ -80,16 +80,23 @@
 
 <section class="wrap section">
   <h2 style="margin-bottom:40px">{{ s.schritte.titel }}</h2>
-  <ol class="grid3" style="list-style:none;margin:0;padding:0">
+  <ol class="grid3 steps" style="list-style:none;margin:0;padding:0">
     {% for x in s.schritte.liste %}
-    <li class="card">
-      {% if x.bild %}<img src="{{ x.bild }}" alt="{{ x.bild_motiv }}" loading="lazy">{% else %}<div class="ph">{{ x.bild_motiv }}</div>{% endif %}
-      <span class="num">0{{ loop.index }}</span>
-      <strong>{{ x.titel }}</strong>
-      <span class="t">{{ x.text }}</span>
-    </li>
+    <li><h3>{{ x.titel }}</h3><p class="muted">{{ x.text }}</p></li>
     {% endfor %}
   </ol>
+</section>
+
+<section class="banner">
+  <picture>
+    <source media="(max-width: 800px)" srcset="{{ s.lifestyle.bild_klein }}">
+    <img src="{{ s.lifestyle.bild }}" alt="{{ s.lifestyle.alt }}" loading="lazy">
+  </picture>
+  <div class="in">
+    <p class="kicker">{{ s.lifestyle.kicker }}</p>
+    <h2>{{ s.lifestyle.titel }}</h2>
+    <a class="btn btn-light" href="/buchen/#preise">{{ s.lifestyle.button }}</a>
+  </div>
 </section>
 
 <section class="soft">

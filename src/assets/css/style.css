@@ -213,3 +213,7 @@ html[data-season=winter] .only-sommer,html[data-season=sommer] .only-winter{disp
 .eb-widget *{font-family:"Jost",system-ui,sans-serif!important;border-radius:0!important}
 .eb-widget a.btn,.eb-widget .btn,.eb-widget button{background:#1C1C1C!important;color:#fff!important;border-color:#1C1C1C!important}
 .eb-widget .eb-cicolors,.eb-widget .EBcicolors{background-color:#1C1C1C!important;color:#fff!important;border-color:#1C1C1C!important}
+.banner .kicker{font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;margin:0}
+.steps h3{margin:0 0 12px}
+.steps p{margin:0;line-height:1.7}
+.banner.wide{min-height:clamp(420px,38vw,600px)}

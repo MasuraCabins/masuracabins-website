@@ -248,12 +248,28 @@ content:
               - name: text
                 label: Text
                 type: text
-              - name: bild
-                label: Bild
-                type: image
-              - name: bild_motiv
-                label: Bildbeschreibung
-                type: string
+      - name: lifestyle
+        label: Lifestyle
+        type: object
+        fields:
+          - name: kicker
+            label: Kicker
+            type: string
+          - name: titel
+            label: Titel
+            type: string
+          - name: button
+            label: Button
+            type: string
+          - name: bild
+            label: Bild
+            type: image
+          - name: bild_klein
+            label: Bild klein
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
       - name: saison
         label: Saison
         type: object
