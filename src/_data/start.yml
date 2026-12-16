@@ -30,6 +30,7 @@ willkommen:
     Ob romantische Auszeit zu zweit, aktiver Bergurlaub oder entspannter Familienurlaub – die Masura Cabins verbinden Komfort, Natur und Privatsphäre zu einem besonderen Urlaubserlebnis in den Bergen.
   button: Ich will mehr wissen!
   bild: /assets/img/willkommen.jpg
+  bild_klein: /assets/img/willkommen-1200.jpg
   alt: Terrasse einer Cabin mit Blick über das Tal und die Berge
 
 hideaway:
@@ -70,16 +71,16 @@ schritte:
   liste:
     - titel: Buche deine Auszeit.
       text: Suche dir deine Cabin und deine Reisezeit aus. Du bist nur ein paar Klicks entfernt ;)
-      bild: ""
-      bild_motiv: Buchung am Handy
+      bild: /assets/img/schritt-buchen.jpg
+      bild_motiv: Gedeckter Tisch in der Cabin mit Blick über das Nebelmeer
     - titel: Wir machen den Rest.
       text: Wir melden uns mit allem, was du wissen musst für deine Verschnaufpause bei uns.
-      bild: ""
-      bild_motiv: Ankunft an der Cabin
+      bild: /assets/img/schritt-kaffee.jpg
+      bild_motiv: Moccamaster-Kaffeemaschine und Leseecke in der Cabin
     - titel: Ankommen und Füße hoch.
       text: Mach’s dir gemütlich oder verbringe Zeit in der Natur. Wir haben alles, was du brauchst, und nichts, was du nicht brauchst.
-      bild: ""
-      bild_motiv: Füße hoch am Fenster
+      bild: /assets/img/schritt-ankommen.jpg
+      bild_motiv: Gast mit Tasse und Decke im Panoramafenster einer Cabin
 
 saison:
   titel_sommer: Den Sommer im Brandnertal erleben

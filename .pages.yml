@@ -147,6 +147,9 @@ content:
           - name: bild
             label: Bild
             type: image
+          - name: bild_klein
+            label: Bild klein
+            type: image
           - name: alt
             label: Bildbeschreibung
             type: string
@@ -366,6 +369,15 @@ content:
               - name: text
                 label: Text
                 type: text
+          - name: foto
+            label: Foto
+            type: string
+          - name: foto_klein
+            label: Foto klein
+            type: string
+          - name: foto_alt
+            label: Foto alt
+            type: string
           - name: plan_hinweis
             label: Plan hinweis
             type: text

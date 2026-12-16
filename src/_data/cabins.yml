@@ -24,6 +24,9 @@ ausblicke:
       text: In der goldenen Mitte, mit dem „Mehrblick-Faktor“. Nur hier sind Hunde erlaubt, Mondspitze und Valbona bleiben hundefrei.
     - name: Valbona
       text: Für alle, die Natur gern ganz nah haben – das Panoramafenster schaut direkt in den Wald.
+  foto: /assets/img/lage-cabins.jpg
+  foto_klein: /assets/img/lage-cabins-1200.jpg
+  foto_alt: Die drei Masura Cabins am Hang mit Blick auf die Berge des Brandnertals
   plan_hinweis: Alle Cabins blicken mit Terrasse und Panoramafenster nach Osten ins Tal. Die goldenen Fächer zeigen das zweite Fenster – Mondspitze ins Brandnertal, Zwölfer nach Süden, Valbona in den Wald. Pfote = Zwölfer, die Cabin für Gäste mit Hund.
 
 ausstattung:
@@ -42,14 +45,14 @@ ausstattung:
     - titel: Rundherum
       text: Abschließbarer Ski- und Bike-Raum, Schischuhtrockner, Parkplatz, Wallbox, gemeinschaftlicher Grillplatz und Spielhaus.
   bilder:
-    - bild: ""
-      motiv: Küche mit Holz
-    - bild: ""
-      motiv: Doppelbett in der Galerie
-    - bild: ""
-      motiv: Bad mit Regendusche
-    - bild: ""
-      motiv: Kaffee am Sitzfenster
+    - bild: /assets/img/kueche.jpg
+      motiv: Küchenzeile mit Geschirrspüler und 4-Platten-Herd
+    - bild: /assets/img/bett.jpg
+      motiv: Doppelbett in der Galerie unter dem Holzdach
+    - bild: /assets/img/regendusche.jpg
+      motiv: Regendusche im Badezimmer
+    - bild: /assets/img/sitzfenster.jpg
+      motiv: Sofa, Bücherregal und Panoramasitzfenster
 
 gut_zu_wissen:
   titel: Gut zu wissen

@@ -28,9 +28,8 @@
         {% for x in c.ausblicke.cabins %}<div><dt>{{ x.name }}</dt><dd>{{ x.text }}</dd></div>{% endfor %}
       </dl>
     </div>
-    <figure class="plan media" style="flex:1 1 520px">
-      {% include "lageplan.svg" %}
-      <figcaption>{{ c.ausblicke.plan_hinweis }}</figcaption>
+    <figure class="media" style="flex:1 1 520px;margin:0">
+      <picture><source media="(max-width: 800px)" srcset="{{ c.ausblicke.foto_klein }}"><img class="lage-foto" src="{{ c.ausblicke.foto }}" alt="{{ c.ausblicke.foto_alt }}" loading="lazy" width="1600" height="1067"></picture>
     </figure>
   </div>
 </section>
