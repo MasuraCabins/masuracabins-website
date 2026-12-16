@@ -1,0 +1,11 @@
+---js
+{ permalink: "/robots.txt", eleventyExcludeFromCollections: true }
+---
+{% if env.test %}User-agent: *
+Disallow: /
+{% else %}User-agent: *
+Allow: /
+Disallow: /test/
+
+Sitemap: {{ site.url }}/sitemap.xml
+{% endif %}

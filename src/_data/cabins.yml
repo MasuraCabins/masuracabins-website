@@ -1,0 +1,57 @@
+seo:
+  titel: Die Cabins – Ausstattung und Lage | Masura Cabins Bürserberg
+  beschreibung: "Mondspitze, Zwölfer und Valbona: drei gleich ausgestattete Holz-Ferienhäuser mit 45 m², 2 Schlafzimmern und Panoramafenster. Hunde nur im Zwölfer."
+
+kopf:
+  kicker: Bürserberg im Brandnertal
+  titel: Die Masura Cabins
+  fakten: 2 Schlafzimmer · 1 Bad · 45 m² · 2–4 Gäste
+  bild: /assets/img/cabins-reihe.jpg
+  bild_klein: /assets/img/cabins-reihe-1200.jpg
+  alt: Die drei Masura Cabins in einer Reihe am Hang mit Bergpanorama
+
+lage:
+  titel: Eingebettet in traumhafter Bergwelt
+  text: Die Masura Cabins sind drei moderne Ferienhäuser in Bürserberg und der ideale Ausgangspunkt für Wanderungen, Skiurlaub und Mountainbike-Abenteuer direkt vor der Tür. Genieße die Ruhe der Berge, den einzigartigen Ausblick und die Nähe zu den schönsten Natur- und Freizeitangeboten Vorarlbergs.
+
+ausblicke:
+  titel: Drei Cabins, drei Ausblicke
+  intro: "Alle Cabins haben Terrasse und Panoramafenster Richtung Tal mit Morgensonne. Den Unterschied macht das zweite Fenster:"
+  cabins:
+    - name: Mondspitze
+      text: Die südlichste Cabin, mit riesigem Panoramafenster ins Brandnertal – fast wie ein lebendes Gemälde.
+    - name: Zwölfer
+      text: In der goldenen Mitte, mit dem „Mehrblick-Faktor“. Nur hier sind Hunde erlaubt, Mondspitze und Valbona bleiben hundefrei.
+    - name: Valbona
+      text: Für alle, die Natur gern ganz nah haben – das Panoramafenster schaut direkt in den Wald.
+  plan_hinweis: Alle Cabins blicken mit Terrasse und Panoramafenster nach Osten ins Tal. Die goldenen Fächer zeigen das zweite Fenster – Mondspitze ins Brandnertal, Zwölfer nach Süden, Valbona in den Wald. Pfote = Zwölfer, die Cabin für Gäste mit Hund.
+
+ausstattung:
+  titel: Das findest du in deiner Cabin
+  liste:
+    - titel: Küche
+      text: Geschirrspüler, 4-Platten-Herd, Mikrowelle, Wasserkocher, Geschirr und Kochutensilien. Salz, Pfeffer, Essig, Öl und Spülmittel sind da.
+    - titel: Kaffee
+      text: Moccamaster Filterkaffeemaschine, Bialetti Espressokocher und Bodum French Press.
+    - titel: Badezimmer
+      text: WC und Dusche mit Regenbrause.
+    - titel: Wohnen
+      text: TV, Marshall Bluetooth-Box, Panoramasitzfenster und Balkon mit Gartenmöbeln und traumhafter Aussicht.
+    - titel: Schlafen
+      text: Doppelbett in der Galerie, Stockbett in eigenem Zimmer.
+    - titel: Rundherum
+      text: Abschließbarer Ski- und Bike-Raum, Schischuhtrockner, Parkplatz, Wallbox, gemeinschaftlicher Grillplatz und Spielhaus.
+  bilder:
+    - bild: ""
+      motiv: Küche mit Holz
+    - bild: ""
+      motiv: Doppelbett in der Galerie
+    - bild: ""
+      motiv: Bad mit Regendusche
+    - bild: ""
+      motiv: Kaffee am Sitzfenster
+
+gut_zu_wissen:
+  titel: Gut zu wissen
+  text: Kaffee gibt es aus Moccamaster, Bialetti oder French Press, keine Kapseln. Die erste Ration Kaffee schenken wir dir. Reisebett und Hochstuhl bekommst du kostenlos auf Anfrage.
+  button: Jetzt deine Cabin buchen!

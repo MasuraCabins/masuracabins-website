@@ -1,0 +1,104 @@
+seo:
+  titel: Infos zu Anreise, Check-in, Skifahren und Wandern – Masura Cabins
+  beschreibung: Anreise nach Bürserberg, Check-in, Urlaub mit Hund, Skifahren mit der neuen Loischkopfbahn, Wandertipps, Bus ohne Auto, Einkaufen, Restaurants und Stornobedingungen.
+
+titel: Gut zu wissen
+intro: Anreise, Check-in, Ausflüge und alles, was du vor deinem Urlaub wissen willst.
+
+# Jeder Abschnitt ist ein aufklappbarer Punkt. Text in Markdown: **fett**, - Aufzählung, [Link](https://…)
+abschnitte:
+  - id: anreise
+    titel: Lage und Anreise
+    offen: true
+    text: |
+      Die Masura Cabins liegen in Bürserberg im Brandnertal (Vorarlberg, Österreich) auf rund 800 m Seehöhe, 6 km von Bludenz. Adresse: Matin 33d, 6707 Bürserberg.
+
+      - **Mit dem Auto:** Aus Deutschland über die A14 bis zur Ausfahrt Brandnertal, von Osten durch den Arlbergtunnel bis Bludenz-Bürs, dann Richtung Brandnertal. Kostenlose Parkplätze vor dem Haupthaus oder oberhalb auf der kleinen Anhöhe (nur auf der asphaltierten Straße), von dort ca. 50 m Fußweg leicht bergauf. Den Schotterweg zu den Cabins bitte nicht hinauffahren.
+      - **Mit Bahn und Bus:** Zug bis Bludenz, weiter mit dem Bus 580 Richtung Brand bis zur Haltestelle „Museum Bürserberg“ und ca. 5 Minuten zu Fuß, oder mit dem Taxi.
+      - **Mit dem Flugzeug:** Altenrhein 80 km, Friedrichshafen 95 km, Innsbruck 135 km, Memmingen 136 km, Zürich 150 km, München 280 km.
+
+  - id: checkin
+    titel: Check-in und Check-out
+    text: |
+      Check-in ab 16 Uhr, Check-out bis 10 Uhr. Ein- und Auschecken funktioniert kontaktlos: Den Zugangscode schicken wir dir kurz vor der Anreise, den Schlüssel legst du bei der Abreise in die Schlüsselbox. Kommst du nach 18 Uhr an, gib uns bitte kurz Bescheid. Die Gästemeldung erledigst du bequem per Online-Check-in.
+
+  - id: hund
+    titel: Urlaub mit Hund
+    text: |
+      Hunde sind nur in der Cabin **Zwölfer** erlaubt, Mondspitze und Valbona bleiben hundefrei. Der Hund kostet 15 € pro Nacht, egal ob du direkt oder über ein Portal buchst.
+
+  - id: cabins
+    titel: In den Cabins
+    text: |
+      Jede der drei Cabins hat 45 m², zwei Schlafzimmer und Platz für bis zu 4 Personen – ideal für Paare, auch für kleine Familien.
+
+      - **Für Familien:** Reisebett und Hochstuhl kostenlos auf Anfrage
+      - **Draußen:** private Terrasse mit Panoramablick, gemeinsame Grillstelle am Plateau (Holz stellen wir auf Anfrage bereit), Kinderspielhaus
+      - **Sport:** abschließbarer Ski- und Bikeraum, im Winter beheizter Skischuhtrockner
+      - **E-Auto:** Wallbox am Parkplatz – bitte vorher melden, Bezahlung bar
+      - **Wasser:** aus dem Hahn fließt Bergquellwasser aus dem Rätikon – Wasserflaschen musst du keine mitbringen
+
+      [Die ganze Ausstattung ansehen](/cabins/)
+
+  - id: skifahren
+    titel: Skifahren
+    text: |
+      Zur Talstation der Einhornbahn I in Bürserberg sind es 750 m, rund 9 Minuten zu Fuß. Die Dorfbahn in Brand liegt 5,6 km entfernt.
+
+      **Neu: die Loischkopfbahn.** Seit der Wintersaison 2025/26 fährt auf der Tschengla die neue 10er-Gondel Loischkopfbahn. Sie ersetzt die frühere Einhornbahn II und die Loischbahn. Im Winter geht es damit bequem und warm auf den Berg, im Sommer ist sie mit eigenen Bikecabs das modernste Biketransportsystem Europas.
+
+      **Unser Tipp für Skitage:** Lass das Auto stehen und geh zu Fuß zur Einhornbahn I. Mit dem alten Sessellift, unserer „alten Dame“, fährst du ganz nostalgisch hinauf auf die Tschengla und steigst dort in die topmoderne Loischkopfbahn um. Zurück geht es bei ausreichend Schnee auf Ski bis zur Talstation der Einhornbahn I und von dort zu Fuß zur Cabin.
+
+  - id: wandern
+    titel: "Wandern: unsere Lieblingstouren"
+    text: |
+      Im Sommer startest du direkt bei der Cabin. Mit der Premium-Gästekarte fährst du zusätzlich gratis mit den Bergbahnen Brandnertal, der Lünerseebahn und der Muttersbergbahn.
+
+      - **Bergtouren und Hütten:** Mondspitze (Gipfeltour mit Weitblick übers Tal), Oberzalimhütte, Rund um den Lünersee, Sarotlahütte
+      - **Kleine Wanderungen:** Mottakopfweg (Panoramaweg), Alpe Rona (ca. 30 Min.), Furkla Alpe, Bürser Schlucht (ca. 2 Std.)
+
+      Unsere Touren findest du auch auf [komoot](https://www.komoot.com/de-de/user/5120324804562).
+
+  - id: ohne-auto
+    titel: Unterwegs ohne Auto
+    text: |
+      Mit der Gästekarte fährst du mit Bus und Bahn in ganz Vorarlberg gratis. Unsere Haltestelle „Museum Bürserberg“ liegt rund 5 Minuten zu Fuß von den Cabins.
+
+      - **Bus 580:** von Bludenz über Bürserberg nach Brand, im Sommer weiter bis zur Talstation der Lünerseebahn
+      - **Bus 581 (nur Sommer):** von Bürserberg hinauf auf die Tschengla, mit Anhänger für Bikes
+      - **Fahrpläne:** [vmobil.at](https://www.vmobil.at)
+      - **Taxi:** City Taxi Bludenz, +43 5552 62000
+
+  - id: einkaufen
+    titel: Einkaufen
+    text: |
+      Den nächsten Einkauf gibt es 200 m entfernt im Selbstbedienungs-Kühlschrank beim Bauern nebenan. Dort gibt es legefrische Bio-Eier, Fleisch und Käse, bezahlt wird bar. Der Dorfladen beim Gemeindeamt (950 m) hat ab 6 Uhr frische Brötchen (begrenzte Auswahl) und fast alles für den täglichen Bedarf, eine größere Auswahl hat der Bäcker Ruetz in Bürs. Für den Großeinkauf liegt der Zimbapark in Bürs 6 km entfernt, Aldi und Lidl findest du in Bürs und Bludenz.
+
+  - id: essen
+    titel: Essen gehen, Schwimmen und Wellness
+    text: |
+      - **Bürserberg:** Gasthaus Schäfle, Rufana Alp, Restaurant Unicorn, Restaurant Fuchsbau (Tschengla)
+      - **Brand:** Gufer 55, Brandner Hof, Hotel Valavier, Alpentenne, Heuboda
+      - **Bludenz:** Da Nello, Yaki, Koi Asia Kitchen
+
+      Im Sommer ist das Alvierbad in Brand mit der Gästekarte gratis. Für Regentage und den Winter: Val Blu in Bludenz (Erlebnisbad und Sauna, einmal pro Aufenthalt gratis), Hotel Valavier und Hotel Walliserhof in Brand, Amrai Suites in Schruns.
+
+  - id: storno
+    titel: Bezahlung, Endreinigung und Storno
+    text: |
+      Nach der Buchung ist eine Anzahlung innerhalb von 7 Tagen fällig; den Rest überweist du vorab oder zahlst bar vor Ort. Die Endreinigung wird pauschal berechnet und bei der Buchung ausgewiesen – bitte hinterlass die Cabin besenrein.
+
+      Stornieren kannst du per E-Mail an hello@masuracabins.at:
+
+      | Stornierung | Kosten |
+      |---|---|
+      | bis 3 Monate vor Anreise | kostenlos |
+      | bis 1 Monat vor Anreise | 40 % |
+      | bis 1 Woche vor Anreise | 70 % |
+      | in der letzten Woche | 90 % |
+      | ab 1 Tag vor Anreise oder bei Nichtanreise | 100 % |
+
+  - id: nachhaltigkeit
+    titel: Nachhaltigkeit
+    text: |
+      Die Cabins sind aus Holz und von regionalen Handwerkern gebaut. Geheizt wird mit Pellets, Strom liefert eine Photovoltaikanlage, bei Bedarf beziehen wir zusätzlich Ökostrom.

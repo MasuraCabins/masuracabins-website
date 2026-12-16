@@ -1,0 +1,31 @@
+seo:
+  titel: Preise und Buchen – Masura Cabins Bürserberg
+  beschreibung: Verfügbarkeit prüfen und direkt buchen. Direkt bei uns zahlst du nie mehr als auf Buchungsportalen. Bettwäsche, Handtücher, WLAN, Parkplatz und Premium Gästekarte ab 2 Nächten inklusive.
+
+titel: Buche deine Auszeit.
+intro: Wähle Cabin und Reisezeit, den Rest machen wir. Direkt bei uns zahlst du nie mehr als auf Buchungsportalen.
+fragen: "Fragen vorab?"
+
+direkt:
+  titel: Direkt bei uns
+  text: Direkt gebucht ist deine Auszeit am günstigsten, und den Restbetrag nach der Anzahlung kannst du gerne auch bar vor Ort bezahlen. Natürlich findest du uns auch auf Airbnb und Booking.com.
+
+enthalten:
+  titel: Im Preis enthalten
+  liste:
+    - Bettwäsche und Handtücher
+    - WLAN
+    - Parkplatz
+    - "[Premium Gästekarte](/gaestekarte/) ab 2 Nächten"
+
+zusaetzlich:
+  titel: Zusätzlich
+  liste:
+    - "Endreinigung: Pauschale, wird bei der Buchung ausgewiesen"
+    - "Gästetaxe: derzeit 3,60 € pro Person und Nacht, Änderungen vorbehalten"
+    - "Hund (nur Zwölfer): 15 € pro Nacht"
+    - "Strom an der Wallbox: bar vor Ort"
+
+bezahlen:
+  titel: Bezahlen und Storno
+  text: Nach der Buchung ist eine Anzahlung innerhalb von 7 Tagen fällig, den Rest überweist du vorab oder zahlst bar vor Ort. Stornieren kannst du per E-Mail an hello@masuracabins.at. Die Stornobedingungen findest du unter [Infos](/infos/#storno).

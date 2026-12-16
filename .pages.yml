@@ -1,0 +1,660 @@
+# Online-Editor (Pages CMS): automatisch erzeugt mit tools/make-pages-config.mjs
+media:
+  input: src/assets/img
+  output: /assets/img
+content:
+  - name: site
+    label: Grunddaten (Kontakt, Adresse, easybooking)
+    type: file
+    path: src/_data/site.yml
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: url
+        label: Adresse
+        type: string
+      - name: betreiber
+        label: Betreiber
+        type: string
+      - name: adresse
+        label: Adresse
+        type: object
+        fields:
+          - name: strasse
+            label: Strasse
+            type: string
+          - name: plz
+            label: Plz
+            type: string
+          - name: ort
+            label: Ort
+            type: string
+          - name: land
+            label: Land
+            type: string
+      - name: telefon
+        label: Telefon
+        type: string
+      - name: whatsapp
+        label: Whatsapp
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: instagram
+        label: Instagram
+        type: string
+      - name: komoot
+        label: Komoot
+        type: string
+      - name: route
+        label: Route
+        type: text
+      - name: easybooking
+        label: Easybooking
+        type: object
+        fields:
+          - name: customerId
+            label: CustomerId
+            type: number
+          - name: serialNo
+            label: SerialNo
+            type: string
+          - name: localeId
+            label: LocaleId
+            type: number
+          - name: buttonFarbe
+            label: ButtonFarbe
+            type: string
+          - name: schriftFarbe
+            label: SchriftFarbe
+            type: string
+      - name: newsletter
+        label: Newsletter
+        type: object
+        fields:
+          - name: formAction
+            label: FormAction
+            type: string
+  - name: start
+    label: Startseite
+    type: file
+    path: src/_data/start.yml
+    fields:
+      - name: seo
+        label: Google (Titel und Beschreibung)
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+      - name: hero
+        label: Hero
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: text
+          - name: untertitel
+            label: Unterzeile
+            type: string
+          - name: bild_sommer
+            label: Bild sommer
+            type: image
+          - name: bild_sommer_klein
+            label: Bild sommer klein
+            type: image
+          - name: alt_sommer
+            label: Alt sommer
+            type: string
+          - name: bild_winter
+            label: Bild winter
+            type: image
+          - name: bild_winter_klein
+            label: Bild winter klein
+            type: image
+          - name: alt_winter
+            label: Alt winter
+            type: string
+      - name: zahlen
+        label: Zahlen
+        type: object
+        list: true
+        fields:
+          - name: zahl
+            label: Zahl
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: willkommen
+        label: Willkommen
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button
+            label: Button
+            type: string
+          - name: bild
+            label: Bild
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
+      - name: hideaway
+        label: Hideaway
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: fakten
+            label: Eckdaten
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: link
+            label: Link-Text
+            type: string
+          - name: bild
+            label: Bild
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
+      - name: gaestekarte
+        label: Gaestekarte
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: top_sommer
+            label: Top sommer
+            type: string
+            list: true
+          - name: top_winter
+            label: Top winter
+            type: string
+            list: true
+          - name: link
+            label: Link-Text
+            type: string
+          - name: bild
+            label: Bild
+            type: image
+          - name: bild_motiv
+            label: Bildbeschreibung
+            type: string
+      - name: disconnect
+        label: Disconnect
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button
+            label: Button
+            type: string
+          - name: bild
+            label: Bild
+            type: image
+          - name: bild_klein
+            label: Bild klein
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
+      - name: schritte
+        label: Schritte
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: liste
+            label: Liste
+            type: object
+            list: true
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: bild
+                label: Bild
+                type: image
+              - name: bild_motiv
+                label: Bildbeschreibung
+                type: string
+      - name: saison
+        label: Saison
+        type: object
+        fields:
+          - name: titel_sommer
+            label: Titel sommer
+            type: string
+          - name: titel_winter
+            label: Titel winter
+            type: string
+          - name: komoot_button
+            label: Komoot button
+            type: string
+          - name: sommer
+            label: Sommer
+            type: object
+            list: true
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: bild
+                label: Bild
+                type: image
+              - name: bild_motiv
+                label: Bildbeschreibung
+                type: string
+          - name: winter
+            label: Winter
+            type: object
+            list: true
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: bild
+                label: Bild
+                type: image
+              - name: bild_motiv
+                label: Bildbeschreibung
+                type: string
+  - name: cabins
+    label: Die Cabins
+    type: file
+    path: src/_data/cabins.yml
+    fields:
+      - name: seo
+        label: Google (Titel und Beschreibung)
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+      - name: kopf
+        label: Kopf
+        type: object
+        fields:
+          - name: kicker
+            label: Kicker
+            type: string
+          - name: titel
+            label: Titel
+            type: string
+          - name: fakten
+            label: Eckdaten
+            type: string
+          - name: bild
+            label: Bild
+            type: image
+          - name: bild_klein
+            label: Bild klein
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
+      - name: lage
+        label: Lage
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: ausblicke
+        label: Ausblicke
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: intro
+            label: Einleitung
+            type: text
+          - name: cabins
+            label: Cabins
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: text
+                label: Text
+                type: text
+          - name: plan_hinweis
+            label: Plan hinweis
+            type: text
+      - name: ausstattung
+        label: Ausstattung
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: liste
+            label: Liste
+            type: object
+            list: true
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
+          - name: bilder
+            label: Bilder
+            type: object
+            list: true
+            fields:
+              - name: bild
+                label: Bild
+                type: image
+              - name: motiv
+                label: Bildbeschreibung
+                type: string
+      - name: gut_zu_wissen
+        label: Gut zu wissen
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button
+            label: Button
+            type: string
+  - name: buchen
+    label: Preise & Buchen
+    type: file
+    path: src/_data/buchen.yml
+    fields:
+      - name: seo
+        label: Google (Titel und Beschreibung)
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+      - name: titel
+        label: Titel
+        type: string
+      - name: intro
+        label: Einleitung
+        type: text
+      - name: fragen
+        label: Fragen
+        type: string
+      - name: direkt
+        label: Direkt
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: enthalten
+        label: Enthalten
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: liste
+            label: Liste
+            type: string
+            list: true
+      - name: zusaetzlich
+        label: Zusaetzlich
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: liste
+            label: Liste
+            type: string
+            list: true
+      - name: bezahlen
+        label: Bezahlen
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+  - name: gaestekarte
+    label: Premium Gästekarte
+    type: file
+    path: src/_data/gaestekarte.yml
+    fields:
+      - name: seo
+        label: Google (Titel und Beschreibung)
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+      - name: titel
+        label: Titel
+        type: string
+      - name: text
+        label: Text
+        type: text
+      - name: bild
+        label: Bild
+        type: image
+      - name: bild_motiv
+        label: Bildbeschreibung
+        type: string
+      - name: sommer
+        label: Sommer
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: liste
+            label: Liste
+            type: object
+            list: true
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
+          - name: hinweis
+            label: Hinweis
+            type: string
+      - name: winter
+        label: Winter
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: liste
+            label: Liste
+            type: object
+            list: true
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
+          - name: hinweis
+            label: Hinweis
+            type: text
+      - name: abschluss
+        label: Abschluss
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button
+            label: Button
+            type: string
+  - name: infos
+    label: Infos
+    type: file
+    path: src/_data/infos.yml
+    fields:
+      - name: seo
+        label: Google (Titel und Beschreibung)
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+      - name: titel
+        label: Titel
+        type: string
+      - name: intro
+        label: Einleitung
+        type: string
+      - name: abschnitte
+        label: Abschnitte
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Id
+            type: string
+          - name: titel
+            label: Titel
+            type: string
+          - name: offen
+            label: Beim Laden aufgeklappt
+            type: boolean
+          - name: text
+            label: Text
+            type: text
+  - name: kontakt
+    label: Kontakt und Über uns
+    type: file
+    path: src/_data/kontakt.yml
+    fields:
+      - name: seo
+        label: Google (Titel und Beschreibung)
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+      - name: titel
+        label: Titel
+        type: string
+      - name: intro
+        label: Einleitung
+        type: text
+      - name: gastgeber
+        label: Gastgeber
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: unterschrift
+            label: Unterschrift
+            type: string
+          - name: bild
+            label: Bild
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
+  - name: impressum
+    label: Impressum
+    type: file
+    path: src/_data/impressum.yml
+    fields:
+      - name: zusatz
+        label: Zusatz
+        type: string
+        list: true
+      - name: offen
+        label: Beim Laden aufgeklappt
+        type: string
+        list: true
+      - name: bildnachweis
+        label: Bildnachweis
+        type: image
+  - name: datenschutz
+    label: Datenschutz
+    type: file
+    path: src/_data/datenschutz.yml
+    fields:
+      - name: stand
+        label: Stand
+        type: string
+      - name: text
+        label: Text
+        type: text

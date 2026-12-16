@@ -1,0 +1,29 @@
+---js
+{ layout: "base.njk", permalink: "/infos/", eleventyComputed: { seo: (d) => d.infos.seo } }
+---
+{%- set i = infos -%}
+<section class="page-head" style="max-width:1000px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)">
+  <h1>{{ i.titel }}</h1>
+  <p class="muted">{{ i.intro }}</p>
+</section>
+<section class="infos">
+  <div class="list">
+    {% for a in i.abschnitte %}
+    <details class="acc" id="{{ a.id }}"{% if a.offen %} open{% endif %}>
+      <summary>{{ a.titel }}</summary>
+      <div class="body prose">
+        {{ a.text | md | safe }}
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+<script>
+/* Abschnitt aus dem Link (#storno …) automatisch aufklappen */
+(function(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;}})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{% for a in i.abschnitte %}{"@type":"Question","name":{{ a.titel | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ a.text | json | safe }}}}{% if not loop.last %},{% endif %}
+{% endfor %}]}
+</script>

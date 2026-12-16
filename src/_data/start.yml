@@ -1,0 +1,111 @@
+seo:
+  titel: Masura Cabins – Ferienhäuser mit Panorama in Bürserberg im Brandnertal
+  beschreibung: Drei moderne Holz-Ferienhäuser für 2–4 Gäste in Bürserberg im Brandnertal, Vorarlberg. Panoramablick, Wandern ab der Tür, Skilift zu Fuß, Premium Gästekarte inklusive.
+
+hero:
+  titel: "Abenteuer beginnen da,\nwo Pläne enden."
+  untertitel: Drei einzigartige Ferienhäuser mit dem schönsten Panorama im Brandnertal
+  bild_sommer: /assets/img/hero-sommer.jpg
+  bild_sommer_klein: /assets/img/hero-sommer-1200.jpg
+  alt_sommer: Masura Cabin am Hang mit Bergpanorama und Nebel im Tal
+  bild_winter: /assets/img/hero-winter.jpg
+  bild_winter_klein: /assets/img/hero-winter-1200.jpg
+  alt_winter: Die Masura Cabins im tief verschneiten Hang mit Bergpanorama
+
+zahlen:
+  - zahl: "3"
+    text: Cabins
+  - zahl: "100"
+    text: Panorama
+  - zahl: "0"
+    text: Stress
+  - zahl: ""
+    text: Tage frei vom Alltag.
+
+willkommen:
+  titel: Willkommen in den Masura Cabins
+  text: |
+    Wir schaffen dir mehr Raum – für Freizeit, entspannte Momente und das pure Hier-und-Jetzt. In Bürserberg im Brandnertal, mitten in Vorarlberg, erwarten dich unsere drei Masura Cabins – moderne Ferienhäuser aus Holz mit einem beeindruckenden Panoramablick auf die Berge.
+
+    Ob romantische Auszeit zu zweit, aktiver Bergurlaub oder entspannter Familienurlaub – die Masura Cabins verbinden Komfort, Natur und Privatsphäre zu einem besonderen Urlaubserlebnis in den Bergen.
+  button: Ich will mehr wissen!
+  bild: /assets/img/willkommen.jpg
+  alt: Terrasse einer Cabin mit Blick über das Tal und die Berge
+
+hideaway:
+  titel: Dein gemütliches Hideaway
+  fakten: 2 Schlafzimmer · 1 Bad · 45 m² · 2–4 Gäste
+  text: Die nachhaltig gebauten Chalets wurden von regionalen Handwerkern mit viel Liebe zum Detail geschaffen und bieten den perfekten Rückzugsort für alle, die Ruhe, Natur und Design schätzen. Mondspitze, Zwölfer und Valbona sind gleich ausgestattet – nur der Ausblick ist jedes Mal ein anderer.
+  link: Das findest du in deiner Cabin
+  bild: /assets/img/hideaway.jpg
+  alt: Wohnraum aus Holz mit Esstisch, Sofa und Sitzfenster
+
+gaestekarte:
+  titel: Premium Gästekarte
+  text: "**Bergbahnen inklusive:** Ab 2 Nächten erhältst du die Premium-Gästekarte des Brandnertals – damit fährst du als Fußgänger gratis mit den Bergbahnen, dazu kommen viele weitere kostenlose Leistungen und Vorteile während deines Aufenthalts."
+  top_sommer:
+    - Bergbahnen Brandnertal, Lünerseebahn und Muttersbergbahn als Fußgänger gratis
+    - Alvierbad in Brand mit freiem Eintritt
+    - Bus und Bahn in ganz Vorarlberg kostenlos
+  top_winter:
+    - Bergbahnen Brandnertal und Muttersbergbahn als Fußgänger gratis
+    - Skifahren am Schedlerhoflift, Rodelkarte und Rodelverleih gratis
+    - Bus und Bahn in ganz Vorarlberg kostenlos
+  link: Alle Leistungen der Premium Gästekarte
+  bild: ""
+  bild_motiv: Bergbahn oder Rodeln
+
+disconnect:
+  titel: Disconnect to Reconnect.
+  text: Suche dir dein Ferienhaus aus und schalte ab vom Alltag. Verbinde dich mit der Natur.
+  button: Buche deine Auszeit!
+  bild: /assets/img/disconnect.jpg
+  bild_klein: /assets/img/disconnect-1200.jpg
+  alt: Gast sitzt am Panoramafenster einer Cabin mit Blick auf die Berge
+
+schritte:
+  titel: How to get away!
+  liste:
+    - titel: Buche deine Auszeit.
+      text: Suche dir deine Cabin und deine Reisezeit aus. Du bist nur ein paar Klicks entfernt ;)
+      bild: ""
+      bild_motiv: Buchung am Handy
+    - titel: Wir machen den Rest.
+      text: Wir melden uns mit allem, was du wissen musst für deine Verschnaufpause bei uns.
+      bild: ""
+      bild_motiv: Ankunft an der Cabin
+    - titel: Ankommen und Füße hoch.
+      text: Mach’s dir gemütlich oder verbringe Zeit in der Natur. Wir haben alles, was du brauchst, und nichts, was du nicht brauchst.
+      bild: ""
+      bild_motiv: Füße hoch am Fenster
+
+saison:
+  titel_sommer: Den Sommer im Brandnertal erleben
+  titel_winter: Den Winter im Brandnertal erleben
+  komoot_button: Unsere Lieblingstouren auf komoot
+  sommer:
+    - titel: Wandern direkt ab der Cabin
+      text: Schuhe an und los – viele Wege starten vor der Tür.
+      bild: ""
+      bild_motiv: Wanderweg bei den Cabins
+    - titel: Natur und Bergtouren im Rätikon
+      text: Von gemütlichen Alpwanderungen bis zu Gipfel- und Hüttentouren.
+      bild: ""
+      bild_motiv: Bergtour im Rätikon
+    - titel: Biken und Bikepark
+      text: Singletrails und der Bikepark Brandnertal ganz in der Nähe.
+      bild: ""
+      bild_motiv: Mountainbike im Brandnertal
+  winter:
+    - titel: Schifahren vor der Haustüre
+      text: Zu Fuß zur Einhornbahn I, mit der „alten Dame“ auf die Tschengla und weiter mit der neuen Loischkopfbahn.
+      bild: ""
+      bild_motiv: Skifahren mit Ausblick
+    - titel: Natur abseits der Piste
+      text: Winterwandern, Rodeln und Langlaufen in ruhiger Bergwelt.
+      bild: ""
+      bild_motiv: Winterwandern oder Rodeln
+    - titel: Skitouren
+      text: Unverspurter Pulverschnee im Rätikon für alle, die gern selbst aufsteigen.
+      bild: ""
+      bild_motiv: Skitour im Pulverschnee

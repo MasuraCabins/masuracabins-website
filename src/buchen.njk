@@ -1,0 +1,29 @@
+---js
+{ layout: "base.njk", permalink: "/buchen/", eleventyComputed: { seo: (d) => d.buchen.seo } }
+---
+{%- set b = buchen -%}
+<section class="wrap page-head">
+  <h1>{{ b.titel }}</h1>
+  <p class="muted">{{ b.intro }}</p>
+</section>
+
+<section class="wrap">
+  <div class="booking-box">
+    <div class="bb-head">Verfügbarkeit und Buchung</div>
+    {% set modus = "iframe" %}{% include "easybooking.njk" %}
+  </div>
+  <p style="margin-top:16px" class="muted">{{ b.fragen }} <a href="https://wa.me/{{ site.whatsapp | wa }}" style="color:var(--ink);font-weight:500">WhatsApp schreiben</a> oder <a href="tel:{{ site.telefon | tel }}" style="color:var(--ink);font-weight:500">{{ site.telefon }}</a></p>
+</section>
+
+<section class="wrap section split" style="align-items:flex-start">
+  <h2 style="flex:1 1 320px">{{ b.direkt.titel }}</h2>
+  <p class="muted" style="flex:1 1 520px">{{ b.direkt.text }}</p>
+</section>
+
+<section class="soft">
+  <div class="wrap section cols3">
+    <div><h3>{{ b.enthalten.titel }}</h3><ul class="list-lines">{% for x in b.enthalten.liste %}<li>{{ x | mdi | safe }}</li>{% endfor %}</ul></div>
+    <div><h3>{{ b.zusaetzlich.titel }}</h3><ul class="list-lines">{% for x in b.zusaetzlich.liste %}<li>{{ x | mdi | safe }}</li>{% endfor %}</ul></div>
+    <div><h3>{{ b.bezahlen.titel }}</h3><div class="prose muted">{{ b.bezahlen.text | md | safe }}</div></div>
+  </div>
+</section>

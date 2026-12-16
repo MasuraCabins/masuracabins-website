@@ -1,0 +1,22 @@
+---js
+{ layout: "base.njk", permalink: "/impressum/", seo: { titel: "Impressum – Masura Cabins", beschreibung: "Impressum und Offenlegung der Masura Cabins, Kim und Philipp Kettner GesbR, Bürserberg." } }
+---
+<section class="wrap page-head legal">
+  <h1>Impressum</h1>
+  <p class="muted">Informationen nach § 5 E-Commerce-Gesetz und Offenlegung nach § 25 Mediengesetz</p>
+</section>
+<section class="wrap legal" style="padding-bottom:var(--gap)">
+  <h2>Betreiber</h2>
+  <p>{{ site.betreiber }} ({{ site.name }})<br>{{ site.adresse.strasse }}, {{ site.adresse.plz }} {{ site.adresse.ort }}, {{ site.adresse.land }}</p>
+  <p>Telefon: <a href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a><br>E-Mail: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <h2>Unternehmensgegenstand</h2>
+  <p>Vermietung von Ferienhäusern</p>
+  {% for z in impressum.zusatz %}<h2>{{ z.titel }}</h2><p>{{ z.text }}</p>{% endfor %}
+  {% if env.test and impressum.offen.length %}<p style="background:#FFF4D6;padding:12px 16px;color:#5A4A12;margin-top:32px">Vor dem Livegang ergänzen: {{ impressum.offen | join(", ") }}</p>{% endif %}
+  <h2>Grundlegende Richtung</h2>
+  <p>Information über die Ferienhäuser Masura Cabins in Bürserberg und Angebote in der Region.</p>
+  <h2>Haftung für Links</h2>
+  <p>Für Inhalte verlinkter fremder Websites sind ausschließlich deren Betreiber verantwortlich.</p>
+  <h2>Bildnachweis</h2>
+  <p>{{ impressum.bildnachweis }}</p>
+</section>

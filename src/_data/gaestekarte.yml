@@ -1,0 +1,43 @@
+seo:
+  titel: Premium Gästekarte Brandnertal inklusive – Masura Cabins
+  beschreibung: Ab 2 Nächten ist die Premium Gästekarte inklusive. Bergbahnen als Fußgänger gratis, Bus und Bahn in Vorarlberg kostenlos, dazu Alvierbad, Val Blu, Rodeln und mehr.
+
+titel: Premium Gästekarte
+text: "**Bergbahnen inklusive:** Ab 2 Nächten ist die Premium Gästekarte des Brandnertals bei uns im Preis enthalten, digital auf deinem Handy. Damit fährst du als Fußgänger gratis mit den Bergbahnen, und viele weitere Angebote der Region sind ohne Aufpreis dabei."
+bild: ""
+bild_motiv: Bergbahn mit Wanderern oder Rodeln
+
+sommer:
+  titel: Im Sommer (Mai bis Oktober)
+  liste:
+    - titel: Bergbahnen
+      text: Bergbahnen Brandnertal, Lünerseebahn und Muttersbergbahn als Fußgänger gratis
+    - titel: Alvierbad
+      text: Freier Eintritt ins Alvierbad in Brand
+    - titel: Val Blu
+      text: Einmal pro Aufenthalt gratis ins Val Blu in Bludenz
+    - titel: Bikepark Brandnertal
+      text: Vergünstigte Tickets
+    - titel: Bus und Bahn
+      text: In ganz Vorarlberg kostenlos unterwegs
+  hinweis: Die Leistungen gelten zu den Betriebszeiten der Bergbahnen.
+
+winter:
+  titel: Im Winter (Dezember bis März)
+  liste:
+    - titel: Bergbahnen
+      text: Bergbahnen Brandnertal und Muttersbergbahn als Fußgänger gratis
+    - titel: Schedlerhoflift
+      text: Skifahren am Schedlerhoflift gratis
+    - titel: Rodeln
+      text: Rodelkarte und Rodelverleih gratis
+    - titel: Val Blu
+      text: Einmal pro Aufenthalt gratis ins Val Blu in Bludenz
+    - titel: Bus und Bahn
+      text: In ganz Vorarlberg kostenlos unterwegs
+  hinweis: Ein Skipass ist nicht enthalten. Die Leistungen gelten zu den Betriebszeiten der Bergbahnen.
+
+abschluss:
+  titel: Ab 2 Nächten automatisch dabei
+  text: Die Karte bekommst du immer, egal ob du direkt, über Airbnb oder Booking.com buchst.
+  button: Buche deine Auszeit!

@@ -1,0 +1,54 @@
+---js
+{ layout: "base.njk", permalink: "/cabins/", ogImage: "/assets/img/cabins-reihe-1200.jpg", eleventyComputed: { seo: (d) => d.cabins.seo } }
+---
+{%- set c = cabins -%}
+<section class="wrap page-head">
+  <span class="kicker">{{ c.kopf.kicker }}</span>
+  <h1>{{ c.kopf.titel }}</h1>
+  <p class="facts-line">{{ c.kopf.fakten }}</p>
+</section>
+<div class="wrap">
+  <picture>
+    <source media="(max-width: 800px)" srcset="{{ c.kopf.bild_klein }}">
+    <img class="wide-img" src="{{ c.kopf.bild }}" alt="{{ c.kopf.alt }}" fetchpriority="high" style="object-position:50% 45%">
+  </picture>
+</div>
+
+<section class="wrap section split" style="align-items:flex-start">
+  <h2 class="txt" style="flex:1 1 320px">{{ c.lage.titel }}</h2>
+  <p class="muted" style="flex:1 1 520px">{{ c.lage.text }}</p>
+</section>
+
+<section class="soft">
+  <div class="wrap section split">
+    <div class="txt stack" style="flex:1 1 380px">
+      <h2>{{ c.ausblicke.titel }}</h2>
+      <p class="muted">{{ c.ausblicke.intro }}</p>
+      <dl class="cabin-list">
+        {% for x in c.ausblicke.cabins %}<div><dt>{{ x.name }}</dt><dd>{{ x.text }}</dd></div>{% endfor %}
+      </dl>
+    </div>
+    <figure class="plan media" style="flex:1 1 520px">
+      {% include "lageplan.svg" %}
+      <figcaption>{{ c.ausblicke.plan_hinweis }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 style="margin-bottom:40px">{{ c.ausstattung.titel }}</h2>
+  <div class="equip">
+    {% for x in c.ausstattung.liste %}<div><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></div>{% endfor %}
+  </div>
+  <div class="gallery4" style="margin-top:56px">
+    {% for b in c.ausstattung.bilder %}{% if b.bild %}<img src="{{ b.bild }}" alt="{{ b.motiv }}" loading="lazy">{% else %}<div class="ph">{{ b.motiv }}</div>{% endif %}{% endfor %}
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap section center">
+    <h2>{{ c.gut_zu_wissen.titel }}</h2>
+    <p class="muted">{{ c.gut_zu_wissen.text }}</p>
+    <a class="btn" href="/buchen/">{{ c.gut_zu_wissen.button }}</a>
+  </div>
+</section>

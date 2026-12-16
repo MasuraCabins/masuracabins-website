@@ -1,0 +1,139 @@
+---js
+{ layout: "base.njk", permalink: "/", eleventyComputed: { seo: (d) => d.start.seo } }
+---
+{%- set s = start -%}
+<section class="hero" aria-label="Willkommen">
+  <picture class="only-sommer">
+    <source media="(max-width: 800px)" srcset="{{ s.hero.bild_sommer_klein }}">
+    <img src="{{ s.hero.bild_sommer }}" alt="{{ s.hero.alt_sommer }}" fetchpriority="high">
+  </picture>
+  <picture class="only-winter">
+    <source media="(max-width: 800px)" srcset="{{ s.hero.bild_winter_klein }}">
+    <img src="{{ s.hero.bild_winter }}" alt="{{ s.hero.alt_winter }}" style="object-position:50% 60%">
+  </picture>
+  <div class="wrap">
+    <h1>{{ s.hero.titel }}</h1>
+    <p>{{ s.hero.untertitel }}</p>
+  </div>
+</section>
+
+<section class="quickbook" aria-label="Verfügbarkeit prüfen">
+  <div class="wrap row-between" style="margin:0;padding-top:20px;padding-bottom:20px;align-items:center">
+    <span>Freie Termine und Preise für Mondspitze, Zwölfer und Valbona</span>
+    <a class="btn" href="/buchen/">Verfügbarkeit prüfen</a>
+  </div>
+</section>
+
+<div class="wrap facts">
+  {% for z in s.zahlen %}<div>{% if z.zahl %}<strong>{{ z.zahl }}</strong><span>{{ z.text }}</span>{% else %}<span class="solo">{{ z.text }}</span>{% endif %}</div>{% endfor %}
+</div>
+
+<section class="wrap section">
+  <div class="split">
+    <div class="txt stack">
+      <h2>{{ s.willkommen.titel }}</h2>
+      <div class="prose muted">{{ s.willkommen.text | md | safe }}</div>
+      <a class="btn btn-line" href="/cabins/">{{ s.willkommen.button }}</a>
+    </div>
+    <div class="media"><img src="{{ s.willkommen.bild }}" alt="{{ s.willkommen.alt }}" loading="lazy" width="1600" height="1109"></div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap section">
+    <div class="split rev">
+      <div class="media"><img src="{{ s.hideaway.bild }}" alt="{{ s.hideaway.alt }}" loading="lazy" width="1600" height="1066"></div>
+      <div class="txt stack">
+        <h2>{{ s.hideaway.titel }}</h2>
+        <p class="facts-line">{{ s.hideaway.fakten }}</p>
+        <p class="muted">{{ s.hideaway.text }}</p>
+        <a class="link-arrow" href="/cabins/">{{ s.hideaway.link }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="split">
+    <div class="txt stack">
+      <h2>{{ s.gaestekarte.titel }}</h2>
+      <div class="prose muted">{{ s.gaestekarte.text | md | safe }}</div>
+      <ul class="list-lines only-sommer">{% for t in s.gaestekarte.top_sommer %}<li>{{ t }}</li>{% endfor %}</ul>
+      <ul class="list-lines only-winter">{% for t in s.gaestekarte.top_winter %}<li>{{ t }}</li>{% endfor %}</ul>
+      <a class="link-arrow" href="/gaestekarte/">{{ s.gaestekarte.link }}</a>
+    </div>
+    <div class="media">{% if s.gaestekarte.bild %}<img src="{{ s.gaestekarte.bild }}" alt="{{ s.gaestekarte.bild_motiv }}" loading="lazy">{% else %}<div class="ph">{{ s.gaestekarte.bild_motiv }}</div>{% endif %}</div>
+  </div>
+</section>
+
+<section class="banner">
+  <picture>
+    <source media="(max-width: 800px)" srcset="{{ s.disconnect.bild_klein }}">
+    <img src="{{ s.disconnect.bild }}" alt="{{ s.disconnect.alt }}" loading="lazy">
+  </picture>
+  <div class="in">
+    <h2>{{ s.disconnect.titel }}</h2>
+    <p>{{ s.disconnect.text }}</p>
+    <a class="btn btn-light" href="/buchen/">{{ s.disconnect.button }}</a>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 style="margin-bottom:40px">{{ s.schritte.titel }}</h2>
+  <ol class="grid3" style="list-style:none;margin:0;padding:0">
+    {% for x in s.schritte.liste %}
+    <li class="card">
+      {% if x.bild %}<img src="{{ x.bild }}" alt="{{ x.bild_motiv }}" loading="lazy">{% else %}<div class="ph">{{ x.bild_motiv }}</div>{% endif %}
+      <span class="num">0{{ loop.index }}</span>
+      <strong>{{ x.titel }}</strong>
+      <span class="t">{{ x.text }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="soft">
+  <div class="wrap section">
+    <div class="row-between">
+      <h2><span class="only-sommer">{{ s.saison.titel_sommer }}</span><span class="only-winter">{{ s.saison.titel_winter }}</span></h2>
+      <a class="btn btn-line only-sommer" href="{{ site.komoot }}" rel="noopener">{{ s.saison.komoot_button }}</a>
+    </div>
+    {% for key in ["sommer", "winter"] %}
+    <div class="grid3 only-{{ key }}">
+      {% for a in s.saison[key] %}
+      <div class="card tall">
+        {% if a.bild %}<img src="{{ a.bild }}" alt="{{ a.bild_motiv }}" loading="lazy">{% else %}<div class="ph">{{ a.bild_motiv }}</div>{% endif %}
+        <strong>{{ a.titel }}</strong>
+        <span class="t">{{ a.text }}</span>
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "{{ site.name }}",
+  "description": "{{ s.seo.beschreibung }}",
+  "url": "{{ site.url }}/",
+  "image": "{{ site.url }}/assets/img/hero-sommer.jpg",
+  "telephone": "{{ site.telefon }}",
+  "email": "{{ site.email }}",
+  "address": {"@type": "PostalAddress", "streetAddress": "{{ site.adresse.strasse }}", "postalCode": "{{ site.adresse.plz }}", "addressLocality": "{{ site.adresse.ort }}", "addressRegion": "Vorarlberg", "addressCountry": "AT"},
+  "checkinTime": "16:00",
+  "checkoutTime": "10:00",
+  "petsAllowed": "Nur in der Cabin Zwölfer",
+  "numberOfRooms": 3,
+  "sameAs": ["{{ site.instagram }}"],
+  "amenityFeature": [
+    {"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Parkplatz", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Wallbox für E-Autos", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Ski- und Bikeraum", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Terrasse mit Panoramablick", "value": true}
+  ]
+}
+</script>

@@ -1,0 +1,35 @@
+---js
+{ layout: "base.njk", permalink: "/gaestekarte/", eleventyComputed: { seo: (d) => d.gaestekarte.seo } }
+---
+{%- set g = gaestekarte -%}
+<section class="wrap page-head split">
+  <div class="txt stack">
+    <h1>{{ g.titel }}</h1>
+    <div class="prose muted">{{ g.text | md | safe }}</div>
+  </div>
+  <div class="media">{% if g.bild %}<img src="{{ g.bild }}" alt="{{ g.bild_motiv }}">{% else %}<div class="ph">{{ g.bild_motiv }}</div>{% endif %}</div>
+</section>
+
+<section class="soft">
+  <div class="wrap section stack">
+    <div class="row-between" style="margin-bottom:0;align-items:center">
+      <h2><span class="only-sommer">{{ g.sommer.titel }}</span><span class="only-winter">{{ g.winter.titel }}</span></h2>
+      <div class="season-switch" role="group" aria-label="Saison wählen">
+        <button type="button" data-set-season="sommer" aria-pressed="false">Sommer</button>
+        <button type="button" data-set-season="winter" aria-pressed="false">Winter</button>
+      </div>
+    </div>
+    {% for key in ["sommer", "winter"] %}
+    <div class="only-{{ key }}">
+      <ul class="benefits">{% for x in g[key].liste %}<li><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></li>{% endfor %}</ul>
+      <p class="muted" style="font-size:16px;margin-top:24px">{{ g[key].hinweis }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section center">
+  <h2>{{ g.abschluss.titel }}</h2>
+  <p class="muted">{{ g.abschluss.text }}</p>
+  <a class="btn" href="/buchen/">{{ g.abschluss.button }}</a>
+</section>

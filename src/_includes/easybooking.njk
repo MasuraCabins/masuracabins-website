@@ -1,0 +1,23 @@
+{#- easybooking Buchungsmaske. modus: "iframe" (nur Farben) oder "direct" (per CSS gestaltbar) -#}
+<div id="ebFrontEndFrame"></div>
+<script src="/assets/js/jquery.min.js"></script>
+<script src="https://www.easy-booking.at/bookingengine2/js/jquery.easybooking.frontend.js"></script>
+<script>
+(function check(){
+  if (window.jQuery && jQuery.fn.ebFrontEnd) {
+    jQuery("#ebFrontEndFrame").ebFrontEnd({
+      customerId: {{ site.easybooking.customerId }},
+      serialNo: "{{ site.easybooking.serialNo }}",
+      localeId: {{ site.easybooking.localeId }},
+      frameId: "ebFrontEndPlugin",
+      {% if modus == "direct" %}scrollOffset: 80,
+      hideFilters: "on",
+      disableAutoTranslate: true,
+      headingColor: "#1C1C1C",
+      {% else %}encapsulated: true,
+      {% endif %}backgroundColor: "{{ site.easybooking.buttonFarbe }}",
+      fontColor: "{{ site.easybooking.schriftFarbe }}"
+    });
+  } else { setTimeout(check, 100); }
+})();
+</script>

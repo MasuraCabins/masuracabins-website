@@ -1,0 +1,9 @@
+# Zusätzliche Pflichtangaben, z. B. UID-Nummer, Gewerbebehörde, Kammer
+zusatz: []
+#  - titel: UID-Nummer
+#    text: ATU…
+offen:
+  - UID-Nummer (falls vorhanden)
+  - Gewerbebehörde und Kammerzugehörigkeit (falls zutreffend)
+  - Bildnachweis mit Namen der Fotografen
+bildnachweis: Fotos Masura Cabins und beauftragte Fotografen.

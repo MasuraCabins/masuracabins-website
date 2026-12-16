@@ -1,0 +1,34 @@
+---js
+{ layout: "base.njk", permalink: "/kontakt/", eleventyComputed: { seo: (d) => d.kontakt.seo } }
+---
+{%- set k = kontakt -%}
+<section class="wrap page-head split" style="align-items:stretch">
+  <div class="txt stack">
+    <h1>{{ k.titel }}</h1>
+    <p class="muted">{{ k.intro }}</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn" href="https://wa.me/{{ site.whatsapp | wa }}">WhatsApp schreiben</a>
+      <a class="btn btn-line" href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a>
+    </div>
+    <dl class="contact-list">
+      <div><dt>E-Mail</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+      <div><dt>Adresse</dt><dd>{{ site.adresse.strasse }}, {{ site.adresse.plz }} {{ site.adresse.ort }}</dd></div>
+    </dl>
+  </div>
+  <div class="media map-box">
+    <strong style="font-weight:500;font-size:22px">{{ site.adresse.strasse }}, {{ site.adresse.plz }} {{ site.adresse.ort }}</strong>
+    <span class="muted">Bürserberg im Brandnertal, Vorarlberg – 6 km von Bludenz</span>
+    <a class="btn btn-line" href="{{ site.route }}" rel="noopener">Route planen</a>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap section split">
+    <img class="host-img" src="{{ k.gastgeber.bild }}" alt="{{ k.gastgeber.alt }}" loading="lazy" width="1000" height="1333">
+    <div class="txt stack" style="flex:1 1 460px">
+      <h2>{{ k.gastgeber.titel }}</h2>
+      <div class="prose muted">{{ k.gastgeber.text | md | safe }}</div>
+      <p class="sign">{{ k.gastgeber.unterschrift }}</p>
+    </div>
+  </div>
+</section>

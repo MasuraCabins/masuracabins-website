@@ -1,0 +1,8 @@
+---js
+{ layout: "base.njk", permalink: "/datenschutz/", seo: { titel: "Datenschutzerklärung – Masura Cabins", beschreibung: "Wie die Masura Cabins personenbezogene Daten auf der Website, bei Buchung, Gästekarte und Newsletter verarbeiten." } }
+---
+<section class="wrap page-head legal"><h1>Datenschutzerklärung</h1></section>
+<section class="wrap legal prose" style="padding-bottom:var(--gap)">
+  {{ datenschutz.text | md | safe }}
+  <p style="margin-top:32px">Stand: {{ datenschutz.stand }}</p>
+</section>

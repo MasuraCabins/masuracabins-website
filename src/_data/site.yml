@@ -1,0 +1,24 @@
+# Grunddaten – gelten für die ganze Website
+name: Masura Cabins
+url: https://www.masuracabins.at
+betreiber: Kim und Philipp Kettner GesbR
+adresse:
+  strasse: Matin 33d
+  plz: "6707"
+  ort: Bürserberg
+  land: Österreich
+telefon: "+43 664 1216331"
+whatsapp: "+43 664 1216331"
+email: hello@masuracabins.at
+instagram: https://www.instagram.com/masuracabins/
+komoot: https://www.komoot.com/de-de/user/5120324804562
+route: https://www.google.com/maps/dir/?api=1&destination=Matin+33d,+6707+B%C3%BCrserberg,+%C3%96sterreich
+easybooking:
+  customerId: 9530
+  serialNo: "8977-5639-1263"
+  localeId: 2
+  buttonFarbe: "#1C1C1C"
+  schriftFarbe: "#FFFFFF"
+newsletter:
+  # Brevo-Formularadresse, sobald eingerichtet. Leer = Formular zeigt Hinweis statt abzuschicken.
+  formAction: ""
