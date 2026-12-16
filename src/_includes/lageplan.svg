@@ -4,7 +4,7 @@
 <linearGradient id="cS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0B85A" stop-opacity=".55"/><stop offset="1" stop-color="#E0B85A" stop-opacity="0"/></linearGradient>
 <linearGradient id="cN" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E0B85A" stop-opacity=".5"/><stop offset="1" stop-color="#E0B85A" stop-opacity="0"/></linearGradient>
 </defs>
-<image href="/assets/img/lageplan.jpg" x="0" y="0" width="1312" height="1199"/>
+<image href="{{ '/assets/img/lageplan.jpg' | url }}" x="0" y="0" width="1312" height="1199"/>
 <polygon points="335,1032 430,1036 470,1190 250,1190" fill="url(#cS)"/>
 <polygon points="365,775 445,778 452,830 352,826" fill="url(#cS)"/>
 <polygon points="490,334 600,338 640,190 470,190" fill="url(#cN)"/>

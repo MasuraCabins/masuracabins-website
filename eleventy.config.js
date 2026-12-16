@@ -1,9 +1,13 @@
 import yaml from "js-yaml";
 import markdownIt from "markdown-it";
+import { HtmlBasePlugin } from "@11ty/eleventy";
 
 const md = markdownIt({ html: false, linkify: true, typographer: false });
 
 export default function (eleventyConfig) {
+  // Für die Testseite in einem Unterordner (GitHub Pages) werden alle Links automatisch angepasst.
+  eleventyConfig.addPlugin(HtmlBasePlugin);
+
   // Inhalte (Texte, Preise, Listen) liegen als YAML in src/_data – dort bearbeitet sie der Online-Editor.
   eleventyConfig.addDataExtension("yml,yaml", (contents) => yaml.load(contents));
 
@@ -27,6 +31,7 @@ export default function (eleventyConfig) {
 
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
+    pathPrefix: process.env.PATH_PREFIX || "/",
     templateFormats: ["njk", "html"],
     htmlTemplateEngine: "njk",
   };

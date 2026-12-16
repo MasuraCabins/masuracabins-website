@@ -4,9 +4,9 @@
 # Variable SITE_ENV (Settings → Variables): "test" = Testseite (nicht in Google), "live" = echte Seite.
 name: Website bauen und hochladen
 
+# Vorerst nur manuell starten (Actions → „Website bauen und hochladen“ → Run workflow),
+# bis der FTP-Zugang bei World4You geklärt ist.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -27,18 +27,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: Zugangsdaten prüfen (zeigt keine Werte)
-        if: env.HAS_FTP == 'true'
-        env:
-          U: ${{ secrets.FTP_USERNAME }}
-          P: ${{ secrets.FTP_PASSWORD }}
-          S: ${{ secrets.FTP_SERVER }}
-        run: |
-          [ "$U" = "ftp4592205_1354" ] && echo "Benutzername: passt" || echo "Benutzername: weicht ab (Länge ${#U})"
-          [ "$S" = "ftp.world4you.com" ] && echo "Server: passt" || echo "Server: weicht ab (Länge ${#S})"
-          echo "Passwort: Länge ${#P}"
-          case "$P" in *" "|" "*) echo "Passwort: Leerzeichen am Anfang/Ende!";; esac
-          case "$P" in *$'\n'*) echo "Passwort: enthält Zeilenumbruch!";; esac
       - name: Hochladen zu World4You
         if: env.HAS_FTP == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5

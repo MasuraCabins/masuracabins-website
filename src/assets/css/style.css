@@ -1,7 +1,7 @@
 /* Masura Cabins – Stil A „hell und luftig“ */
-@font-face{font-family:"Jost";font-weight:400;font-style:normal;font-display:swap;src:url(/assets/fonts/jost-400.woff2) format("woff2")}
-@font-face{font-family:"Jost";font-weight:500;font-style:normal;font-display:swap;src:url(/assets/fonts/jost-500.woff2) format("woff2")}
-@font-face{font-family:"Jost";font-weight:600;font-style:normal;font-display:swap;src:url(/assets/fonts/jost-600.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/jost-400.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/jost-500.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/jost-600.woff2) format("woff2")}
 
 :root{
   --ink:#1C1C1C; --muted:#5C5F62; --line:#E6E6E3; --soft:#F5F5F2; --ph:#E9E9E4; --gold:#E0B85A;
