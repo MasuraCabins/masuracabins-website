@@ -193,11 +193,17 @@ content:
           - name: link
             label: Link-Text
             type: string
-          - name: bild
-            label: Bild
+          - name: bild_sommer
+            label: Bild sommer
             type: image
-          - name: bild_motiv
-            label: Bildbeschreibung
+          - name: alt_sommer
+            label: Alt sommer
+            type: string
+          - name: bild_winter
+            label: Bild winter
+            type: image
+          - name: alt_winter
+            label: Alt winter
             type: string
       - name: disconnect
         label: Disconnect
@@ -492,11 +498,17 @@ content:
       - name: text
         label: Text
         type: text
-      - name: bild
-        label: Bild
+      - name: bild_sommer
+        label: Bild sommer
         type: image
-      - name: bild_motiv
-        label: Bildbeschreibung
+      - name: alt_sommer
+        label: Alt sommer
+        type: string
+      - name: bild_winter
+        label: Bild winter
+        type: image
+      - name: alt_winter
+        label: Alt winter
         type: string
       - name: sommer
         label: Sommer

@@ -52,8 +52,10 @@ gaestekarte:
     - Skifahren am Schedlerhoflift, Rodelkarte und Rodelverleih gratis
     - Bus und Bahn in ganz Vorarlberg kostenlos
   link: Alle Leistungen der Premium Gästekarte
-  bild: ""
-  bild_motiv: Bergbahn oder Rodeln
+  bild_sommer: /assets/img/bergbahn-sommer.jpg
+  alt_sommer: Familie beim Wandern an der Bergstation der Panoramabahn im Brandnertal
+  bild_winter: /assets/img/bergbahn-winter.jpg
+  alt_winter: Familie im Sessellift der Glattjochbahn im Skigebiet Brandnertal
 
 disconnect:
   titel: Disconnect to Reconnect.
@@ -86,26 +88,26 @@ saison:
   sommer:
     - titel: Wandern direkt ab der Cabin
       text: Schuhe an und los – viele Wege starten vor der Tür.
-      bild: ""
-      bild_motiv: Wanderweg bei den Cabins
+      bild: /assets/img/wandern-huette.jpg
+      bild_motiv: Wanderpaar rastet vor einer Alphütte im Brandnertal
     - titel: Natur und Bergtouren im Rätikon
       text: Von gemütlichen Alpwanderungen bis zu Gipfel- und Hüttentouren.
-      bild: ""
-      bild_motiv: Bergtour im Rätikon
+      bild: /assets/img/luenersee.jpg
+      bild_motiv: Wanderin mit Rucksack über dem Lünersee im Herbst
     - titel: Biken und Bikepark
       text: Singletrails und der Bikepark Brandnertal ganz in der Nähe.
-      bild: ""
-      bild_motiv: Mountainbike im Brandnertal
+      bild: /assets/img/biken.jpg
+      bild_motiv: Mountainbiker im Sprung im Bikepark Brandnertal
   winter:
     - titel: Schifahren vor der Haustüre
       text: Zu Fuß zur Einhornbahn I, mit der „alten Dame“ auf die Tschengla und weiter mit der neuen Loischkopfbahn.
-      bild: ""
-      bild_motiv: Skifahren mit Ausblick
+      bild: /assets/img/skifahren.jpg
+      bild_motiv: Kind und Erwachsener beim Skifahren im Pulverschnee
     - titel: Natur abseits der Piste
       text: Winterwandern, Rodeln und Langlaufen in ruhiger Bergwelt.
-      bild: ""
-      bild_motiv: Winterwandern oder Rodeln
+      bild: /assets/img/winterwandern.jpg
+      bild_motiv: Zwei Wanderinnen auf dem verschneiten Weg zur Schattenlaganthütte
     - titel: Skitouren
       text: Unverspurter Pulverschnee im Rätikon für alle, die gern selbst aufsteigen.
-      bild: ""
-      bild_motiv: Skitour im Pulverschnee
+      bild: /assets/img/skitour.jpg
+      bild_motiv: Skitourengeher beim Aufstieg im Brandnertal

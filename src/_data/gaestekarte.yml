@@ -4,8 +4,10 @@ seo:
 
 titel: Premium Gästekarte
 text: "**Bergbahnen inklusive:** Ab 2 Nächten ist die Premium Gästekarte des Brandnertals bei uns im Preis enthalten, digital auf deinem Handy. Damit fährst du als Fußgänger gratis mit den Bergbahnen, und viele weitere Angebote der Region sind ohne Aufpreis dabei."
-bild: ""
-bild_motiv: Bergbahn mit Wanderern oder Rodeln
+bild_sommer: /assets/img/bergbahn-sommer.jpg
+alt_sommer: Familie beim Wandern an der Bergstation der Panoramabahn im Brandnertal
+bild_winter: /assets/img/rodeln.jpg
+alt_winter: Rodeln auf der Strecke zur Schattenlaganthütte im Brandnertal
 
 sommer:
   titel: Im Sommer (Mai bis Oktober)

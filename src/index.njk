@@ -62,7 +62,7 @@
       <ul class="list-lines only-winter">{% for t in s.gaestekarte.top_winter %}<li>{{ t }}</li>{% endfor %}</ul>
       <a class="link-arrow" href="/gaestekarte/">{{ s.gaestekarte.link }}</a>
     </div>
-    <div class="media">{% if s.gaestekarte.bild %}<img src="{{ s.gaestekarte.bild }}" alt="{{ s.gaestekarte.bild_motiv }}" loading="lazy">{% else %}<div class="ph">{{ s.gaestekarte.bild_motiv }}</div>{% endif %}</div>
+    <div class="media"><img class="only-sommer" src="{{ s.gaestekarte.bild_sommer }}" alt="{{ s.gaestekarte.alt_sommer }}" loading="lazy" width="1600" height="1067"><img class="only-winter" src="{{ s.gaestekarte.bild_winter }}" alt="{{ s.gaestekarte.alt_winter }}" loading="lazy" width="1600" height="1116"></div>
   </div>
 </section>
 
