@@ -5,6 +5,7 @@
 <section class="wrap page-head">
   <h1>{{ b.titel }}</h1>
   <p class="muted">{{ b.intro }}</p>
+  <div class="direkt-box"><strong>{{ b.direkt.titel }}</strong><span class="muted">{{ b.direkt.text }}</span></div>
 </section>
 
 <section class="wrap">
@@ -28,10 +29,6 @@
   {% include "easybooking-extras.njk" %}
 </section>
 
-<section class="wrap section split" style="align-items:flex-start">
-  <h2 style="flex:1 1 320px">{{ b.direkt.titel }}</h2>
-  <p class="muted" style="flex:1 1 520px">{{ b.direkt.text }}</p>
-</section>
 
 <section class="soft">
   <div class="wrap section cols3">

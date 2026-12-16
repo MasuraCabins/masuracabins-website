@@ -212,8 +212,18 @@ html[data-season=winter] .only-sommer,html[data-season=sommer] .only-winter{disp
 .eb-widget{margin-top:24px;overflow-x:auto;font-family:inherit}
 .eb-widget *{font-family:"Jost",system-ui,sans-serif!important;border-radius:0!important}
 .eb-widget a.btn,.eb-widget .btn,.eb-widget button{background:#1C1C1C!important;color:#fff!important;border-color:#1C1C1C!important}
-.eb-widget .eb-cicolors,.eb-widget .EBcicolors{background-color:#1C1C1C!important;color:#fff!important;border-color:#1C1C1C!important}
 .banner .kicker{font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;margin:0}
 .steps h3{margin:0 0 12px}
 .steps p{margin:0;line-height:1.7}
 .banner.wide{min-height:clamp(420px,38vw,600px)}
+/* easybooking: Farben Stil A */
+.eb-widget a.eb-cicolors,.eb-widget a.EBcicolors,.eb-widget button.EBcicolors,.eb-widget .eb-cicolors,.eb-widget .EBcicolors{background:#1C1C1C!important;background-color:#1C1C1C!important;color:#fff!important;border-color:#1C1C1C!important}
+.eb-widget .eb-availability-form,.eb-widget .EBPRC-dateselection{background:#F5F5F2!important;border-color:#E4E4E0!important}
+.eb-widget .eb-availability-month-header,.eb-widget .EBPRC-onepricerow-heading{background:#F5F5F2!important}
+.eb-widget .EBPRC-onecategory{border-color:#E4E4E0!important}
+.eb-widget .EBPRC-activecol-overlay{background:#ECECE8!important}
+.eb-widget .eb-oneday.departure-free{background:#CFDCC6!important}
+.eb-widget .eb-oneday.departure-blocked{background:#E3E1DD!important;color:#9A9A96!important}
+.eb-widget .eb-oneday.past{opacity:.45}
+.eb-widget input,.eb-widget select{border-color:#E4E4E0!important}
+.direkt-box{margin-top:28px;border-left:3px solid #1C1C1C;padding:6px 0 6px 18px;display:flex;flex-direction:column;gap:6px;max-width:720px}
