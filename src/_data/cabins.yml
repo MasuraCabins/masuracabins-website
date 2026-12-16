@@ -37,8 +37,8 @@ highlights:
     alt: Blick aus dem Panoramafenster auf die Terrasse und die Berge des Rätikons
     text: Genieße einen traumhaften Ausblick auf die Bergwelt des Rätikons, auf die Alpenstadt Bludenz und in die Natur.
     pointe: Pa-no-Ra-ma.
-  - bild: /assets/img/cabin-kueche-mit-aussicht.jpg
-    alt: Küchenzeile mit Herd, Geschirrspüler und Wasserkocher
+  - bild: /assets/img/cabin-essen-mit-aussicht.jpg
+    alt: Gedeckter Tisch mit Pasta und Saft am Fenster mit Blick ins Grüne
     text: Kochen mit Aussicht. Essen mit Aussicht. Spülen mit Aussicht. OK, letzteres übernimmt die Spülmaschine.
     pointe: Mjam.
 
@@ -88,9 +88,9 @@ ausstattung:
       klein: /assets/img/galerie/panorama-nebel-wald-buerserberg-t.jpg
       motiv: Nebel über dem Wald am Bürserberg
       breit: true
-    - bild: /assets/img/galerie/wohnzimmer-essplatz.jpg
-      klein: /assets/img/galerie/wohnzimmer-essplatz-t.jpg
-      motiv: Wohnzimmer mit Sofa, Essplatz und Panoramafenster
+    - bild: /assets/img/galerie/kueche.jpg
+      klein: /assets/img/galerie/kueche-t.jpg
+      motiv: Küchenzeile mit Herd, Geschirrspüler und Wasserkocher
     - bild: /assets/img/galerie/badezimmer.jpg
       klein: /assets/img/galerie/badezimmer-t.jpg
       motiv: Badezimmer mit Dusche und Waschtisch
