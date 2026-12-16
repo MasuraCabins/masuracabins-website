@@ -23,6 +23,7 @@
     <div class="only-{{ key }}">
       <ul class="benefits">{% for x in g[key].liste %}<li><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></li>{% endfor %}</ul>
       <p class="muted" style="font-size:16px;margin-top:24px">{{ g[key].hinweis }}</p>
+      {% if key == "winter" %}<div class="masura-extra"><strong>{{ start.saison.winter_extra.titel }}</strong><div class="prose muted">{{ start.saison.winter_extra.text | md | safe }}</div></div>{% endif %}
     </div>
     {% endfor %}
   </div>

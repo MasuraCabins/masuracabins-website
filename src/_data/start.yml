@@ -87,30 +87,41 @@ lifestyle:
 saison:
   titel_sommer: Den Sommer im Brandnertal erleben
   titel_winter: Den Winter im Brandnertal erleben
-  komoot_button: Unsere Lieblingstouren auf komoot
+  mehr_button: Weitere Aktivitäten
+  mehr_sommer: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
+  mehr_winter: https://www.vorarlberg-alpenregion.at/de/winterwelt/outdoor-abenteuer-in-vorarlberg.html
   sommer:
     - titel: Wandern direkt ab der Cabin
-      text: Schuhe an und los – viele Wege starten vor der Tür.
+      link: https://www.komoot.com/de-de/user/5120324804562
+      text: Schuhe an und los – viele Wege starten vor der Tür. Unsere Lieblingstouren findest du auf komoot.
       bild: /assets/img/wandern-huette.jpg
       bild_motiv: Wanderpaar rastet vor einer Alphütte im Brandnertal
     - titel: Natur und Bergtouren im Rätikon
+      link: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
       text: Von gemütlichen Alpwanderungen bis zu Gipfel- und Hüttentouren.
       bild: /assets/img/luenersee.jpg
       bild_motiv: Wanderin mit Rucksack über dem Lünersee im Herbst
     - titel: Biken und Bikepark
+      link: https://www.bikepark-brandnertal.at/
       text: Singletrails und der Bikepark Brandnertal ganz in der Nähe.
       bild: /assets/img/biken.jpg
       bild_motiv: Mountainbiker im Sprung im Bikepark Brandnertal
+  winter_extra:
+    titel: "Nur für unsere Gäste: Wallride Bike & Snow Store"
+    text: "Im Winter bekommst du 20 % Rabatt auf den Skiverleih und ein kostenloses Skidepot im Wallride Bike & Snow Store auf der Tschengla. Deine Ausrüstung kannst du vorab auf [wallride.at](https://www.wallride.at) buchen."
   winter:
     - titel: Schifahren vor der Haustüre
+      link: https://www.vorarlberg-alpenregion.at/de/brandnertal/bergbahnen-brandnertal-winter.html
       text: Zu Fuß zur Einhornbahn I, mit der „alten Dame“ auf die Tschengla und weiter mit der neuen Loischkopfbahn.
       bild: /assets/img/skifahren.jpg
       bild_motiv: Kind und Erwachsener beim Skifahren im Pulverschnee
     - titel: Natur abseits der Piste
+      link: https://www.vorarlberg-alpenregion.at/de/brandnertal/erlebnisse-im-winter.html
       text: Winterwandern, Rodeln und Langlaufen in ruhiger Bergwelt.
       bild: /assets/img/winterwandern.jpg
       bild_motiv: Zwei Wanderinnen auf dem verschneiten Weg zur Schattenlaganthütte
     - titel: Skitouren
+      link: https://www.vorarlberg-alpenregion.at/de/tours/faregg-tour-buerserberg.html
       text: Unverspurter Pulverschnee im Rätikon für alle, die gern selbst aufsteigen.
       bild: /assets/img/skitour.jpg
       bild_motiv: Skitourengeher beim Aufstieg im Brandnertal

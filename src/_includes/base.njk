@@ -20,9 +20,9 @@
 <link rel="preload" href="/assets/fonts/jost-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/style.css?v={{ buildVersion }}">
 <script>
-/* Saison vor dem Zeichnen setzen: gespeicherte Wahl, sonst nach Monat (Nov–Apr = Winter) */
-(function(){var s;try{s=localStorage.getItem('saison')}catch(e){}
-if(s!=='sommer'&&s!=='winter'){var m=new Date().getMonth();s=(m>=10||m<=3)?'winter':'sommer'}
+/* Saison vor dem Zeichnen setzen: Wahl aus dieser Sitzung, sonst nach Datum (1.11.–31.3. Winter, 1.4.–31.10. Sommer) */
+(function(){var s;try{s=sessionStorage.getItem('saison');localStorage.removeItem('saison')}catch(e){}
+if(s!=='sommer'&&s!=='winter'){var m=new Date().getMonth();s=(m>=10||m<=2)?'winter':'sommer'}
 document.documentElement.setAttribute('data-season',s)})();
 </script>
 </head>
@@ -36,11 +36,7 @@ document.documentElement.setAttribute('data-season',s)})();
       {% for item in navigation %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.titel }}</a>{% endfor %}
     </nav>
     <div class="head-right">
-      <div class="season" role="group" aria-label="Saison wählen">
-        <button type="button" data-set-season="sommer" aria-pressed="false">Sommer</button>
-        <button type="button" data-set-season="winter" aria-pressed="false">Winter</button>
-      </div>
-      <a class="btn" href="/buchen/">Jetzt buchen</a>
+      <a class="btn" href="/buchen/"{% if page.url == "/buchen/" %} aria-current="page"{% endif %}>Preise &amp; Buchen</a>
       <button type="button" class="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-nav">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -48,7 +44,7 @@ document.documentElement.setAttribute('data-season',s)})();
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Menü">
     {% for item in navigation %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.titel }}</a>{% endfor %}
-    <a class="btn" href="/buchen/">Jetzt buchen</a>
+    <a class="btn" href="/buchen/">Preise &amp; Buchen</a>
   </nav>
 </header>
 
@@ -85,6 +81,7 @@ document.documentElement.setAttribute('data-season',s)})();
     <a href="/datenschutz/">Datenschutz</a>
     <a href="/infos/#storno">Storno</a>
     <a href="{{ site.instagram }}">Instagram</a>
+    <span class="foot-season" role="group" aria-label="Ansicht wählen">Ansicht: <button type="button" data-set-season="sommer" aria-pressed="false">Sommer</button> / <button type="button" data-set-season="winter" aria-pressed="false">Winter</button></span>
   </div>
 </footer>
 

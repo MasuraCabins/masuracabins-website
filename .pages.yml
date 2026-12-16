@@ -280,8 +280,14 @@ content:
           - name: titel_winter
             label: Titel winter
             type: string
-          - name: komoot_button
-            label: Komoot button
+          - name: mehr_button
+            label: Mehr button
+            type: string
+          - name: mehr_sommer
+            label: Mehr sommer
+            type: text
+          - name: mehr_winter
+            label: Mehr winter
             type: string
           - name: sommer
             label: Sommer
@@ -290,6 +296,9 @@ content:
             fields:
               - name: titel
                 label: Titel
+                type: string
+              - name: link
+                label: Link-Text
                 type: string
               - name: text
                 label: Text
@@ -300,6 +309,16 @@ content:
               - name: bild_motiv
                 label: Bildbeschreibung
                 type: string
+          - name: winter_extra
+            label: Winter extra
+            type: object
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
           - name: winter
             label: Winter
             type: object
@@ -307,6 +326,9 @@ content:
             fields:
               - name: titel
                 label: Titel
+                type: string
+              - name: link
+                label: Link-Text
                 type: string
               - name: text
                 label: Text
@@ -459,7 +481,7 @@ content:
         type: string
       - name: intro
         label: Einleitung
-        type: text
+        type: string
       - name: fragen
         label: Fragen
         type: string

@@ -7,7 +7,7 @@
     document.querySelectorAll("[data-set-season]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-set-season") === s));
     });
-    if (save) { try { localStorage.setItem("saison", s); } catch (e) {} }
+    if (save) { try { sessionStorage.setItem("saison", s); } catch (e) {} }
   }
   setSeason(root.getAttribute("data-season") || "winter", false);
   document.addEventListener("click", function (e) {

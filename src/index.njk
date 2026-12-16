@@ -17,12 +17,6 @@
   </div>
 </section>
 
-<section class="quickbook" aria-label="Verfügbarkeit prüfen">
-  <div class="wrap row-between" style="margin:0;padding-top:20px;padding-bottom:20px;align-items:center">
-    <span>Freie Termine und Preise für Mondspitze, Zwölfer und Valbona</span>
-    <a class="btn" href="/buchen/">Verfügbarkeit prüfen</a>
-  </div>
-</section>
 
 <div class="wrap facts">
   {% for z in s.zahlen %}<div>{% if z.zahl %}<strong>{{ z.zahl }}</strong><span>{{ z.text }}</span>{% else %}<span class="solo">{{ z.text }}</span>{% endif %}</div>{% endfor %}
@@ -74,7 +68,6 @@
   <div class="in">
     <h2>{{ s.disconnect.titel }}</h2>
     <p>{{ s.disconnect.text }}</p>
-    <a class="btn btn-light" href="/buchen/">{{ s.disconnect.button }}</a>
   </div>
 </section>
 
@@ -103,19 +96,21 @@
   <div class="wrap section">
     <div class="row-between">
       <h2><span class="only-sommer">{{ s.saison.titel_sommer }}</span><span class="only-winter">{{ s.saison.titel_winter }}</span></h2>
-      <a class="btn btn-line only-sommer" href="{{ site.komoot }}" rel="noopener">{{ s.saison.komoot_button }}</a>
+      <a class="btn btn-line only-sommer" href="{{ s.saison.mehr_sommer }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
+      <a class="btn btn-line only-winter" href="{{ s.saison.mehr_winter }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
     </div>
     {% for key in ["sommer", "winter"] %}
     <div class="grid3 only-{{ key }}">
       {% for a in s.saison[key] %}
-      <div class="card tall">
+      <{% if a.link %}a href="{{ a.link }}" rel="noopener" target="_blank"{% else %}div{% endif %} class="card tall">
         {% if a.bild %}<img src="{{ a.bild }}" alt="{{ a.bild_motiv }}" loading="lazy">{% else %}<div class="ph">{{ a.bild_motiv }}</div>{% endif %}
         <strong>{{ a.titel }}</strong>
         <span class="t">{{ a.text }}</span>
-      </div>
+      </{% if a.link %}a{% else %}div{% endif %}>
       {% endfor %}
     </div>
     {% endfor %}
+    <div class="masura-extra only-winter"><strong>{{ s.saison.winter_extra.titel }}</strong><div class="prose muted">{{ s.saison.winter_extra.text | md | safe }}</div></div>
   </div>
 </section>
 
