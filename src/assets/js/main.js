@@ -62,4 +62,10 @@
       if (Math.abs(dx) > 40) show(dx < 0 ? i + 1 : i - 1); x0 = null;
     });
   });
+
+  // E-Mail-Links zusammensetzen (Schutz vor Spam-Sammlern)
+  document.querySelectorAll(".js-mail").forEach(function (a) {
+    var m = a.getAttribute("data-u") + "@" + a.getAttribute("data-d").split("").reverse().join("");
+    a.href = "mailto:" + m; a.textContent = m;
+  });
 })();

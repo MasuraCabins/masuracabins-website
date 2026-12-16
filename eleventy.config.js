@@ -30,6 +30,19 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addGlobalData("buildVersion", () => Date.now().toString(36));
 
+  // E-Mail-Adressen gegen Spam-Sammler verschleiern: im HTML steht nie die Adresse im Klartext,
+  // main.js setzt sie beim Besucher wieder als normalen mailto-Link zusammen.
+  eleventyConfig.addTransform("mail-schutz", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    const re = /([a-z0-9._-]+)@(masuracabins\.at)/gi;
+    const tag = (u, d) => `<a class="js-mail" href="#" data-u="${u}" data-d="${d.split("").reverse().join("")}">${u} [at] ${d}</a>`;
+    // 1. vorhandene mailto-Links ersetzen
+    content = content.replace(/<a([^>]*?)href="mailto:([a-z0-9._-]+)@(masuracabins\.at)"([^>]*)>[\s\S]*?<\/a>/gi, (m, a, u, d) => tag(u, d));
+    // 2. restliche Adressen im Text, aber nicht in Attributen oder Skripten
+    return content.replace(/(<script[\s\S]*?<\/script>)|(<[^>]+>)|([^<]+)/gi, (m, scr, t, txt) =>
+      txt ? txt.replace(re, (x, u, d) => tag(u, d)) : scr ? scr.replace(re, "$1 [at] $2") : m);
+  });
+
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
     pathPrefix: process.env.PATH_PREFIX || "/",
