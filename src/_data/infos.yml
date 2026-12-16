@@ -4,10 +4,6 @@ seo:
 
 titel: Gut zu wissen
 intro: Anreise, Check-in, Ausflüge und alles, was du vor deinem Urlaub wissen willst.
-seitenbild:
-  bild: /assets/img/cabins-buerserberg-aussen.jpg
-  bild_mobil: /assets/img/cabins-buerserberg-aussen-mobil.jpg
-  alt: Die drei Masura Cabins am Waldrand in Bürserberg mit Weg und Wiese
 
 # Jeder Abschnitt ist ein aufklappbarer Punkt. Text in Markdown: **fett**, - Aufzählung, [Link](https://…)
 abschnitte:

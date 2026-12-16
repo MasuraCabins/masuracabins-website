@@ -6,11 +6,6 @@ titel: Buche deine Auszeit.
 intro: Wähle Cabin und Reisezeit, den Rest machen wir.
 fragen: "Fragen vorab?"
 
-seitenbild:
-  bild: /assets/img/terrasse-sonne-nebelmeer.jpg
-  bild_mobil: /assets/img/terrasse-sonne-nebelmeer-mobil.jpg
-  alt: Terrasse einer Cabin mit Tisch in der Morgensonne über dem Nebelmeer
-
 verfuegbarkeit:
   titel: Wann ist frei?
   text: Der Belegungskalender zeigt dir auf einen Blick, wann Mondspitze, Zwölfer und Valbona noch frei sind.

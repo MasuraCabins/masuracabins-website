@@ -16,9 +16,7 @@
   <p style="margin-top:16px" class="muted">{{ b.fragen }} <a href="https://wa.me/{{ site.whatsapp | wa }}" style="color:var(--ink);font-weight:500">WhatsApp schreiben</a> oder <a href="tel:{{ site.telefon | tel }}" style="color:var(--ink);font-weight:500">{{ site.telefon }}</a></p>
 </section>
 
-{% set sb = b.seitenbild %}<div style="margin-top:clamp(48px,6vw,80px)">{% include "seitenbild.njk" %}</div>
-
-<section class="wrap section" id="verfuegbarkeit" style="padding-top:0">
+<section class="wrap section" id="verfuegbarkeit">
   <h2>{{ b.verfuegbarkeit.titel }}</h2>
   <p class="muted" style="max-width:640px">{{ b.verfuegbarkeit.text }}</p>
   <div class="eb-widget"><div id="ebAvailability"></div></div>

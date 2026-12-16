@@ -537,19 +537,6 @@ content:
       - name: fragen
         label: Fragen
         type: string
-      - name: seitenbild
-        label: Seitenbild
-        type: object
-        fields:
-          - name: bild
-            label: Bild
-            type: image
-          - name: bild_mobil
-            label: Bild mobil
-            type: image
-          - name: alt
-            label: Bildbeschreibung
-            type: string
       - name: verfuegbarkeit
         label: Verfuegbarkeit
         type: object
@@ -733,19 +720,6 @@ content:
       - name: intro
         label: Einleitung
         type: string
-      - name: seitenbild
-        label: Seitenbild
-        type: object
-        fields:
-          - name: bild
-            label: Bild
-            type: image
-          - name: bild_mobil
-            label: Bild mobil
-            type: image
-          - name: alt
-            label: Bildbeschreibung
-            type: string
       - name: abschnitte
         label: Abschnitte
         type: object
