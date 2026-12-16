@@ -13,7 +13,7 @@ RewriteRule ^ https://www.masuracabins.at%{REQUEST_URI} [L,R=301]
 
 # Alte Adressen der WordPress-Seite → neue Seiten (301)
 Redirect 301 /buchen-und-preise/ /buchen/
-Redirect 301 /preise/ /buchen/
+Redirect 301 /preise/ /buchen/#preise
 Redirect 301 /datenschutzerklaerung/ /datenschutz/
 
 <IfModule mod_expires.c>

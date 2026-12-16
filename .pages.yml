@@ -447,6 +447,26 @@ content:
       - name: fragen
         label: Fragen
         type: string
+      - name: verfuegbarkeit
+        label: Verfuegbarkeit
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: preise
+        label: Preise
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: text
+            label: Text
+            type: text
       - name: direkt
         label: Direkt
         type: object

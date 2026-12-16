@@ -15,6 +15,19 @@
   <p style="margin-top:16px" class="muted">{{ b.fragen }} <a href="https://wa.me/{{ site.whatsapp | wa }}" style="color:var(--ink);font-weight:500">WhatsApp schreiben</a> oder <a href="tel:{{ site.telefon | tel }}" style="color:var(--ink);font-weight:500">{{ site.telefon }}</a></p>
 </section>
 
+<section class="wrap section" id="verfuegbarkeit">
+  <h2>{{ b.verfuegbarkeit.titel }}</h2>
+  <p class="muted" style="max-width:640px">{{ b.verfuegbarkeit.text }}</p>
+  <div class="eb-widget"><div id="ebAvailability"></div></div>
+</section>
+
+<section class="wrap section" id="preise" style="padding-top:0">
+  <h2>{{ b.preise.titel }}</h2>
+  <div class="prose muted" style="max-width:640px">{{ b.preise.text | md | safe }}</div>
+  <div class="eb-widget"><div id="pricesFrame"></div></div>
+  {% include "easybooking-extras.njk" %}
+</section>
+
 <section class="wrap section split" style="align-items:flex-start">
   <h2 style="flex:1 1 320px">{{ b.direkt.titel }}</h2>
   <p class="muted" style="flex:1 1 520px">{{ b.direkt.text }}</p>

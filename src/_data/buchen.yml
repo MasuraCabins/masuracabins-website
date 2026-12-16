@@ -6,6 +6,14 @@ titel: Buche deine Auszeit.
 intro: Wähle Cabin und Reisezeit, den Rest machen wir. Direkt bei uns zahlst du nie mehr als auf Buchungsportalen.
 fragen: "Fragen vorab?"
 
+verfuegbarkeit:
+  titel: Wann ist frei?
+  text: Der Belegungskalender zeigt dir auf einen Blick, wann Mondspitze, Zwölfer und Valbona noch frei sind.
+
+preise:
+  titel: Preise
+  text: Preise pro Nacht und Cabin, je nach Saison und Personenanzahl. Den genauen Preis für deinen Zeitraum inklusive Endreinigung siehst du oben in der Buchung.
+
 direkt:
   titel: Direkt bei uns
   text: Direkt gebucht ist deine Auszeit am günstigsten, und den Restbetrag nach der Anzahlung kannst du gerne auch bar vor Ort bezahlen. Natürlich findest du uns auch auf Airbnb und Booking.com.
