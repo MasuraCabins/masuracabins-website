@@ -46,7 +46,7 @@
 </section>
 
 <section class="wrap section">
-  <h2 style="margin-bottom:40px">{{ c.ausstattung.titel }}</h2>
+  <h2 id="ausstattung" style="margin-bottom:40px;scroll-margin-top:100px">{{ c.ausstattung.titel }}</h2>
   <div class="equip">
     {% for x in c.ausstattung.liste %}<div><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></div>{% endfor %}
   </div>
