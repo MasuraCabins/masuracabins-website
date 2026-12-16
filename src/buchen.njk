@@ -16,7 +16,9 @@
   <p style="margin-top:16px" class="muted">{{ b.fragen }} <a href="https://wa.me/{{ site.whatsapp | wa }}" style="color:var(--ink);font-weight:500">WhatsApp schreiben</a> oder <a href="tel:{{ site.telefon | tel }}" style="color:var(--ink);font-weight:500">{{ site.telefon }}</a></p>
 </section>
 
-<section class="wrap section" id="verfuegbarkeit">
+{% set sb = b.seitenbild %}<div style="margin-top:clamp(48px,6vw,80px)">{% include "seitenbild.njk" %}</div>
+
+<section class="wrap section" id="verfuegbarkeit" style="padding-top:0">
   <h2>{{ b.verfuegbarkeit.titel }}</h2>
   <p class="muted" style="max-width:640px">{{ b.verfuegbarkeit.text }}</p>
   <div class="eb-widget"><div id="ebAvailability"></div></div>
@@ -25,6 +27,12 @@
 <section class="wrap section" id="preise" style="padding-top:0">
   <h2>{{ b.preise.titel }}</h2>
   <div class="prose muted" style="max-width:640px">{{ b.preise.text | md | safe }}</div>
+  <ul class="preis-ueberblick">
+    <li><span>Ab</span><strong>{{ site.preise.ab }} €</strong><span>pro Nacht und Cabin für 2 Personen</span></li>
+    <li><span>Sommer</span><strong>{{ site.preise.sommer }}</strong><span>Mai bis Oktober</span></li>
+    <li><span>Winter</span><strong>{{ site.preise.winter }}</strong><span>Dezember bis März</span></li>
+    <li><span>Weihnachten &amp; Neujahr</span><strong>{{ site.preise.weihnachten }}</strong><span>je weitere Person +{{ site.preise.weitere_person }} € pro Nacht</span></li>
+  </ul>
   <div class="eb-widget"><div id="pricesFrame"></div></div>
   {% include "easybooking-extras.njk" %}
 </section>

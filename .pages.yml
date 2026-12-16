@@ -51,6 +51,31 @@ content:
       - name: route
         label: Route
         type: text
+      - name: preise
+        label: Preise
+        type: object
+        fields:
+          - name: ab
+            label: Ab
+            type: number
+          - name: bis
+            label: Bis
+            type: number
+          - name: sommer
+            label: Sommer
+            type: string
+          - name: winter
+            label: Winter
+            type: string
+          - name: weihnachten
+            label: Weihnachten
+            type: string
+          - name: weitere_person
+            label: Weitere person
+            type: number
+          - name: stand
+            label: Stand
+            type: number
       - name: easybooking
         label: Easybooking
         type: object
@@ -123,14 +148,21 @@ content:
       - name: zahlen
         label: Zahlen
         type: object
-        list: true
         fields:
-          - name: zahl
-            label: Zahl
+          - name: liste
+            label: Liste
+            type: object
+            list: true
+            fields:
+              - name: zahl
+                label: Zahl
+                type: string
+              - name: text
+                label: Text
+                type: text
+          - name: claim
+            label: Claim
             type: string
-          - name: text
-            label: Text
-            type: text
       - name: willkommen
         label: Willkommen
         type: object
@@ -416,9 +448,23 @@ content:
           - name: foto_alt
             label: Foto alt
             type: text
-          - name: plan_hinweis
-            label: Plan hinweis
+      - name: highlights
+        label: Highlights
+        type: object
+        list: true
+        fields:
+          - name: bild
+            label: Bild
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
+          - name: text
+            label: Text
             type: text
+          - name: pointe
+            label: Pointe
+            type: string
       - name: ausstattung
         label: Ausstattung
         type: object
@@ -451,6 +497,9 @@ content:
               - name: motiv
                 label: Bildbeschreibung
                 type: string
+              - name: breit
+                label: Breit
+                type: boolean
       - name: gut_zu_wissen
         label: Gut zu wissen
         type: object
@@ -488,6 +537,19 @@ content:
       - name: fragen
         label: Fragen
         type: string
+      - name: seitenbild
+        label: Seitenbild
+        type: object
+        fields:
+          - name: bild
+            label: Bild
+            type: image
+          - name: bild_mobil
+            label: Bild mobil
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
       - name: verfuegbarkeit
         label: Verfuegbarkeit
         type: object
@@ -508,6 +570,9 @@ content:
           - name: text
             label: Text
             type: text
+          - name: ueberblick
+            label: Ueberblick
+            type: boolean
       - name: direkt
         label: Direkt
         type: object
@@ -571,24 +636,30 @@ content:
       - name: text
         label: Text
         type: text
-      - name: bild_sommer
-        label: Bild sommer
-        type: image
-      - name: alt_sommer
-        label: Alt sommer
-        type: string
-      - name: bild_winter
-        label: Bild winter
-        type: image
-      - name: alt_winter
-        label: Alt winter
-        type: string
+      - name: seitenbild
+        label: Seitenbild
+        type: object
+        fields:
+          - name: paar
+            label: Paar
+            type: object
+            list: true
+            fields:
+              - name: bild
+                label: Bild
+                type: image
+              - name: alt
+                label: Bildbeschreibung
+                type: string
       - name: sommer
         label: Sommer
         type: object
         fields:
           - name: titel
             label: Titel
+            type: string
+          - name: monate
+            label: Monate
             type: string
           - name: liste
             label: Liste
@@ -610,6 +681,9 @@ content:
         fields:
           - name: titel
             label: Titel
+            type: string
+          - name: monate
+            label: Monate
             type: string
           - name: liste
             label: Liste
@@ -659,6 +733,19 @@ content:
       - name: intro
         label: Einleitung
         type: string
+      - name: seitenbild
+        label: Seitenbild
+        type: object
+        fields:
+          - name: bild
+            label: Bild
+            type: image
+          - name: bild_mobil
+            label: Bild mobil
+            type: image
+          - name: alt
+            label: Bildbeschreibung
+            type: string
       - name: abschnitte
         label: Abschnitte
         type: object

@@ -5,22 +5,22 @@ seo:
 hero:
   titel: "Abenteuer beginnen da,\nwo Pläne enden."
   untertitel: Drei einzigartige Ferienhäuser mit dem schönsten Panorama im Brandnertal
-  bild_sommer: /assets/img/hero-sommer.jpg
-  bild_sommer_klein: /assets/img/hero-sommer-1200.jpg
+  bild_sommer: /assets/img/masura-cabins-buerserberg-sommer.jpg
+  bild_sommer_klein: /assets/img/masura-cabins-buerserberg-sommer-1200.jpg
   alt_sommer: Masura Cabin am Hang mit Bergpanorama und Nebel im Tal
-  bild_winter: /assets/img/hero-winter.jpg
-  bild_winter_klein: /assets/img/hero-winter-1200.jpg
+  bild_winter: /assets/img/masura-cabins-buerserberg-winter.jpg
+  bild_winter_klein: /assets/img/masura-cabins-buerserberg-winter-1200.jpg
   alt_winter: Die Masura Cabins im tief verschneiten Hang mit Bergpanorama
 
 zahlen:
-  - zahl: "3"
-    text: Cabins
-  - zahl: "100"
-    text: Panorama
-  - zahl: "0"
-    text: Stress
-  - zahl: ""
-    text: Tage frei vom Alltag.
+  liste:
+    - zahl: "3"
+      text: Cabins
+    - zahl: "100 %"
+      text: Panorama
+    - zahl: "0"
+      text: Stress
+  claim: Tage frei vom Alltag.
 
 willkommen:
   titel: Willkommen in den Masura Cabins
@@ -29,8 +29,8 @@ willkommen:
 
     Ob romantische Auszeit zu zweit, aktiver Bergurlaub oder entspannter Familienurlaub – die Masura Cabins verbinden Komfort, Natur und Privatsphäre zu einem besonderen Urlaubserlebnis in den Bergen.
   button: Ich will mehr wissen!
-  bild: /assets/img/willkommen.jpg
-  bild_klein: /assets/img/willkommen-1200.jpg
+  bild: /assets/img/cabin-terrasse-bergblick.jpg
+  bild_klein: /assets/img/cabin-terrasse-bergblick-1200.jpg
   alt: Terrasse einer Cabin mit Blick über das Tal und die Berge
 
 hideaway:
@@ -38,7 +38,7 @@ hideaway:
   fakten: 2 Schlafzimmer · 1 Bad · 45 m² · 2–4 Gäste
   text: Die nachhaltig gebauten Chalets wurden von regionalen Handwerkern mit viel Liebe zum Detail geschaffen und bieten den perfekten Rückzugsort für alle, die Ruhe, Natur und Design schätzen. Mondspitze, Zwölfer und Valbona sind gleich ausgestattet – nur der Ausblick ist jedes Mal ein anderer.
   link: Das findest du in deiner Cabin
-  bild: /assets/img/hideaway.jpg
+  bild: /assets/img/cabin-wohnraum-holz.jpg
   alt: Wohnraum aus Holz mit Esstisch, Sofa und Sitzfenster
 
 gaestekarte:
@@ -62,8 +62,8 @@ disconnect:
   titel: Disconnect to Reconnect.
   text: Suche dir dein Ferienhaus aus und schalte ab vom Alltag. Verbinde dich mit der Natur.
   button: Buche deine Auszeit!
-  bild: /assets/img/disconnect.jpg
-  bild_klein: /assets/img/disconnect-1200.jpg
+  bild: /assets/img/panoramafenster-auszeit.jpg
+  bild_klein: /assets/img/panoramafenster-auszeit-1200.jpg
   alt: Gast sitzt am Panoramafenster einer Cabin mit Blick auf die Berge
 
 schritte:
@@ -80,8 +80,8 @@ lifestyle:
   kicker: Erlebe den Cabin Lifestyle
   titel: Ankommen und wohlfühlen.
   button: Preise und Verfügbarkeiten
-  bild: /assets/img/lifestyle.jpg
-  bild_klein: /assets/img/lifestyle-mobil.jpg
+  bild: /assets/img/cabin-lifestyle-kaffee.jpg
+  bild_klein: /assets/img/cabin-lifestyle-kaffee-mobil.jpg
   alt: Moccamaster-Kaffeemaschine vor dem Bücherregal in einer Masura Cabin
 
 saison:
@@ -93,7 +93,7 @@ saison:
   sommer:
     - titel: Wandern direkt ab der Cabin
       link: https://www.komoot.com/de-de/user/5120324804562
-      text: Schuhe an und los – viele Wege starten vor der Tür. Unsere Lieblingstouren findest du auf komoot.
+      text: Schuhe an und los – hinter den Cabins geht es quer durch den Wald direkt zum Wanderweg. Unsere Lieblingstouren findest du auf komoot.
       bild: /assets/img/wandern-huette.jpg
       bild_motiv: Wanderpaar rastet vor einer Alphütte im Brandnertal
     - titel: Natur und Bergtouren im Rätikon

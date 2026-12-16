@@ -6,13 +6,14 @@
   <h1>{{ i.titel }}</h1>
   <p class="muted">{{ i.intro }}</p>
 </section>
+{% set sb = i.seitenbild %}{% include "seitenbild.njk" %}
 <section class="infos">
   <div class="list">
     {% for a in i.abschnitte %}
     <details class="acc" id="{{ a.id }}"{% if a.offen %} open{% endif %}>
       <summary>{{ a.titel }}</summary>
       <div class="body prose">
-        {{ a.text | md | safe }}
+        {{ a.text | preise(site) | md | safe }}
       </div>
     </details>
     {% endfor %}
@@ -24,6 +25,6 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{% for a in i.abschnitte %}{"@type":"Question","name":{{ a.titel | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ a.text | json | safe }}}}{% if not loop.last %},{% endif %}
+{% for a in i.abschnitte %}{"@type":"Question","name":{{ a.titel | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ a.text | preise(site) | json | safe }}}}{% if not loop.last %},{% endif %}
 {% endfor %}]}
 </script>

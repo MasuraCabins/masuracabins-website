@@ -14,7 +14,6 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/favicon.png": "favicon.png" });
   eleventyConfig.addPassthroughCopy({ "src/.htaccess": ".htaccess" });
-  eleventyConfig.addPassthroughCopy({ "src/llms.txt": "llms.txt" });
   eleventyConfig.addPassthroughCopy({
     "node_modules/jquery/dist/jquery.min.js": "assets/js/jquery.min.js",
     "node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2": "assets/fonts/jost-400.woff2",
@@ -27,6 +26,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("mdi", (s) => (s ? md.renderInline(String(s)) : ""));
   eleventyConfig.addFilter("tel", (s) => String(s || "").replace(/[^\d+]/g, ""));
   eleventyConfig.addFilter("wa", (s) => String(s || "").replace(/[^\d]/g, ""));
+  // Platzhalter {{PREIS_AB}} usw. in Texten aus site.preise füllen
+  eleventyConfig.addFilter("preise", (t, site) => String(t || "")
+    .replaceAll("{{PREIS_AB}}", site.preise.ab).replaceAll("{{PREIS_SOMMER}}", site.preise.sommer)
+    .replaceAll("{{PREIS_WINTER}}", site.preise.winter).replaceAll("{{PREIS_WEIHNACHTEN}}", site.preise.weihnachten)
+    .replaceAll("{{PREIS_PERSON}}", site.preise.weitere_person));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addGlobalData("buildVersion", () => Date.now().toString(36));
 

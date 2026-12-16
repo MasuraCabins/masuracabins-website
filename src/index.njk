@@ -14,13 +14,12 @@
   <div class="wrap">
     <h1>{{ s.hero.titel }}</h1>
     <p>{{ s.hero.untertitel }}</p>
+    <ul class="hero-facts" aria-label="Masura Cabins in Zahlen">
+      {% for z in s.zahlen.liste %}<li><strong>{{ z.zahl }}</strong> {{ z.text }}</li>{% endfor %}
+    </ul>
+    <p class="hero-claim">{{ s.zahlen.claim }}</p>
   </div>
 </section>
-
-
-<div class="wrap facts">
-  {% for z in s.zahlen %}<div>{% if z.zahl %}<strong>{{ z.zahl }}</strong><span>{{ z.text }}</span>{% else %}<span class="solo">{{ z.text }}</span>{% endif %}</div>{% endfor %}
-</div>
 
 <section class="wrap section">
   <div class="split">
@@ -114,27 +113,4 @@
   </div>
 </section>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LodgingBusiness",
-  "name": "{{ site.name }}",
-  "description": "{{ s.seo.beschreibung }}",
-  "url": "{{ site.url }}/",
-  "image": "{{ site.url }}/assets/img/hero-sommer.jpg",
-  "telephone": "{{ site.telefon }}",
-  "address": {"@type": "PostalAddress", "streetAddress": "{{ site.adresse.strasse }}", "postalCode": "{{ site.adresse.plz }}", "addressLocality": "{{ site.adresse.ort }}", "addressRegion": "Vorarlberg", "addressCountry": "AT"},
-  "checkinTime": "16:00",
-  "checkoutTime": "10:00",
-  "petsAllowed": "Nur in der Cabin Zwölfer",
-  "numberOfRooms": 3,
-  "sameAs": ["{{ site.instagram }}"],
-  "amenityFeature": [
-    {"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Parkplatz", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Wallbox für E-Autos", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Ski- und Bikeraum", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Terrasse mit Panoramablick", "value": true}
-  ]
-}
-</script>
+{% include "ld-betrieb.njk" %}

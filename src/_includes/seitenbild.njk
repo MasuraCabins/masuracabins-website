@@ -1,0 +1,11 @@
+{#- Großes Stimmungsbild über die volle Breite. Erwartet: sb = { bild, bild_mobil, alt } oder sb.paar (zwei Bilder nebeneinander) -#}
+<div class="seitenbild{% if sb.paar %} paar{% endif %}">
+  {% if sb.paar %}
+    {% for p in sb.paar %}<img src="{{ p.bild }}" alt="{{ p.alt }}" loading="lazy">{% endfor %}
+  {% else %}
+  <picture>
+    <source media="(max-width: 800px)" srcset="{{ sb.bild_mobil }}">
+    <img src="{{ sb.bild }}" alt="{{ sb.alt }}" loading="lazy" width="2000" height="875">
+  </picture>
+  {% endif %}
+</div>

@@ -1,0 +1,52 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LodgingBusiness",
+      "@id": "{{ site.url }}/#betrieb",
+      "name": "{{ site.name }}",
+      "description": "{{ start.seo.beschreibung }}",
+      "url": "{{ site.url }}/",
+      "image": ["{{ site.url }}/assets/img/masura-cabins-buerserberg-sommer.jpg", "{{ site.url }}/assets/img/masura-cabins-buerserberg-winter.jpg", "{{ site.url }}/assets/img/ferienhaeuser-brandnertal-reihe.jpg"],
+      "telephone": "{{ site.telefon }}",
+      "priceRange": "{{ site.preise.ab }}–{{ site.preise.bis }} € pro Nacht",
+      "currenciesAccepted": "EUR",
+      "paymentAccepted": "Überweisung, Bar",
+      "address": {"@type": "PostalAddress", "streetAddress": "{{ site.adresse.strasse }}", "postalCode": "{{ site.adresse.plz }}", "addressLocality": "{{ site.adresse.ort }}", "addressRegion": "Vorarlberg", "addressCountry": "AT"},
+      "containedInPlace": {"@type": "Place", "name": "Brandnertal, Vorarlberg"},
+      "checkinTime": "16:00",
+      "checkoutTime": "10:00",
+      "petsAllowed": "Nur in der Cabin Zwölfer (15 € pro Nacht)",
+      "numberOfRooms": 3,
+      "sameAs": ["{{ site.instagram }}", "{{ site.komoot }}"],
+      "amenityFeature": [
+        {% for a in ["WLAN", "Parkplatz", "Wallbox für E-Autos", "Abschließbarer Ski- und Bikeraum", "Skischuhtrockner", "Eigene Terrasse mit Panoramablick", "Grillplatz mit Holz", "Sonnenwiese mit Liegestühlen", "Kinderspielhaus mit Schaukel", "Waschmaschine auf Anfrage", "Bettwäsche und Handtücher inklusive", "Premium Gästekarte ab 2 Nächten inklusive"] %}{"@type": "LocationFeatureSpecification", "name": "{{ a }}", "value": true}{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ],
+      "containsPlace": [
+        {% for c in cabins.ausblicke.cabins %}{
+          "@type": "Accommodation",
+          "@id": "{{ site.url }}/cabins/#{{ c.name | lower }}",
+          "name": "Cabin {{ c.name }}",
+          "description": "{{ c.text }}",
+          "accommodationCategory": "Ferienhaus",
+          "floorSize": {"@type": "QuantitativeValue", "value": 45, "unitCode": "MTK"},
+          "numberOfRooms": 3,
+          "numberOfBedrooms": 2,
+          "numberOfBathroomsTotal": 1,
+          "occupancy": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4},
+          "petsAllowed": {{ "true" if c.name == "Zwölfer" else "false" }},
+          "bed": [{"@type": "BedDetails", "typeOfBed": "Doppelbett", "numberOfBeds": 1}, {"@type": "BedDetails", "typeOfBed": "Stockbett", "numberOfBeds": 1}],
+          "amenityFeature": [
+            {% for a in ["Küche mit Geschirrspüler", "Moccamaster Filterkaffeemaschine", "Regendusche", "TV mit Netflix und Prime", "Marshall Bluetooth-Lautsprecher", "Panoramasitzfenster", "Yogamatte", "Terrasse"] %}{"@type": "LocationFeatureSpecification", "name": "{{ a }}", "value": true}{% if not loop.last %},{% endif %}
+            {% endfor %}
+          ]
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ],
+      "makesOffer": {"@type": "Offer", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": {{ site.preise.ab }}, "maxPrice": {{ site.preise.bis }}, "priceCurrency": "EUR", "unitText": "Nacht, 2 Personen"}, "url": "{{ site.url }}/buchen/"}
+    }
+  ]
+}
+</script>

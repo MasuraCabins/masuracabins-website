@@ -2,25 +2,18 @@
 { layout: "base.njk", permalink: "/gaestekarte/", eleventyComputed: { seo: (d) => d.gaestekarte.seo } }
 ---
 {%- set g = gaestekarte -%}
-<section class="wrap page-head split">
-  <div class="txt stack">
-    <h1>{{ g.titel }}</h1>
-    <div class="prose muted">{{ g.text | md | safe }}</div>
-  </div>
-  <div class="media"><img class="only-sommer" src="{{ g.bild_sommer }}" alt="{{ g.alt_sommer }}" width="1600" height="1067"><img class="only-winter" src="{{ g.bild_winter }}" alt="{{ g.alt_winter }}" width="1600" height="1067"></div>
+<section class="wrap page-head">
+  <h1>{{ g.titel }}</h1>
+  <div class="prose muted" style="max-width:720px">{{ g.text | md | safe }}</div>
 </section>
+{% set sb = g.seitenbild %}{% include "seitenbild.njk" %}
 
-<section class="soft">
-  <div class="wrap section stack">
-    <div class="row-between" style="margin-bottom:0;align-items:center">
-      <h2><span class="only-sommer">{{ g.sommer.titel }}</span><span class="only-winter">{{ g.winter.titel }}</span></h2>
-      <div class="season-switch" role="group" aria-label="Saison wählen">
-        <button type="button" data-set-season="sommer" aria-pressed="false">Sommer</button>
-        <button type="button" data-set-season="winter" aria-pressed="false">Winter</button>
-      </div>
-    </div>
+<section class="wrap" style="padding-bottom:clamp(64px,8vw,110px)">
+  <div class="gk-cols">
     {% for key in ["sommer", "winter"] %}
-    <div class="only-{{ key }}">
+    <div>
+      <h2>{{ g[key].titel }}</h2>
+      <span class="monate">{{ g[key].monate }}</span>
       <ul class="benefits">{% for x in g[key].liste %}<li><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></li>{% endfor %}</ul>
       <p class="muted" style="font-size:16px;margin-top:24px">{{ g[key].hinweis }}</p>
       {% if key == "winter" %}<div class="masura-extra"><strong>{{ start.saison.winter_extra.titel }}</strong><div class="prose muted">{{ start.saison.winter_extra.text | md | safe }}</div></div>{% endif %}
@@ -29,8 +22,8 @@
   </div>
 </section>
 
-<section class="wrap section center">
+<section class="soft"><div class="wrap section center">
   <h2>{{ g.abschluss.titel }}</h2>
   <p class="muted">{{ g.abschluss.text }}</p>
   <a class="btn" href="/buchen/">{{ g.abschluss.button }}</a>
-</section>
+</div></section>

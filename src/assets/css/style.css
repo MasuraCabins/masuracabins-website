@@ -80,11 +80,6 @@ html[data-season=winter] .only-sommer,html[data-season=sommer] .only-winter{disp
 .quickbook .btn{flex:0 0 auto}
 
 /* Zahlen */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 48px;padding-top:56px}
-.facts strong{display:block;font-weight:500;font-size:56px;line-height:1}
-.facts span{color:var(--muted)}
-@media (max-width:700px){.facts{grid-template-columns:repeat(3,1fr);gap:20px}.facts strong{font-size:44px}.facts>div:last-child{grid-column:1/-1}}
-.facts .solo{align-self:end;font-size:22px;color:var(--ink)}
 
 /* Zwei Spalten Text/Bild */
 .split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
@@ -236,9 +231,11 @@ a.card:hover strong{text-decoration:underline;text-underline-offset:3px}
 .masura-extra strong{display:block;margin-bottom:6px}
 
 /* Galerie Cabins */
-.galerie{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.galerie{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:8px}
 .galerie a{display:block;overflow:hidden;cursor:zoom-in}
 .galerie img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform .4s}
+.galerie a.breit{grid-column:span 2}
+.galerie a.breit img{aspect-ratio:2/1}
 .galerie a:hover img{transform:scale(1.04)}
 @media (max-width:700px){.galerie{grid-template-columns:repeat(2,1fr)}}
 .lightbox{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
@@ -250,3 +247,27 @@ a.card:hover strong{text-decoration:underline;text-underline-offset:3px}
 .lb-close{top:8px;right:8px}
 .lb-prev{left:4px;top:50%;transform:translateY(-50%)}
 .lb-next{right:4px;top:50%;transform:translateY(-50%)}
+.hero-facts{list-style:none;margin:36px 0 0;padding:20px 0 0;border-top:1px solid rgba(255,255,255,.45);display:flex;flex-wrap:wrap;gap:0;max-width:620px}
+.hero-facts li{font-size:16px;letter-spacing:.02em;padding:0 22px;border-left:1px solid rgba(255,255,255,.45);line-height:1.2}
+.hero-facts li:first-child{padding-left:0;border-left:0}
+.hero-facts strong{font-size:26px;font-weight:500;margin-right:4px}
+.hero .hero-claim{font-size:16px;margin-top:10px;opacity:.85;letter-spacing:.02em}
+@media (max-width:600px){.hero-facts li{padding:0 12px;font-size:14px}.hero-facts strong{font-size:22px}}
+.highlights figure{margin:0}
+.highlights img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block}
+.highlights figcaption{padding-top:20px}
+.highlights figcaption p{margin:0 0 14px;line-height:1.7}
+.highlights strong{display:block;font-size:clamp(28px,2.6vw,36px);font-weight:500;line-height:1.1}
+.seitenbild{width:100%;height:clamp(300px,40vw,560px);overflow:hidden;display:flex;gap:6px;margin-bottom:clamp(48px,6vw,80px)}
+.seitenbild picture,.seitenbild img{width:100%;height:100%;object-fit:cover;display:block}
+.seitenbild.paar img{width:50%}
+@media (max-width:700px){.seitenbild{height:auto;flex-direction:column}.seitenbild picture img{aspect-ratio:9/10;height:auto}.seitenbild.paar img{width:100%;aspect-ratio:3/2;height:auto}}
+.gk-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+@media (max-width:860px){.gk-cols{grid-template-columns:1fr;gap:56px}}
+.gk-cols h2{margin:0}
+.gk-cols .monate{display:block;font-size:16px;color:var(--muted);margin:6px 0 20px;letter-spacing:.02em}
+.gk-cols .benefits{grid-template-columns:1fr}
+.preis-ueberblick{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.preis-ueberblick li{padding:18px 18px 18px 0;display:flex;flex-direction:column;gap:4px;font-size:15px;color:var(--muted)}
+.preis-ueberblick strong{font-size:26px;font-weight:500;color:var(--ink)}
+@media (max-width:800px){.preis-ueberblick{grid-template-columns:1fr 1fr}}

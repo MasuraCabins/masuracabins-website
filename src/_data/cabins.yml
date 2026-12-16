@@ -6,8 +6,8 @@ kopf:
   kicker: Bürserberg im Brandnertal
   titel: Die Masura Cabins
   fakten: 2 Schlafzimmer · 1 Bad · 45 m² · 2–4 Gäste
-  bild: /assets/img/cabins-reihe.jpg
-  bild_klein: /assets/img/cabins-reihe-1200.jpg
+  bild: /assets/img/ferienhaeuser-brandnertal-reihe.jpg
+  bild_klein: /assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg
   alt: Die drei Masura Cabins in einer Reihe am Hang mit Bergpanorama
 
 lage:
@@ -24,10 +24,23 @@ ausblicke:
       text: In der goldenen Mitte, mit dem „Mehrblick-Faktor“. Nur hier sind Hunde erlaubt, Mondspitze und Valbona bleiben hundefrei.
     - name: Valbona
       text: Für alle, die Natur gern ganz nah haben – das Panoramafenster schaut direkt in den Wald.
-  foto: /assets/img/ausblicke.jpg
-  foto_klein: /assets/img/ausblicke-1200.jpg
+  foto: /assets/img/cabin-essplatz-zwei-fenster.jpg
+  foto_klein: /assets/img/cabin-essplatz-zwei-fenster-1200.jpg
   foto_alt: Essplatz mit Sitzfenster in einer Cabin, Panoramafenster Richtung Tal und zweites Fenster zur Seite
-  plan_hinweis: Alle Cabins blicken mit Terrasse und Panoramafenster nach Osten ins Tal. Die goldenen Fächer zeigen das zweite Fenster – Mondspitze ins Brandnertal, Zwölfer nach Süden, Valbona in den Wald. Pfote = Zwölfer, die Cabin für Gäste mit Hund.
+
+highlights:
+  - bild: /assets/img/cabin-sitzfenster-buecherregal.jpg
+    alt: Sofa, Bücherregal mit Marshall-Lautsprecher und Sitzfenster mit Blick in den Wald
+    text: Entspanne mit einer Tasse Tee und deinem Lieblingsbuch am großen, gemütlichen Sitzfenster mit Panoramablick.
+    pointe: Hygge!
+  - bild: /assets/img/cabin-terrasse-ausblick-raetikon.jpg
+    alt: Blick aus dem Panoramafenster auf die Terrasse und die Berge des Rätikons
+    text: Genieße einen traumhaften Ausblick auf die Bergwelt des Rätikons, auf die Alpenstadt Bludenz und in die Natur.
+    pointe: Pa-no-Ra-ma.
+  - bild: /assets/img/cabin-kueche-mit-aussicht.jpg
+    alt: Küchenzeile mit Herd, Geschirrspüler und Wasserkocher
+    text: Kochen mit Aussicht. Essen mit Aussicht. Spülen mit Aussicht. OK, letzteres übernimmt die Spülmaschine.
+    pointe: Mjam.
 
 ausstattung:
   titel: Das findest du in deiner Cabin
@@ -39,48 +52,58 @@ ausstattung:
     - titel: Badezimmer
       text: WC und Dusche mit Regenbrause.
     - titel: Wohnen
-      text: TV, Marshall Bluetooth-Box, Panoramasitzfenster und Balkon mit Gartenmöbeln und traumhafter Aussicht.
+      text: Panoramasitzfenster, Marshall Bluetooth-Box, Yogamatte und TV mit Netflix und Prime, falls die Aussicht mal nicht so gut ist (dein eigenes Konto brauchst du dafür).
     - titel: Schlafen
       text: Doppelbett in der Galerie, Stockbett in eigenem Zimmer.
-    - titel: Rundherum
-      text: Abschließbarer Ski- und Bike-Raum, Schischuhtrockner, Parkplatz, Wallbox, gemeinschaftlicher Grillplatz und Spielhaus.
+    - titel: Terrasse
+      text: Eigene Terrasse mit Gartenmöbeln und Blick ins Tal, mit Morgensonne.
+    - titel: Draußen
+      text: Sonnenwiese mit Liegestühlen am gemeinsamen Grillplatz (Holz und Anzünder gibt's bei uns), Spielhaus mit Schaukel für Kinder. Hinter den Cabins führt ein Weg quer durch den Wald direkt zum Wanderweg.
+    - titel: Praktisch
+      text: Abschließbarer Ski- und Bike-Raum, Schischuhtrockner, Parkplatz und Wallbox. Eine Waschmaschine gibt es vor Ort, frag einfach bei uns nach.
+    - titel: Inklusive
+      text: Bettwäsche, Handtücher, WLAN und ab 2 Nächten die Premium Gästekarte.
   bilder:
-    - bild: /assets/img/galerie/g01.jpg
-      klein: /assets/img/galerie/g01-t.jpg
-      motiv: Wohnbereich mit Sofa, Bücherregal und Panoramasitzfenster
-    - bild: /assets/img/galerie/g02.jpg
-      klein: /assets/img/galerie/g02-t.jpg
-      motiv: Gemütliche Sofaecke mit Kissen und Bücherregal
-    - bild: /assets/img/galerie/g03.jpg
-      klein: /assets/img/galerie/g03-t.jpg
-      motiv: Blick von oben in den Wohn- und Essbereich
-    - bild: /assets/img/galerie/g04.jpg
-      klein: /assets/img/galerie/g04-t.jpg
-      motiv: Küchenzeile mit Herd, Geschirrspüler und Wasserkocher
-    - bild: /assets/img/galerie/g05.jpg
-      klein: /assets/img/galerie/g05-t.jpg
-      motiv: Moccamaster-Filterkaffeemaschine
-    - bild: /assets/img/galerie/g06.jpg
-      klein: /assets/img/galerie/g06-t.jpg
-      motiv: Essplatz am Fenster mit Blick über das Nebelmeer
-    - bild: /assets/img/galerie/g07.jpg
-      klein: /assets/img/galerie/g07-t.jpg
+    - bild: /assets/img/galerie/panorama-terrasse-nebelmeer.jpg
+      klein: /assets/img/galerie/panorama-terrasse-nebelmeer-t.jpg
+      motiv: Terrasse einer Cabin über dem Nebelmeer bei Sonnenaufgang
+      breit: true
+    - bild: /assets/img/galerie/wohnraum-von-oben.jpg
+      klein: /assets/img/galerie/wohnraum-von-oben-t.jpg
+      motiv: Blick von der Galerie in den Wohn- und Essbereich
+    - bild: /assets/img/galerie/stockbett-kinderzimmer.jpg
+      klein: /assets/img/galerie/stockbett-kinderzimmer-t.jpg
+      motiv: Stockbett im zweiten Schlafzimmer
+    - bild: /assets/img/galerie/doppelbett-galerie.jpg
+      klein: /assets/img/galerie/doppelbett-galerie-t.jpg
       motiv: Doppelbett in der Galerie unter dem Holzdach
-    - bild: /assets/img/galerie/g08.jpg
-      klein: /assets/img/galerie/g08-t.jpg
-      motiv: Frisch bezogenes Bett mit Dachfenster
-    - bild: /assets/img/galerie/g09.jpg
-      klein: /assets/img/galerie/g09-t.jpg
+    - bild: /assets/img/galerie/regendusche.jpg
+      klein: /assets/img/galerie/regendusche-t.jpg
       motiv: Regenbrause im Badezimmer
-    - bild: /assets/img/galerie/g10.jpg
-      klein: /assets/img/galerie/g10-t.jpg
+    - bild: /assets/img/galerie/panorama-terrasse-wald.jpg
+      klein: /assets/img/galerie/panorama-terrasse-wald-t.jpg
+      motiv: Terrasse mit Gartenmöbeln, Wald und Bergblick
+      breit: true
+    - bild: /assets/img/galerie/panorama-nebel-wald-buerserberg.jpg
+      klein: /assets/img/galerie/panorama-nebel-wald-buerserberg-t.jpg
+      motiv: Nebel über dem Wald am Bürserberg
+      breit: true
+    - bild: /assets/img/galerie/wohnzimmer-essplatz.jpg
+      klein: /assets/img/galerie/wohnzimmer-essplatz-t.jpg
+      motiv: Wohnzimmer mit Sofa, Essplatz und Panoramafenster
+    - bild: /assets/img/galerie/badezimmer.jpg
+      klein: /assets/img/galerie/badezimmer-t.jpg
       motiv: Badezimmer mit Dusche und Waschtisch
-    - bild: /assets/img/galerie/g11.jpg
-      klein: /assets/img/galerie/g11-t.jpg
+    - bild: /assets/img/galerie/marshall-lautsprecher.jpg
+      klein: /assets/img/galerie/marshall-lautsprecher-t.jpg
       motiv: Marshall Bluetooth-Lautsprecher im Regal
-    - bild: /assets/img/galerie/g12.jpg
-      klein: /assets/img/galerie/g12-t.jpg
-      motiv: Kaffeemaschine vor dem Bücherregal
+    - bild: /assets/img/galerie/moccamaster-kaffee.jpg
+      klein: /assets/img/galerie/moccamaster-kaffee-t.jpg
+      motiv: Moccamaster-Filterkaffeemaschine
+    - bild: /assets/img/galerie/panorama-balkon-herbst.jpg
+      klein: /assets/img/galerie/panorama-balkon-herbst-t.jpg
+      motiv: Blick von der Terrasse ins herbstliche Brandnertal
+      breit: true
 
 gut_zu_wissen:
   titel: Gut zu wissen

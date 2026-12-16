@@ -1,5 +1,5 @@
 ---js
-{ layout: "base.njk", permalink: "/cabins/", ogImage: "/assets/img/cabins-reihe-1200.jpg", eleventyComputed: { seo: (d) => d.cabins.seo } }
+{ layout: "base.njk", permalink: "/cabins/", ogImage: "/assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg", eleventyComputed: { seo: (d) => d.cabins.seo } }
 ---
 {%- set c = cabins -%}
 <section class="wrap page-head">
@@ -14,7 +14,18 @@
   </picture>
 </div>
 
-<section class="wrap section split" style="align-items:flex-start">
+<section class="wrap section">
+  <div class="grid3 highlights">
+    {% for h in c.highlights %}
+    <figure>
+      <img src="{{ h.bild }}" alt="{{ h.alt }}" loading="lazy" width="1000" height="1000">
+      <figcaption><p class="muted">{{ h.text }}</p><strong>{{ h.pointe }}</strong></figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section split" style="align-items:flex-start;padding-top:0">
   <h2 class="txt" style="flex:1 1 320px">{{ c.lage.titel }}</h2>
   <p class="muted" style="flex:1 1 520px">{{ c.lage.text }}</p>
 </section>
@@ -40,7 +51,7 @@
     {% for x in c.ausstattung.liste %}<div><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></div>{% endfor %}
   </div>
   <div class="galerie" style="margin-top:56px" data-galerie>
-    {% for b in c.ausstattung.bilder %}<a href="{{ b.bild }}" data-index="{{ loop.index0 }}"><img src="{{ b.klein }}" alt="{{ b.motiv }}" loading="lazy" width="700" height="700"></a>{% endfor %}
+    {% for b in c.ausstattung.bilder %}<a href="{{ b.bild }}"{% if b.breit %} class="breit"{% endif %}><img src="{{ b.klein }}" alt="{{ b.motiv }}" loading="lazy" width="{{ 1400 if b.breit else 700 }}" height="700"></a>{% endfor %}
   </div>
   <dialog class="lightbox" aria-label="Bildergalerie">
     <img alt="">
@@ -58,3 +69,5 @@
     <a class="btn" href="/buchen/">{{ c.gut_zu_wissen.button }}</a>
   </div>
 </section>
+
+{% include "ld-betrieb.njk" %}

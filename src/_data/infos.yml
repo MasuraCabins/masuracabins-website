@@ -4,6 +4,10 @@ seo:
 
 titel: Gut zu wissen
 intro: Anreise, Check-in, Ausflüge und alles, was du vor deinem Urlaub wissen willst.
+seitenbild:
+  bild: /assets/img/cabins-buerserberg-aussen.jpg
+  bild_mobil: /assets/img/cabins-buerserberg-aussen-mobil.jpg
+  alt: Die drei Masura Cabins am Waldrand in Bürserberg mit Weg und Wiese
 
 # Jeder Abschnitt ist ein aufklappbarer Punkt. Text in Markdown: **fett**, - Aufzählung, [Link](https://…)
 abschnitte:
@@ -32,8 +36,11 @@ abschnitte:
     text: |
       Jede der drei Cabins hat 45 m², zwei Schlafzimmer und Platz für bis zu 4 Personen – ideal für Paare, auch für kleine Familien.
 
-      - **Für Familien:** Reisebett und Hochstuhl kostenlos auf Anfrage
-      - **Draußen:** private Terrasse mit Panoramablick, gemeinsame Grillstelle am Plateau (Holz stellen wir auf Anfrage bereit), Kinderspielhaus
+      - **Für Familien:** Reisebett und Hochstuhl kostenlos auf Anfrage, Spielhaus mit Schaukel
+      - **Draußen:** eigene Terrasse mit Panoramablick, Sonnenwiese mit Liegestühlen am gemeinsamen Grillplatz – Holz und Anzünder gibt's bei uns
+      - **Fernsehen:** TV mit Netflix und Prime, falls die Aussicht mal nicht so gut ist – dafür brauchst du dein eigenes Konto
+      - **Yoga:** in jeder Cabin liegt eine Yogamatte bereit
+      - **Wäsche:** eine Waschmaschine gibt es vor Ort, frag einfach bei uns nach
       - **Sport:** abschließbarer Ski- und Bikeraum, im Winter beheizter Skischuhtrockner
       - **E-Auto:** Wallbox am Parkplatz – bitte vorher melden, Bezahlung bar
       - **Wasser:** aus dem Hahn fließt Bergquellwasser aus dem Rätikon – Wasserflaschen musst du keine mitbringen
@@ -52,7 +59,7 @@ abschnitte:
   - id: wandern
     titel: "Wandern: unsere Lieblingstouren"
     text: |
-      Im Sommer startest du direkt bei der Cabin. Mit der Premium-Gästekarte fährst du zusätzlich gratis mit den Bergbahnen Brandnertal, der Lünerseebahn und der Muttersbergbahn.
+      Im Sommer startest du direkt bei der Cabin: Hinter den Cabins führt ein Weg quer durch den Wald direkt zum Wanderweg. Mit der Premium-Gästekarte fährst du zusätzlich gratis mit den Bergbahnen Brandnertal, der Lünerseebahn und der Muttersbergbahn.
 
       - **Bergtouren und Hütten:** Mondspitze (Gipfeltour mit Weitblick übers Tal), Oberzalimhütte, Rund um den Lünersee, Sarotlahütte
       - **Kleine Wanderungen:** Mottakopfweg (Panoramaweg), Alpe Rona (ca. 30 Min.), Furkla Alpe, Bürser Schlucht (ca. 2 Std.)
@@ -72,7 +79,7 @@ abschnitte:
   - id: einkaufen
     titel: Einkaufen
     text: |
-      Den nächsten Einkauf gibt es 200 m entfernt im Selbstbedienungs-Kühlschrank beim Bauern nebenan. Dort gibt es legefrische Bio-Eier, Fleisch und Käse, bezahlt wird bar. Der Dorfladen beim Gemeindeamt (950 m) hat ab 6 Uhr frische Brötchen (begrenzte Auswahl) und fast alles für den täglichen Bedarf, eine größere Auswahl hat der Bäcker Ruetz in Bürs. Für den Großeinkauf liegt der Zimbapark in Bürs 6 km entfernt, Aldi und Lidl findest du in Bürs und Bludenz.
+      Den nächsten Einkauf gibt es 200 m entfernt im Selbstbedienungs-Kühlschrank beim Bauern nebenan. Dort gibt es legefrische Bio-Eier, Fleisch und Käse, bezahlt wird bar. Der Dorfladen beim Gemeindeamt (950 m) hat ab 6 Uhr frische Brötchen (begrenzte Auswahl) und fast alles für den täglichen Bedarf, eine größere Auswahl hat der Bäcker Ruetz in Bürs – **der hat auch am Sonntag geöffnet**. Für den größeren Einkauf fährst du zum Spar in Brand oder in den Zimbapark in Bürs (6 km), Aldi und Lidl findest du in Bürs und Bludenz.
 
   - id: essen
     titel: Essen gehen, Schwimmen und Wellness
@@ -82,6 +89,11 @@ abschnitte:
       - **Bludenz:** Da Nello, Yaki, Koi Asia Kitchen
 
       Im Sommer ist das Alvierbad in Brand mit der Gästekarte gratis. Für Regentage und den Winter: Val Blu in Bludenz (Erlebnisbad und Sauna, einmal pro Aufenthalt gratis), Hotel Valavier und Hotel Walliserhof in Brand, Amrai Suites in Schruns.
+
+  - id: preise
+    titel: Was kostet eine Nacht?
+    text: |
+      Eine Cabin kostet ab {{PREIS_AB}} € pro Nacht für 2 Personen. Im Sommer liegen die Preise bei etwa {{PREIS_SOMMER}}, im Winter bei etwa {{PREIS_WINTER}}, über Weihnachten und Neujahr bei {{PREIS_WEIHNACHTEN}}. Jede weitere Person kostet {{PREIS_PERSON}} € pro Nacht, dazu kommen Endreinigung und Gästetaxe. Bettwäsche, Handtücher, WLAN und ab 2 Nächten die Premium Gästekarte sind inklusive. Den genauen Preis für deinen Zeitraum siehst du unter [Preise & Buchen](/buchen/#preise).
 
   - id: storno
     titel: Bezahlung, Endreinigung und Storno

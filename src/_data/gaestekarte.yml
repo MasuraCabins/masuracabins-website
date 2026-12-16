@@ -4,13 +4,16 @@ seo:
 
 titel: Premium Gästekarte
 text: "**Bergbahnen inklusive:** Ab 2 Nächten ist die Premium Gästekarte des Brandnertals bei uns im Preis enthalten, digital auf deinem Handy. Damit fährst du als Fußgänger gratis mit den Bergbahnen, und viele weitere Angebote der Region sind ohne Aufpreis dabei."
-bild_sommer: /assets/img/bergbahn-sommer.jpg
-alt_sommer: Familie beim Wandern an der Bergstation der Panoramabahn im Brandnertal
-bild_winter: /assets/img/rodeln.jpg
-alt_winter: Rodeln auf der Strecke zur Schattenlaganthütte im Brandnertal
+seitenbild:
+  paar:
+    - bild: /assets/img/bergbahn-sommer.jpg
+      alt: Familie beim Wandern an der Bergstation der Panoramabahn im Brandnertal
+    - bild: /assets/img/rodeln.jpg
+      alt: Rodeln auf der Strecke zur Schattenlaganthütte im Brandnertal
 
 sommer:
-  titel: Im Sommer (Mai bis Oktober)
+  titel: Im Sommer
+  monate: Mai bis Oktober
   liste:
     - titel: Bergbahnen
       text: Bergbahnen Brandnertal, Lünerseebahn und Muttersbergbahn als Fußgänger gratis
@@ -25,7 +28,8 @@ sommer:
   hinweis: Die Leistungen gelten zu den Betriebszeiten der Bergbahnen.
 
 winter:
-  titel: Im Winter (Dezember bis März)
+  titel: Im Winter
+  monate: Dezember bis März
   liste:
     - titel: Bergbahnen
       text: Bergbahnen Brandnertal und Muttersbergbahn als Fußgänger gratis
