@@ -45,14 +45,42 @@ ausstattung:
     - titel: Rundherum
       text: Abschließbarer Ski- und Bike-Raum, Schischuhtrockner, Parkplatz, Wallbox, gemeinschaftlicher Grillplatz und Spielhaus.
   bilder:
-    - bild: /assets/img/kueche.jpg
-      motiv: Küchenzeile mit Geschirrspüler und 4-Platten-Herd
-    - bild: /assets/img/bett.jpg
+    - bild: /assets/img/galerie/g01.jpg
+      klein: /assets/img/galerie/g01-t.jpg
+      motiv: Wohnbereich mit Sofa, Bücherregal und Panoramasitzfenster
+    - bild: /assets/img/galerie/g02.jpg
+      klein: /assets/img/galerie/g02-t.jpg
+      motiv: Gemütliche Sofaecke mit Kissen und Bücherregal
+    - bild: /assets/img/galerie/g03.jpg
+      klein: /assets/img/galerie/g03-t.jpg
+      motiv: Blick von oben in den Wohn- und Essbereich
+    - bild: /assets/img/galerie/g04.jpg
+      klein: /assets/img/galerie/g04-t.jpg
+      motiv: Küchenzeile mit Herd, Geschirrspüler und Wasserkocher
+    - bild: /assets/img/galerie/g05.jpg
+      klein: /assets/img/galerie/g05-t.jpg
+      motiv: Moccamaster-Filterkaffeemaschine
+    - bild: /assets/img/galerie/g06.jpg
+      klein: /assets/img/galerie/g06-t.jpg
+      motiv: Essplatz am Fenster mit Blick über das Nebelmeer
+    - bild: /assets/img/galerie/g07.jpg
+      klein: /assets/img/galerie/g07-t.jpg
       motiv: Doppelbett in der Galerie unter dem Holzdach
-    - bild: /assets/img/regendusche.jpg
-      motiv: Regendusche im Badezimmer
-    - bild: /assets/img/sitzfenster.jpg
-      motiv: Sofa, Bücherregal und Panoramasitzfenster
+    - bild: /assets/img/galerie/g08.jpg
+      klein: /assets/img/galerie/g08-t.jpg
+      motiv: Frisch bezogenes Bett mit Dachfenster
+    - bild: /assets/img/galerie/g09.jpg
+      klein: /assets/img/galerie/g09-t.jpg
+      motiv: Regenbrause im Badezimmer
+    - bild: /assets/img/galerie/g10.jpg
+      klein: /assets/img/galerie/g10-t.jpg
+      motiv: Badezimmer mit Dusche und Waschtisch
+    - bild: /assets/img/galerie/g11.jpg
+      klein: /assets/img/galerie/g11-t.jpg
+      motiv: Marshall Bluetooth-Lautsprecher im Regal
+    - bild: /assets/img/galerie/g12.jpg
+      klein: /assets/img/galerie/g12-t.jpg
+      motiv: Kaffeemaschine vor dem Bücherregal
 
 gut_zu_wissen:
   titel: Gut zu wissen

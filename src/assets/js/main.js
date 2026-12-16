@@ -33,4 +33,33 @@
     });
   });
 
+
+  // Bildergalerie mit Großansicht
+  document.querySelectorAll("[data-galerie]").forEach(function (g) {
+    var dlg = g.nextElementSibling;
+    if (!dlg || !dlg.showModal) return;
+    var links = Array.prototype.slice.call(g.querySelectorAll("a"));
+    var img = dlg.querySelector("img"), cap = dlg.querySelector(".lb-cap"), i = 0;
+    function show(n) {
+      i = (n + links.length) % links.length;
+      img.src = links[i].href; img.alt = links[i].querySelector("img").alt; cap.textContent = img.alt;
+    }
+    links.forEach(function (a, n) {
+      a.addEventListener("click", function (e) { e.preventDefault(); show(n); dlg.showModal(); });
+    });
+    dlg.querySelector(".lb-close").onclick = function () { dlg.close(); };
+    dlg.querySelector(".lb-prev").onclick = function () { show(i - 1); };
+    dlg.querySelector(".lb-next").onclick = function () { show(i + 1); };
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") show(i - 1);
+      if (e.key === "ArrowRight") show(i + 1);
+    });
+    var x0 = null;
+    dlg.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    dlg.addEventListener("touchend", function (e) {
+      if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) show(dx < 0 ? i + 1 : i - 1); x0 = null;
+    });
+  });
 })();

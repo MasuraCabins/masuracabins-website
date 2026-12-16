@@ -39,9 +39,16 @@
   <div class="equip">
     {% for x in c.ausstattung.liste %}<div><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></div>{% endfor %}
   </div>
-  <div class="gallery4" style="margin-top:56px">
-    {% for b in c.ausstattung.bilder %}{% if b.bild %}<img src="{{ b.bild }}" alt="{{ b.motiv }}" loading="lazy">{% else %}<div class="ph">{{ b.motiv }}</div>{% endif %}{% endfor %}
+  <div class="galerie" style="margin-top:56px" data-galerie>
+    {% for b in c.ausstattung.bilder %}<a href="{{ b.bild }}" data-index="{{ loop.index0 }}"><img src="{{ b.klein }}" alt="{{ b.motiv }}" loading="lazy" width="700" height="700"></a>{% endfor %}
   </div>
+  <dialog class="lightbox" aria-label="Bildergalerie">
+    <img alt="">
+    <p class="lb-cap"></p>
+    <button type="button" class="lb-close" aria-label="Schließen">×</button>
+    <button type="button" class="lb-prev" aria-label="Vorheriges Bild">‹</button>
+    <button type="button" class="lb-next" aria-label="Nächstes Bild">›</button>
+  </dialog>
 </section>
 
 <section class="soft">

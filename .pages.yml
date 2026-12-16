@@ -415,7 +415,7 @@ content:
             type: string
           - name: foto_alt
             label: Foto alt
-            type: string
+            type: text
           - name: plan_hinweis
             label: Plan hinweis
             type: text
@@ -445,6 +445,9 @@ content:
               - name: bild
                 label: Bild
                 type: image
+              - name: klein
+                label: Klein
+                type: string
               - name: motiv
                 label: Bildbeschreibung
                 type: string
