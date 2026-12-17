@@ -4,9 +4,11 @@
 # Variable SITE_ENV (Settings → Variables): "test" = Testseite (nicht in Google), "live" = echte Seite.
 name: Website bauen und hochladen
 
-# Vorerst nur manuell starten (Actions → „Website bauen und hochladen“ → Run workflow),
-# bis der FTP-Zugang bei World4You geklärt ist.
+# Läuft automatisch bei jeder Änderung (auch aus Pages CMS) und kann manuell gestartet werden.
+# Server: ftp79.world4you.com (der allgemeine ftp.world4you.com nimmt Unterzugänge nicht an).
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
