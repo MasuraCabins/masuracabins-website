@@ -22,6 +22,8 @@ Redirect 301 /premium-gaestekarte/ /gaestekarte/
 Redirect 301 /ueber-uns/ /kontakt/
 Redirect 301 /news/ /
 Redirect 301 /home-alternate/ /
+Redirect 301 /allgemeine-geschaeftsbedingungen/ /infos/#storno
+Redirect 301 /broetchen-bestellen/ /infos/#einkaufen
 # Beispielbeiträge des alten Themes: gibt es nicht mehr
 Redirect gone /hallo-welt/
 Redirect gone /lessons-in-proportion-scale-and-materials/

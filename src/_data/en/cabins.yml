@@ -1,0 +1,111 @@
+seo:
+  titel: The cabins – amenities and location | Masura Cabins Bürserberg
+  beschreibung: "Mondspitze, Zwölfer and Valbona: three identically equipped wooden holiday homes with 45 m², 2 bedrooms and a panoramic window. Dogs only in Zwölfer."
+
+kopf:
+  kicker: Bürserberg in the Brandnertal
+  titel: The Masura Cabins
+  fakten: 2 bedrooms · 1 bathroom · 45 m² · 2–4 guests
+  bild: /assets/img/ferienhaeuser-brandnertal-reihe.jpg
+  bild_klein: /assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg
+  alt: The three Masura Cabins in a row on the hillside with mountain panorama
+
+lage:
+  titel: Nestled in stunning mountain scenery
+  text: The Masura Cabins are three modern holiday homes on the Bürserberg plateau at around 900 m above sea level. From here you look out over the alpine town of Bludenz and into three valleys – from the Brandnertal all the way to the Arlberg. They are the perfect base for hiking, skiing and mountain-bike adventures right on the doorstep. Enjoy the peace of the mountains, the unique view and being close to the best of Vorarlberg’s nature and leisure activities.
+
+ausblicke:
+  titel: Three cabins, three views
+  intro: "Every cabin has a terrace and a panoramic window facing the valley with morning sun. The difference is the second window:"
+  cabins:
+    - name: Mondspitze
+      text: The southernmost cabin, with a huge panoramic window looking into the Brandnertal – almost like a living painting.
+    - name: Zwölfer
+      text: Right in the middle, with the “more-view factor”. Dogs are only allowed here – Mondspitze and Valbona stay dog-free.
+    - name: Valbona
+      text: For everyone who likes nature up close – the panoramic window looks straight into the forest.
+  foto: /assets/img/cabin-essplatz-zwei-fenster.jpg
+  foto_klein: /assets/img/cabin-essplatz-zwei-fenster-1200.jpg
+  foto_alt: Dining area with window seat in a cabin, panoramic window towards the valley and a second window to the side
+
+highlights:
+  - bild: /assets/img/cabin-sitzfenster-lesen.jpg
+    alt: Guest reading a book at the window seat with a view into the forest
+    text: Relax with a cup of tea and your favourite book at the big, cosy window seat with a panoramic view.
+    pointe: Hygge!
+  - bild: /assets/img/cabin-terrasse-ausblick-raetikon.jpg
+    alt: View from the panoramic window onto the terrace and the Rätikon mountains
+    text: Enjoy a breathtaking view of the Rätikon mountains, the alpine town of Bludenz and nature all around.
+    pointe: Pa-no-Ra-ma.
+  - bild: /assets/img/cabin-essen-mit-aussicht.jpg
+    alt: Table set with pasta and juice by the window with a view of the greenery
+    text: Cooking with a view. Eating with a view. Washing up with a view. OK, the dishwasher takes care of that last one.
+    pointe: Yum.
+
+ausstattung:
+  titel: What you’ll find in your cabin
+  liste:
+    - titel: Kitchen
+      text: Dishwasher, 4-ring hob, microwave, kettle, crockery and cooking utensils. Salt, pepper, vinegar, oil and washing-up liquid are provided.
+    - titel: Coffee
+      text: Moccamaster filter coffee machine, Bialetti stovetop espresso maker and Bodum French press.
+    - titel: Bathroom
+      text: Toilet and shower with rain shower head.
+    - titel: Living
+      text: Panoramic window seat, Marshall Bluetooth speaker, yoga mat and a TV with Netflix and Prime, in case the view isn’t great for once (you’ll need your own account).
+    - titel: Sleeping
+      text: Double bed on the gallery, bunk bed in a separate room.
+    - titel: Terrace
+      text: Private terrace with garden furniture, a view of the valley and morning sun.
+    - titel: Outdoors
+      text: Sunny lawn with loungers at the shared barbecue area (firewood and firelighters provided), playhouse with swing for kids. Behind the cabins a path leads through the forest straight to the hiking trail.
+    - titel: Practical
+      text: Lockable ski and bike room with pump, workstand and basic tools, ski boot dryer, parking and EV wallbox. There is a washing machine on site – just ask us.
+    - titel: Included
+      text: Bed linen, towels, Wi-Fi and, from 2 nights, the Premium Guest Card.
+  bilder:
+    - bild: /assets/img/galerie/panorama-terrasse-nebelmeer.jpg
+      klein: /assets/img/galerie/panorama-terrasse-nebelmeer-t.jpg
+      motiv: Cabin terrace above a sea of fog at sunrise
+      breit: true
+    - bild: /assets/img/galerie/wohnraum-von-oben.jpg
+      klein: /assets/img/galerie/wohnraum-von-oben-t.jpg
+      motiv: View from the gallery into the living and dining area
+    - bild: /assets/img/galerie/stockbett-zweites-zimmer.jpg
+      klein: /assets/img/galerie/stockbett-zweites-zimmer-t.jpg
+      motiv: Bunk bed in the second bedroom
+    - bild: /assets/img/galerie/doppelbett-galerie.jpg
+      klein: /assets/img/galerie/doppelbett-galerie-t.jpg
+      motiv: Double bed on the gallery under the wooden roof
+    - bild: /assets/img/galerie/regendusche.jpg
+      klein: /assets/img/galerie/regendusche-t.jpg
+      motiv: Rain shower in the bathroom
+    - bild: /assets/img/galerie/panorama-terrasse-wald.jpg
+      klein: /assets/img/galerie/panorama-terrasse-wald-t.jpg
+      motiv: Terrace with garden furniture, forest and mountain view
+      breit: true
+    - bild: /assets/img/galerie/panorama-nebel-wald-buerserberg.jpg
+      klein: /assets/img/galerie/panorama-nebel-wald-buerserberg-t.jpg
+      motiv: Mist over the forest at Bürserberg
+      breit: true
+    - bild: /assets/img/galerie/kueche-mit-holzwand.jpg
+      klein: /assets/img/galerie/kueche-mit-holzwand-t.jpg
+      motiv: Kitchenette with dishwasher and hob against the wooden wall
+    - bild: /assets/img/galerie/badezimmer.jpg
+      klein: /assets/img/galerie/badezimmer-t.jpg
+      motiv: Bathroom with shower and washbasin
+    - bild: /assets/img/galerie/marshall-lautsprecher.jpg
+      klein: /assets/img/galerie/marshall-lautsprecher-t.jpg
+      motiv: Marshall Bluetooth speaker on the shelf
+    - bild: /assets/img/galerie/moccamaster-kaffee.jpg
+      klein: /assets/img/galerie/moccamaster-kaffee-t.jpg
+      motiv: Moccamaster filter coffee machine
+    - bild: /assets/img/galerie/panorama-balkon-herbst.jpg
+      klein: /assets/img/galerie/panorama-balkon-herbst-t.jpg
+      motiv: View from the terrace into the autumn Brandnertal
+      breit: true
+
+gut_zu_wissen:
+  titel: Good to know
+  text: Coffee comes from the Moccamaster, Bialetti or French press – no capsules. Your first batch of coffee is on us. A travel cot and high chair are available free of charge on request.
+  button: Book your cabin now!

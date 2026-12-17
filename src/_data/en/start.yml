@@ -1,0 +1,132 @@
+seo:
+  titel: Masura Cabins – Holiday homes with a view in Bürserberg, Brandnertal, Austria
+  beschreibung: Three modern wooden holiday homes for 2–4 guests in Bürserberg in the Brandnertal, Vorarlberg, Austria. Panoramic views, hiking from the door, ski lift within walking distance, Premium Guest Card included.
+
+hero:
+  titel: "Adventure begins\nwhere plans end."
+  untertitel: Three unique holiday homes with the best view in the Brandnertal
+  bild_sommer: /assets/img/masura-cabins-buerserberg-sommer.jpg
+  bild_sommer_klein: /assets/img/masura-cabins-buerserberg-sommer-1200.jpg
+  alt_sommer: Masura Cabin on the hillside with mountain panorama and mist in the valley
+  bild_winter: /assets/img/masura-cabins-buerserberg-winter.jpg
+  bild_winter_klein: /assets/img/masura-cabins-buerserberg-winter-1200.jpg
+  alt_winter: The Masura Cabins on a deep-snow hillside with mountain panorama
+
+zahlen:
+  liste:
+    - zahl: "3"
+      text: Cabins
+    - zahl: "100 %"
+      text: View
+    - zahl: "0"
+      text: Stress
+  claim: Days off from everyday life.
+
+willkommen:
+  titel: Welcome to the Masura Cabins
+  text: |
+    We make more room for you – for free time, relaxed moments and the pure here and now. In Bürserberg in the Brandnertal, right in the heart of Vorarlberg, our three Masura Cabins are waiting for you – modern wooden holiday homes with a stunning panoramic view of the mountains.
+
+    Whether it’s a romantic getaway for two, an active mountain holiday or a relaxed family break – the Masura Cabins combine comfort, nature and privacy into a very special holiday in the mountains.
+  button: Tell me more!
+  bild: /assets/img/cabin-terrasse-bergblick.jpg
+  bild_klein: /assets/img/cabin-terrasse-bergblick-1200.jpg
+  alt: Cabin terrace overlooking the valley and the mountains
+
+hideaway:
+  titel: Your cosy hideaway
+  fakten: 2 bedrooms · 1 bathroom · 45 m² · 2–4 guests
+  text: Built sustainably by local craftspeople with great attention to detail, our chalets are the perfect retreat for anyone who loves peace, nature and design. Mondspitze, Zwölfer and Valbona are equipped identically – only the view is different every time.
+  link: What you’ll find in your cabin
+  bild: /assets/img/cabin-wohnraum-holz.jpg
+  alt: Guest with a mug at the window seat, dining table and sofa in the sunny wooden living room
+
+gaestekarte:
+  titel: Premium Guest Card
+  text: "**Mountain lifts included:** From 2 nights you get the Brandnertal Premium Guest Card – ride the mountain lifts for free as a pedestrian and enjoy many more free services and perks during your stay."
+  top_sommer:
+    - Bergbahnen Brandnertal, Lünerseebahn and Muttersbergbahn free for pedestrians
+    - Free entry to the Alvierbad outdoor pool in Brand
+    - Free buses and trains throughout Vorarlberg
+  top_winter:
+    - Bergbahnen Brandnertal and Muttersbergbahn free for pedestrians
+    - Free skiing on the Schedlerhof lift, free toboggan pass and toboggan rental
+    - Free buses and trains throughout Vorarlberg
+  link: All Premium Guest Card benefits
+  bild_sommer: /assets/img/bergbahn-sommer.jpg
+  alt_sommer: Family hiking at the top station of the Panoramabahn in the Brandnertal
+  bild_winter: /assets/img/bergbahn-winter.jpg
+  alt_winter: Family on the Glattjochbahn chairlift in the Brandnertal ski area
+
+disconnect:
+  titel: Disconnect to Reconnect.
+  text: Pick your holiday home and switch off from everyday life. Reconnect with nature.
+  button: Book your getaway!
+  bild: /assets/img/panoramafenster-auszeit.jpg
+  bild_klein: /assets/img/panoramafenster-auszeit-1200.jpg
+  alt: Guest sitting at the panoramic window of a cabin with a view of the mountains
+
+schritte:
+  titel: How to get away!
+  liste:
+    - titel: Book your getaway.
+      text: Choose your cabin and your dates. You’re only a few clicks away ;)
+    - titel: We take care of the rest.
+      text: We’ll get in touch with everything you need to know for your time out with us.
+    - titel: Arrive and put your feet up.
+      text: Get cosy or spend time in nature. We have everything you need – and nothing you don’t.
+
+lifestyle:
+  kicker: Experience the cabin lifestyle
+  titel: Arrive and feel at home.
+  button: Prices and availability
+  bild: /assets/img/cabin-lifestyle-kaffee.jpg
+  bild_klein: /assets/img/cabin-lifestyle-kaffee-mobil.jpg
+  alt: Moccamaster coffee machine in front of the bookshelf in a Masura Cabin
+
+saison:
+  titel_sommer: Summer in the Brandnertal
+  titel_winter: Winter in the Brandnertal
+  mehr_button: More activities
+  mehr_sommer: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
+  mehr_winter: https://www.vorarlberg-alpenregion.at/de/winterwelt/outdoor-abenteuer-in-vorarlberg.html
+  sommer:
+    - titel: Hiking straight from the cabin
+      link: https://www.komoot.com/user/5120324804562
+      text: Lace up and go – behind the cabins a path leads through the forest straight to the hiking trail. You’ll find our favourite tours on komoot.
+      bild: /assets/img/wandern-huette.jpg
+      bild_motiv: Hiking couple taking a break in front of an alpine hut in the Brandnertal
+    - titel: Nature and mountain tours in the Rätikon
+      link: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
+      text: From easy alpine walks to summit and hut tours.
+      bild: /assets/img/luenersee.jpg
+      bild_motiv: Hiker with a backpack above Lake Lünersee in autumn
+    - titel: Biking and bike park
+      link: https://www.bikepark-brandnertal.at/
+      text: Singletrails and the Bikepark Brandnertal close by.
+      bild: /assets/img/biken.jpg
+      bild_motiv: Mountain biker jumping in the Bikepark Brandnertal
+      bild_position: 24% 50%
+  winter_extra:
+    titel: "Only for our guests: Wallride Bike & Snow Store"
+    text: "In winter you get 20 % off ski rental and a free ski depot at the Wallride Bike & Snow Store on the Tschengla. You can book your equipment in advance at [wallride.at](https://www.wallride.at)."
+  skiticket:
+    titel: "Ski passes: book early and save"
+    text: "Bergbahnen Brandnertal uses dynamic pricing: the earlier you buy your ski pass, the cheaper it is. On top of that, every ticket bought online is 8 % off. So it’s best to get your pass right after booking your cabin."
+  winter:
+    - titel: Skiing right from the door
+      link: https://www.vorarlberg-alpenregion.at/de/brandnertal/bergbahnen-brandnertal-winter.html
+      text: Walk to the Einhornbahn I, ride the “old lady” chairlift up to the Tschengla and continue on the new Loischkopfbahn gondola.
+      bild: /assets/img/skifahren.jpg
+      bild_motiv: Child and adult skiing in powder snow
+      bild_position: 86% 50%
+    - titel: Nature off the slopes
+      link: https://www.vorarlberg-alpenregion.at/de/brandnertal/erlebnisse-im-winter.html
+      text: Winter hiking, tobogganing and cross-country skiing in peaceful mountain scenery.
+      bild: /assets/img/winterwandern.jpg
+      bild_motiv: Two hikers on the snowy path to the Schattenlagant hut
+    - titel: Ski touring
+      link: https://www.vorarlberg-alpenregion.at/de/tours/faregg-tour-buerserberg.html
+      text: Untracked powder in the Rätikon for everyone who likes to earn their turns.
+      bild: /assets/img/skitour.jpg
+      bild_motiv: Ski tourers climbing in the Brandnertal

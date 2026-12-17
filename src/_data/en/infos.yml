@@ -1,0 +1,126 @@
+seo:
+  titel: Info on getting here, check-in, skiing and hiking – Masura Cabins
+  beschreibung: Getting to Bürserberg, check-in, holidays with your dog, skiing with the new Loischkopfbahn, Bikepark Brandnertal, hiking tips, buses without a car, shopping, restaurants and cancellation terms.
+
+titel: Good to know
+intro: Getting here, check-in, day trips and everything you want to know before your holiday.
+
+abschnitte:
+  - id: anreise
+    titel: Location and getting here
+    offen: true
+    text: |
+      The Masura Cabins are located on the Bürserberg plateau in the Brandnertal (Vorarlberg, Austria) at around 900 m above sea level, 6 km from Bludenz. From here you look out over the alpine town of Bludenz and into three valleys – from the Brandnertal all the way to the Arlberg. Address: Matin 33d, 6707 Bürserberg, Austria.
+
+      - **By car:** From Germany via the A14 to the Brandnertal exit, from the east through the Arlberg tunnel to Bludenz-Bürs, then follow the signs to the Brandnertal. Free parking in front of the main house or above on the small rise (only on the paved road), from there it’s about 50 m on foot, slightly uphill. Please don’t drive up the gravel path to the cabins.
+      - **By train and bus:** Train to Bludenz, then bus 580 towards Brand to the stop “Museum Bürserberg” and about 5 minutes on foot, or take a taxi.
+      - **By plane:** Altenrhein 80 km, Friedrichshafen 95 km, Innsbruck 135 km, Memmingen 136 km, Zurich 150 km, Munich 280 km.
+
+  - id: checkin
+    titel: Check-in and check-out
+    text: |
+      Check-in from 4 pm, check-out by 10 am. Check-in and check-out are contactless: we send you the access code shortly before you arrive, and when you leave you put the key in the key box. If you arrive after 6 pm, please let us know. Guest registration is done easily via online check-in.
+
+  - id: hund
+    titel: Holidays with your dog
+    text: |
+      Dogs are only allowed in Cabin **Zwölfer**; Mondspitze and Valbona stay dog-free. The dog costs €15 per night, whether you book directly or through a booking platform.
+
+  - id: cabins
+    titel: In the cabins
+    text: |
+      Each of the three cabins has 45 m², two bedrooms and room for up to 4 people – ideal for couples and small families.
+
+      - **For families:** travel cot and high chair free of charge on request, playhouse with swing
+      - **Outdoors:** private terrace with panoramic view, sunny lawn with loungers at the shared barbecue area – firewood and firelighters provided
+      - **TV:** TV with Netflix and Prime, in case the view isn’t great for once – you’ll need your own account
+      - **Yoga:** there’s a yoga mat in every cabin
+      - **Laundry:** there is a washing machine on site, just ask us
+      - **Sports:** lockable ski and bike room, heated ski boot dryer in winter
+      - **Electric car:** wallbox at the car park – please let us know in advance, payment in cash
+      - **Water:** the tap water is mountain spring water from the Rätikon – no need to bring bottled water
+
+      [See all amenities](/en/cabins/)
+
+  - id: skifahren
+    titel: Skiing
+    text: |
+      The valley station of the Einhornbahn I in Bürserberg is 750 m away, about a 9-minute walk. The Dorfbahn in Brand is 5.6 km away.
+
+      **New: the Loischkopfbahn.** Since the 2025/26 winter season, the new 10-seater Loischkopfbahn gondola has been running on the Tschengla. It replaces the former Einhornbahn II and the Loischbahn. In winter it takes you up the mountain in warmth and comfort; in summer, with its own bike cabins, it is the most modern bike transport system in Europe.
+
+      **Our tip for ski days:** Leave the car and walk to the Einhornbahn I. The old chairlift, our “old lady”, takes you up to the Tschengla in nostalgic style, where you switch to the brand-new Loischkopfbahn. With enough snow you can ski back down to the Einhornbahn I valley station and walk from there to your cabin.
+
+      **Buy ski passes early:** Bergbahnen Brandnertal uses dynamic pricing – the earlier you buy your pass, the cheaper it is. Tickets bought online are an extra 8 % off.
+
+      **Ski rental with guest discount:** At the Wallride Bike & Snow Store on the Tschengla you get 20 % off ski rental and a free ski depot as our guest. You can book your equipment in advance at [wallride.at](https://www.wallride.at).
+
+  - id: bikepark
+    titel: Bikepark Brandnertal
+    text: |
+      The [Bikepark Brandnertal](https://www.bikepark-brandnertal.at/) is one of the top 5 Gravity Card bike parks. Expect more than 30 km of trails for every level, plus the free Bikepark Brandolin area for kids and beginners.
+
+      - **Getting there:** best by bus 581, which takes bikes up to the Tschengla on its trailer. Alternatively, drive up to the Tschengla.
+      - **Uplift:** with the new Loischkopfbahn and its dedicated bike cabins
+      - **At the cabin:** in the lockable ski and bike room you’ll find a pump, a workstand and the basic tools for small repairs.
+
+  - id: wandern
+    titel: "Hiking: our favourite tours"
+    text: |
+      In summer you start right at the cabin: behind the cabins a path leads through the forest straight to the hiking trail. With the Premium Guest Card you also ride the Bergbahnen Brandnertal, the Lünerseebahn and the Muttersbergbahn for free.
+
+      - **Mountain tours and huts:** Mondspitze (summit tour with views across the valley), Oberzalimhütte, around Lake Lünersee, Sarotlahütte
+      - **Short hikes:** Mottakopfweg (panoramic trail), Alpe Rona (approx. 30 min), Furkla Alpe, Bürser Schlucht gorge (approx. 2 hrs)
+
+      You can also find our tours on [komoot](https://www.komoot.com/user/5120324804562).
+
+  - id: ohne-auto
+    titel: Getting around without a car
+    text: |
+      With the guest card, buses and trains throughout Vorarlberg are free. Our stop “Museum Bürserberg” is about a 5-minute walk from the cabins.
+
+      - **Bus 580:** from Bludenz via Bürserberg to Brand, in summer on to the Lünerseebahn valley station
+      - **Bus 581 (summer only):** from Bürserberg up to the Tschengla, with a trailer for bikes
+      - **Timetables:** [vmobil.at](https://www.vmobil.at)
+      - **Taxi:** City Taxi Bludenz, +43 5552 62000
+
+  - id: einkaufen
+    titel: Shopping
+    text: |
+      The nearest shop is 200 m away: the self-service fridge at the farm next door, with freshly laid organic eggs, meat and cheese – pay in cash. The village shop by the municipal office (950 m) has fresh bread rolls from 6 am (limited selection) and almost everything for daily needs; Bäckerei Ruetz in Bürs has a bigger selection – **and is also open on Sundays**. For bigger shopping trips, go to the Spar in Brand or the Zimbapark in Bürs (6 km); you’ll find Aldi and Lidl in Bürs and Bludenz.
+
+  - id: essen
+    titel: Eating out, swimming and wellness
+    text: |
+      - **Bürserberg:** Gasthaus Schäfle, Rufana Alp, Restaurant Unicorn, Restaurant Fuchsbau (Tschengla)
+      - **Brand:** Gufer 55, Brandner Hof, Hotel Valavier, Alpentenne, Heuboda
+      - **Bludenz:** Da Nello, Yaki, Koi Asia Kitchen
+
+      In summer the Alvierbad outdoor pool in Brand is free with the guest card. For rainy days and winter: Val Blu in Bludenz (leisure pool and sauna, one free visit per stay), Hotel Valavier and Hotel Walliserhof in Brand, Amrai Suites in Schruns.
+
+  - id: preise
+    titel: How much does a night cost?
+    text: |
+      A cabin costs from €{{PREIS_AB}} per night for 2 people. Prices vary by season. Each additional person costs €{{PREIS_PERSON}} per night, plus final cleaning and the local tourist tax. Bed linen, towels, Wi-Fi and, from 2 nights, the Premium Guest Card are included. You can see the exact price for your dates under [Prices & Booking](/en/buchen/#preise).
+
+  - id: storno
+    titel: Payment, final cleaning and cancellation
+    text: |
+      After booking, a deposit is due within 7 days; you can transfer the balance in advance or pay in cash on site. Final cleaning is charged as a flat fee and shown when you book – please leave the cabin swept clean.
+
+      You can cancel by email to hello@masuracabins.at:
+
+      | Cancellation | Fee |
+      |---|---|
+      | up to 3 months before arrival | free of charge |
+      | up to 1 month before arrival | 40 % |
+      | up to 1 week before arrival | 70 % |
+      | in the last week | 90 % |
+      | from 1 day before arrival or no-show | 100 % |
+
+  - id: nachhaltigkeit
+    titel: Sustainability
+    text: |
+      The cabins are built of wood by local craftspeople. They are heated with wood pellets, electricity comes from a photovoltaic system, and when needed we buy additional green electricity. For cleaning and the toiletries in the cabins we use biodegradable products.
+
+      **Your part:** Please separate your waste into glass, paper, plastic and metal, organic waste and residual waste. You’ll find the recycling station in the ski room. Thank you!

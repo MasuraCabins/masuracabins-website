@@ -1,0 +1,106 @@
+# Feste Texte der Website-Vorlagen auf Deutsch (de) und Englisch (en)
+de:
+  sprache_name: Deutsch
+  andere_sprache: English
+  andere_sprache_kurz: EN
+  zum_inhalt: Zum Inhalt springen
+  testbanner: Testversion der neuen Website – Inhalte und Buchung im Aufbau.
+  startseite: Masura Cabins Startseite
+  hauptmenue: Hauptmenü
+  menue_oeffnen: Menü öffnen
+  menue: Menü
+  preise_buchen: Preise & Buchen
+  kontakt: Kontakt
+  whatsapp: WhatsApp schreiben
+  whatsapp_aria: Per WhatsApp schreiben
+  nl_titel: Erfahre Neues aus den Masura Cabins.
+  nl_text: Melde dich zu unserem Newsletter an, um besondere Angebote zu erhalten.
+  nl_placeholder: E-Mail-Adresse
+  nl_button: Newsletter abonnieren!
+  nl_hinweis: Du bekommst eine Mail zur Bestätigung. Abmelden geht jederzeit.
+  nl_bald: Die Anmeldung ist bald möglich – bis dahin schreib uns gern an
+  impressum: Impressum
+  datenschutz: Datenschutz
+  storno: Storno
+  ansicht: Ansicht
+  ansicht_aria: Ansicht wählen
+  sommer: Sommer
+  winter: Winter
+  willkommen_aria: Willkommen
+  zahlen_aria: Masura Cabins in Zahlen
+  galerie_aria: Bildergalerie
+  schliessen: Schließen
+  bild_zurueck: Vorheriges Bild
+  bild_weiter: Nächstes Bild
+  verfuegbarkeit_buchung: Verfügbarkeit und Buchung
+  oder: oder
+  ab: Ab
+  pro_nacht_2: pro Nacht und Cabin für 2 Personen
+  mai_okt: Mai bis Oktober
+  dez_maerz: Dezember bis März
+  weihnachten: Weihnachten & Neujahr
+  weitere_person: "je weitere Person +{n} € pro Nacht"
+  email: E-Mail
+  adresse: Adresse
+  lage_kurz: Bürserberg im Brandnertal, Vorarlberg – 6 km von Bludenz
+  route: Route planen
+  land: Österreich
+  easybooking_locale: 2
+  ausstattung_betrieb: ["WLAN", "Parkplatz", "Wallbox für E-Autos", "Abschließbarer Ski- und Bikeraum", "Skischuhtrockner", "Eigene Terrasse mit Panoramablick", "Grillplatz mit Holz", "Sonnenwiese mit Liegestühlen", "Kinderspielhaus mit Schaukel", "Waschmaschine auf Anfrage", "Bettwäsche und Handtücher inklusive", "Premium Gästekarte ab 2 Nächten inklusive"]
+  ausstattung_cabin: ["Küche mit Geschirrspüler", "Moccamaster Filterkaffeemaschine", "Regendusche", "TV mit Netflix und Prime", "Marshall Bluetooth-Lautsprecher", "Panoramasitzfenster", "Yogamatte", "Terrasse"]
+  ferienhaus: Ferienhaus
+  preis_einheit: "Nacht, 2 Personen"
+  hund_ld: "Nur in der Cabin Zwölfer (15 € pro Nacht)"
+
+en:
+  sprache_name: English
+  andere_sprache: Deutsch
+  andere_sprache_kurz: DE
+  zum_inhalt: Skip to content
+  testbanner: Test version of the new website – content and booking in progress.
+  startseite: Masura Cabins home
+  hauptmenue: Main menu
+  menue_oeffnen: Open menu
+  menue: Menu
+  preise_buchen: Prices & Booking
+  kontakt: Contact
+  whatsapp: Message us on WhatsApp
+  whatsapp_aria: Message us on WhatsApp
+  nl_titel: News from the Masura Cabins.
+  nl_text: Sign up for our newsletter to get special offers.
+  nl_placeholder: Email address
+  nl_button: Subscribe
+  nl_hinweis: You’ll get an email to confirm. You can unsubscribe at any time.
+  nl_bald: Sign-up is coming soon – until then, feel free to write to us at
+  impressum: Imprint
+  datenschutz: Privacy
+  storno: Cancellation
+  ansicht: View
+  ansicht_aria: Choose season
+  sommer: Summer
+  winter: Winter
+  willkommen_aria: Welcome
+  zahlen_aria: Masura Cabins in numbers
+  galerie_aria: Photo gallery
+  schliessen: Close
+  bild_zurueck: Previous photo
+  bild_weiter: Next photo
+  verfuegbarkeit_buchung: Availability and booking
+  oder: or
+  ab: From
+  pro_nacht_2: per night and cabin for 2 guests
+  mai_okt: May to October
+  dez_maerz: December to March
+  weihnachten: Christmas & New Year
+  weitere_person: "+€{n} per night for each additional guest"
+  email: Email
+  adresse: Address
+  lage_kurz: Bürserberg in the Brandnertal, Vorarlberg – 6 km from Bludenz
+  route: Get directions
+  land: Austria
+  easybooking_locale: 1
+  ausstattung_betrieb: ["Wi-Fi", "Parking", "EV charging (wallbox)", "Lockable ski and bike room", "Ski boot dryer", "Private terrace with panoramic view", "Barbecue area with firewood", "Sunny lawn with loungers", "Children’s playhouse with swing", "Washing machine on request", "Bed linen and towels included", "Premium Guest Card included from 2 nights"]
+  ausstattung_cabin: ["Kitchen with dishwasher", "Moccamaster filter coffee machine", "Rain shower", "TV with Netflix and Prime", "Marshall Bluetooth speaker", "Panoramic window seat", "Yoga mat", "Terrace"]
+  ferienhaus: Holiday home
+  preis_einheit: "night, 2 guests"
+  hund_ld: "Only in Cabin Zwölfer (€15 per night)"

@@ -1,8 +1,9 @@
 ---js
-{ layout: "base.njk", permalink: "/", eleventyComputed: { seo: (d) => d.start.seo } }
+{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang" }, permalink: (d) => (d.lang === "en" ? "/en" : "") + "/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).start.seo } }
 ---
-{%- set s = start -%}
-<section class="hero" aria-label="Willkommen">
+{%- set s = en.start if lang == "en" else start -%}
+{%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}
+<section class="hero" aria-label="{{ T.willkommen_aria }}">
   <picture class="only-sommer">
     <source media="(max-width: 800px)" srcset="{{ s.hero.bild_sommer_klein }}">
     <img src="{{ s.hero.bild_sommer }}" alt="{{ s.hero.alt_sommer }}" fetchpriority="high">
@@ -13,7 +14,7 @@
   </picture>
   <div class="wrap">
     <h1>{{ s.hero.titel | replace("beginnen da,", "beginnen da,") | replace("Pläne enden.", "Pläne enden.") }}</h1>
-    <ul class="hero-facts" aria-label="Masura Cabins in Zahlen">
+    <ul class="hero-facts" aria-label="{{ T.zahlen_aria }}">
       {% for z in s.zahlen.liste %}<li><strong>{{ z.zahl }}</strong> {{ z.text }}</li>{% endfor %}
     </ul>
   </div>
@@ -24,7 +25,7 @@
     <div class="txt stack">
       <h2>{{ s.willkommen.titel }}</h2>
       <div class="prose muted">{{ s.willkommen.text | md | safe }}</div>
-      <a class="btn btn-line" href="/cabins/">{{ s.willkommen.button }}</a>
+      <a class="btn btn-line" href="{{ P }}/cabins/">{{ s.willkommen.button }}</a>
     </div>
     <div class="media"><img srcset="{{ s.willkommen.bild_klein }} 1200w, {{ s.willkommen.bild }} 1600w" sizes="(max-width: 900px) 100vw, 50vw" src="{{ s.willkommen.bild }}" alt="{{ s.willkommen.alt }}" loading="lazy" width="1600" height="1109"></div>
   </div>
@@ -38,7 +39,7 @@
         <h2>{{ s.hideaway.titel }}</h2>
         <p class="facts-line">{{ s.hideaway.fakten }}</p>
         <p class="muted">{{ s.hideaway.text }}</p>
-        <a class="link-arrow" href="/cabins/#ausstattung">{{ s.hideaway.link }}</a>
+        <a class="link-arrow" href="{{ P }}/cabins/#ausstattung">{{ s.hideaway.link }}</a>
       </div>
     </div>
   </div>
@@ -51,7 +52,7 @@
       <div class="prose muted">{{ s.gaestekarte.text | md | safe }}</div>
       <ul class="list-lines only-sommer">{% for t in s.gaestekarte.top_sommer %}<li>{{ t }}</li>{% endfor %}</ul>
       <ul class="list-lines only-winter">{% for t in s.gaestekarte.top_winter %}<li>{{ t }}</li>{% endfor %}</ul>
-      <a class="link-arrow" href="/gaestekarte/">{{ s.gaestekarte.link }}</a>
+      <a class="link-arrow" href="{{ P }}/gaestekarte/">{{ s.gaestekarte.link }}</a>
     </div>
     <div class="media"><img class="only-sommer" src="{{ s.gaestekarte.bild_sommer }}" alt="{{ s.gaestekarte.alt_sommer }}" loading="lazy" width="1600" height="1067"><img class="only-winter" src="{{ s.gaestekarte.bild_winter }}" alt="{{ s.gaestekarte.alt_winter }}" loading="lazy" width="1600" height="1116"></div>
   </div>
@@ -85,7 +86,7 @@
   <div class="in">
     <p class="kicker">{{ s.lifestyle.kicker }}</p>
     <h2>{{ s.lifestyle.titel }}</h2>
-    <a class="btn btn-light" href="/buchen/#preise">{{ s.lifestyle.button }}</a>
+    <a class="btn btn-light" href="{{ P }}/buchen/#preise">{{ s.lifestyle.button }}</a>
   </div>
 </section>
 

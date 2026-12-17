@@ -32,6 +32,7 @@ export default function (eleventyConfig) {
     .replaceAll("{{PREIS_WINTER}}", site.preise.winter).replaceAll("{{PREIS_WEIHNACHTEN}}", site.preise.weihnachten)
     .replaceAll("{{PREIS_PERSON}}", site.preise.weitere_person));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
+  eleventyConfig.addGlobalData("sprachen", ["de", "en"]);
   eleventyConfig.addGlobalData("buildVersion", () => Date.now().toString(36));
 
   // E-Mail-Adressen gegen Spam-Sammler verschleiern: im HTML steht nie die Adresse im Klartext,

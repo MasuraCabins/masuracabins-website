@@ -1,0 +1,10 @@
+---js
+{ layout: "base.njk", lang: "en", permalink: "/en/datenschutz/", seo: { titel: "Privacy policy – Masura Cabins", beschreibung: "How Masura Cabins processes personal data on the website, when you book and during your stay." } }
+---
+<section class="wrap page-head legal"><h1>Privacy policy</h1>
+  <p class="muted">Our privacy policy is currently available in German only. Below you’ll find the German version, which is the binding one. If you have any questions about your data or want to exercise your rights, write to us at any time at {{ site.email }}.</p>
+</section>
+<section class="wrap legal prose" style="padding-bottom:var(--gap)" lang="de">
+  {{ datenschutz.text | md | safe }}
+  <p style="margin-top:32px">Stand: {{ datenschutz.stand }}</p>
+</section>

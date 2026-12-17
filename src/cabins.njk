@@ -1,7 +1,8 @@
 ---js
-{ layout: "base.njk", permalink: "/cabins/", ogImage: "/assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg", eleventyComputed: { seo: (d) => d.cabins.seo } }
+{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang" }, ogImage: "/assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg", permalink: (d) => (d.lang === "en" ? "/en" : "") + "/cabins/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).cabins.seo } }
 ---
-{%- set c = cabins -%}
+{%- set c = en.cabins if lang == "en" else cabins -%}
+{%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="wrap page-head">
   <span class="kicker">{{ c.kopf.kicker }}</span>
   <h1>{{ c.kopf.titel }}</h1>
@@ -53,12 +54,12 @@
   <div class="galerie" style="margin-top:56px" data-galerie>
     {% for b in c.ausstattung.bilder %}<a href="{{ b.bild }}"{% if b.breit %} class="breit"{% endif %}><img src="{{ b.klein }}" alt="{{ b.motiv }}" loading="lazy" width="{{ 1400 if b.breit else 700 }}" height="700"></a>{% endfor %}
   </div>
-  <dialog class="lightbox" aria-label="Bildergalerie">
+  <dialog class="lightbox" aria-label="{{ T.galerie_aria }}">
     <img alt="">
     <p class="lb-cap"></p>
-    <button type="button" class="lb-close" aria-label="Schließen">×</button>
-    <button type="button" class="lb-prev" aria-label="Vorheriges Bild">‹</button>
-    <button type="button" class="lb-next" aria-label="Nächstes Bild">›</button>
+    <button type="button" class="lb-close" aria-label="{{ T.schliessen }}">×</button>
+    <button type="button" class="lb-prev" aria-label="{{ T.bild_zurueck }}">‹</button>
+    <button type="button" class="lb-next" aria-label="{{ T.bild_weiter }}">›</button>
   </dialog>
 </section>
 
@@ -66,7 +67,7 @@
   <div class="wrap section center">
     <h2>{{ c.gut_zu_wissen.titel }}</h2>
     <p class="muted">{{ c.gut_zu_wissen.text }}</p>
-    <a class="btn" href="/buchen/">{{ c.gut_zu_wissen.button }}</a>
+    <a class="btn" href="{{ P }}/buchen/">{{ c.gut_zu_wissen.button }}</a>
   </div>
 </section>
 

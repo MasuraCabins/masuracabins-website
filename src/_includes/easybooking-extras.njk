@@ -12,7 +12,7 @@
 (function check(){
   var $ = window.jQuery;
   if (!$ || !$.fn.ebAvailabilityCalendar || !$.fn.ebPricelist) { return setTimeout(check, 200); }
-  var base = { customerId: {{ site.easybooking.customerId }}, serialNo: "{{ site.easybooking.serialNo }}", localeId: {{ site.easybooking.localeId }} };
+  var base = { customerId: {{ site.easybooking.customerId }}, serialNo: "{{ site.easybooking.serialNo }}", localeId: {{ ui[lang or "de"].easybooking_locale }} };
   $("#ebAvailability").ebAvailabilityCalendar($.extend({}, base, { categories: "all", startDate: "default", showForm: true }));
   $("#pricesFrame").ebPricelist($.extend({}, base, { loadCSS: true, arrivalDate: "", category: "all", showAvailability: true, enquiryPage: "popup", bookingPage: "popup", bookingEngine: 2 }));
 })();

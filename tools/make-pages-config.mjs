@@ -14,6 +14,15 @@ const files = [
   ["kontakt", "Kontakt und Über uns"],
   ["impressum", "Impressum"],
   ["datenschutz", "Datenschutz"],
+  ["navigation", "Menü"],
+  ["ui", "Feste Texte (Buttons, Footer) DE/EN"],
+  ["en/start", "EN · Startseite"],
+  ["en/cabins", "EN · Die Cabins"],
+  ["en/buchen", "EN · Preise & Buchen"],
+  ["en/gaestekarte", "EN · Premium Gästekarte"],
+  ["en/infos", "EN · Infos"],
+  ["en/kontakt", "EN · Kontakt"],
+  ["en/navigation", "EN · Menü"],
 
 ];
 const labels = {
@@ -47,7 +56,7 @@ function field(name, v) {
 
 const content = files.map(([n, l]) => {
   const data = yaml.load(fs.readFileSync(`src/_data/${n}.yml`, "utf8"));
-  const entry = { name: n, label: l, type: "file", path: `src/_data/${n}.yml` };
+  const entry = { name: n.replace("/", "-"), label: l, type: "file", path: `src/_data/${n}.yml` };
   if (Array.isArray(data)) entry.list = true, entry.fields = field("x", data).fields;
   else entry.fields = Object.entries(data).map(([k, v]) => field(k, v));
   return entry;

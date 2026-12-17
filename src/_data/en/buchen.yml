@@ -1,0 +1,40 @@
+seo:
+  titel: Prices and booking – Masura Cabins Bürserberg
+  beschreibung: Check availability and book directly. Booking directly with us, you never pay more than on booking platforms. Bed linen, towels, Wi-Fi, parking and the Premium Guest Card from 2 nights included.
+
+titel: Book your getaway.
+intro: Choose your cabin and your dates – we’ll take care of the rest.
+fragen: "Any questions?"
+
+verfuegbarkeit:
+  titel: When is it free?
+  text: The availability calendar shows you at a glance when Mondspitze, Zwölfer and Valbona are still free.
+
+preise:
+  titel: Prices
+  text: Prices per night and cabin, depending on the season and number of guests. You’ll see the exact price for your dates, including final cleaning, in the booking form above.
+  ueberblick: true
+
+direkt:
+  titel: Book directly with us
+  text: Booking directly is the best price for your getaway, and you’re welcome to pay the balance after the deposit in cash on site. Of course you can also find us on Airbnb and Booking.com.
+
+enthalten:
+  titel: Included in the price
+  liste:
+    - Bed linen and towels
+    - Wi-Fi
+    - Parking
+    - "[Premium Guest Card](/en/gaestekarte/) from 2 nights"
+
+zusaetzlich:
+  titel: Extra costs
+  liste:
+    - "Final cleaning: flat fee, shown when you book"
+    - "Tourist tax: currently €3.60 per person per night, subject to change"
+    - "Dog (Zwölfer only): €15 per night"
+    - "Electricity at the wallbox: cash on site"
+
+bezahlen:
+  titel: Payment and cancellation
+  text: After booking, a deposit is due within 7 days; you can transfer the balance in advance or pay in cash on site. You can cancel by email to hello@masuracabins.at. You’ll find the cancellation terms under [Info](/en/infos/#storno).

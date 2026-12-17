@@ -8,7 +8,7 @@
     jQuery("#ebFrontEndFrame").ebFrontEnd({
       customerId: {{ site.easybooking.customerId }},
       serialNo: "{{ site.easybooking.serialNo }}",
-      localeId: {{ site.easybooking.localeId }},
+      localeId: {{ ui[lang or "de"].easybooking_locale }},
       frameId: "ebFrontEndPlugin",
       scrollOffset: 90,
       {% if modus == "direct" %}      hideFilters: "on",

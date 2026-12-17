@@ -1,0 +1,22 @@
+---js
+{ layout: "base.njk", lang: "en", permalink: "/en/impressum/", seo: { titel: "Imprint – Masura Cabins", beschreibung: "Imprint and legal disclosure of Masura Cabins, Kim und Philipp Kettner GesbR, Bürserberg, Austria." } }
+---
+<section class="wrap page-head legal">
+  <h1>Imprint</h1>
+  <p class="muted">Information pursuant to § 5 of the Austrian E-Commerce Act and disclosure pursuant to § 25 of the Austrian Media Act</p>
+</section>
+<section class="wrap legal" style="padding-bottom:var(--gap)">
+  <h2>Operator</h2>
+  <p>{{ site.betreiber }} ({{ site.name }})<br>{{ site.adresse.strasse }}, {{ site.adresse.plz }} {{ site.adresse.ort }}, Austria</p>
+  <p>Phone: <a href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a><br>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <h2>Business purpose</h2>
+  <p>Rental of holiday homes</p>
+  {% for z in impressum.zusatz %}<h2>{{ z.titel }}</h2><p>{{ z.text }}</p>{% endfor %}
+  <h2>Editorial line</h2>
+  <p>Information about the Masura Cabins holiday homes in Bürserberg and offers in the region.</p>
+  <h2>Liability for links</h2>
+  <p>The operators of linked external websites are solely responsible for their content.</p>
+  <h2>Photo credits</h2>
+  <p>{{ impressum.bildnachweis | replace("Fotos der Cabins:", "Cabin photos:") | replace("Region:", "Region:") | replace("Glattjochbahn und Skitour zusätzlich", "Glattjochbahn and ski tour also") }}</p>
+  <p class="muted">The German version of this imprint is legally binding: <a href="/impressum/">Impressum (Deutsch)</a>.</p>
+</section>

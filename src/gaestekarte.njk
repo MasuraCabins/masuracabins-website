@@ -1,7 +1,8 @@
 ---js
-{ layout: "base.njk", permalink: "/gaestekarte/", eleventyComputed: { seo: (d) => d.gaestekarte.seo } }
+{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang" }, permalink: (d) => (d.lang === "en" ? "/en" : "") + "/gaestekarte/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).gaestekarte.seo } }
 ---
-{%- set g = gaestekarte -%}
+{%- set g = en.gaestekarte if lang == "en" else gaestekarte -%}
+{%- set T = ui[lang] -%}{%- set st = en.start if lang == "en" else start -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="wrap page-head">
   <h1>{{ g.titel }}</h1>
   <div class="prose muted" style="max-width:720px">{{ g.text | md | safe }}</div>
@@ -16,7 +17,7 @@
       <span class="monate">{{ g[key].monate }}</span>
       <ul class="benefits">{% for x in g[key].liste %}<li><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></li>{% endfor %}</ul>
       <p class="muted" style="font-size:16px;margin-top:24px">{{ g[key].hinweis }}</p>
-      {% if key == "winter" %}<div class="masura-extra"><strong>{{ start.saison.winter_extra.titel }}</strong><div class="prose muted">{{ start.saison.winter_extra.text | md | safe }}</div></div>{% endif %}
+      {% if key == "winter" %}<div class="masura-extra"><strong>{{ st.saison.winter_extra.titel }}</strong><div class="prose muted">{{ st.saison.winter_extra.text | md | safe }}</div></div>{% endif %}
     </div>
     {% endfor %}
   </div>
@@ -25,5 +26,5 @@
 <section class="soft"><div class="wrap section center">
   <h2>{{ g.abschluss.titel }}</h2>
   <p class="muted">{{ g.abschluss.text }}</p>
-  <a class="btn" href="/buchen/">{{ g.abschluss.button }}</a>
+  <a class="btn" href="{{ P }}/buchen/">{{ g.abschluss.button }}</a>
 </div></section>

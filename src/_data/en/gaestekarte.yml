@@ -1,0 +1,49 @@
+seo:
+  titel: Brandnertal Premium Guest Card included – Masura Cabins
+  beschreibung: From 2 nights the Premium Guest Card is included. Mountain lifts free for pedestrians, free buses and trains in Vorarlberg, plus Alvierbad, Val Blu, tobogganing and more.
+
+titel: Premium Guest Card
+text: "**Mountain lifts included:** From 2 nights, the Brandnertal Premium Guest Card is included in your price – digitally on your phone. Ride the mountain lifts for free as a pedestrian and enjoy many more offers in the region at no extra cost."
+seitenbild:
+  paar:
+    - bild: /assets/img/bergbahn-sommer.jpg
+      alt: Family hiking at the top station of the Panoramabahn in the Brandnertal
+    - bild: /assets/img/rodeln.jpg
+      alt: Tobogganing on the run to the Schattenlagant hut in the Brandnertal
+
+sommer:
+  titel: In summer
+  monate: May to October
+  liste:
+    - titel: Mountain lifts
+      text: Bergbahnen Brandnertal, Lünerseebahn and Muttersbergbahn free for pedestrians
+    - titel: Alvierbad
+      text: Free entry to the Alvierbad outdoor pool in Brand
+    - titel: Val Blu
+      text: One free visit per stay to the Val Blu leisure pool in Bludenz
+    - titel: Bikepark Brandnertal
+      text: Discounted tickets
+    - titel: Buses and trains
+      text: Travel for free throughout Vorarlberg
+  hinweis: Benefits apply during the operating hours of the mountain lifts.
+
+winter:
+  titel: In winter
+  monate: December to March
+  liste:
+    - titel: Mountain lifts
+      text: Bergbahnen Brandnertal and Muttersbergbahn free for pedestrians
+    - titel: Schedlerhof lift
+      text: Free skiing on the Schedlerhof lift
+    - titel: Tobogganing
+      text: Free toboggan pass and toboggan rental
+    - titel: Val Blu
+      text: One free visit per stay to the Val Blu leisure pool in Bludenz
+    - titel: Buses and trains
+      text: Travel for free throughout Vorarlberg
+  hinweis: A ski pass is not included. Benefits apply during the operating hours of the mountain lifts.
+
+abschluss:
+  titel: Automatically included from 2 nights
+  text: You always get the card – whether you book directly, on Airbnb or on Booking.com.
+  button: Book your getaway!

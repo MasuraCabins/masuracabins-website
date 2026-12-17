@@ -1,24 +1,25 @@
 ---js
-{ layout: "base.njk", permalink: "/kontakt/", eleventyComputed: { seo: (d) => d.kontakt.seo } }
+{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang" }, permalink: (d) => (d.lang === "en" ? "/en" : "") + "/kontakt/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).kontakt.seo } }
 ---
-{%- set k = kontakt -%}
+{%- set k = en.kontakt if lang == "en" else kontakt -%}
+{%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="wrap page-head split" style="align-items:stretch">
   <div class="txt stack">
     <h1>{{ k.titel }}</h1>
     <p class="muted">{{ k.intro }}</p>
     <div style="display:flex;flex-wrap:wrap;gap:12px">
-      <a class="btn" href="https://wa.me/{{ site.whatsapp | wa }}">WhatsApp schreiben</a>
+      <a class="btn" href="https://wa.me/{{ site.whatsapp | wa }}">{{ T.whatsapp }}</a>
       <a class="btn btn-line" href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a>
     </div>
     <dl class="contact-list">
-      <div><dt>E-Mail</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
-      <div><dt>Adresse</dt><dd>{{ site.adresse.strasse }}, {{ site.adresse.plz }} {{ site.adresse.ort }}</dd></div>
+      <div><dt>{{ T.email }}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+      <div><dt>{{ T.adresse }}</dt><dd>{{ site.adresse.strasse }}, {{ site.adresse.plz }} {{ site.adresse.ort }}</dd></div>
     </dl>
   </div>
   <div class="media map-box">
     <strong style="font-weight:500;font-size:22px">{{ site.adresse.strasse }}, {{ site.adresse.plz }} {{ site.adresse.ort }}</strong>
-    <span class="muted">Bürserberg im Brandnertal, Vorarlberg – 6 km von Bludenz</span>
-    <a class="btn btn-line" href="{{ site.route }}" rel="noopener">Route planen</a>
+    <span class="muted">{{ T.lage_kurz }}</span>
+    <a class="btn btn-line" href="{{ site.route }}" rel="noopener">{{ T.route }}</a>
   </div>
 </section>
 
