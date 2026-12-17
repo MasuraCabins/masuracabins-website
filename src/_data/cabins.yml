@@ -15,18 +15,20 @@ lage:
   text: Die Masura Cabins sind drei moderne Ferienhäuser auf dem Hochplateau Bürserberg auf rund 900 m Seehöhe. Von hier überblickst du die Alpenstadt Bludenz und schaust in drei Täler – vom Brandnertal bis zum Arlberg. Sie sind der ideale Ausgangspunkt für Wanderungen, Skiurlaub und Mountainbike-Abenteuer direkt vor der Tür. Genieße die Ruhe der Berge, den einzigartigen Ausblick und die Nähe zu den schönsten Natur- und Freizeitangeboten Vorarlbergs.
 
 ausblicke:
-  titel: Drei Cabins, drei Ausblicke
-  intro: "Alle Cabins haben Terrasse und Panoramafenster Richtung Tal mit Morgensonne. Den Unterschied macht das zweite Fenster:"
+  titel: Drei Cabins, ein Panorama
+  intro: "Mondspitze, Zwölfer und Valbona sind gleich ausgestattet und haben alle, was zählt: eine eigene Terrasse und ein großes Panoramafenster Richtung Tal, mit Morgensonne und Blick auf die Berge des Rätikons. Dazu kommt in jeder Cabin ein zweites Fenster mit Sitzbank – dein Lieblingsplatz, an dem du gleichzeitig drinnen und draußen bist."
+  hund: "**Mit Hund unterwegs?** Dann ist die Zwölfer deine Cabin. Dein Vierbeiner ist hier herzlich willkommen, Mondspitze und Valbona bleiben hundefrei."
+  # Namen und Kurzbeschreibungen der Cabins für Google und KI-Suchen (werden auf der Seite nicht angezeigt)
   cabins:
     - name: Mondspitze
-      text: Die südlichste Cabin, mit riesigem Panoramafenster ins Brandnertal – fast wie ein lebendes Gemälde.
+      text: Ferienhaus aus Holz mit 45 m², 2 Schlafzimmern, Terrasse, Panoramafenster und Sitzfenster. Hundefrei.
     - name: Zwölfer
-      text: In der goldenen Mitte, mit dem „Mehrblick-Faktor“. Nur hier sind Hunde erlaubt, Mondspitze und Valbona bleiben hundefrei.
+      text: Ferienhaus aus Holz mit 45 m², 2 Schlafzimmern, Terrasse, Panoramafenster und Sitzfenster. Die hundefreundliche Cabin.
     - name: Valbona
-      text: Für alle, die Natur gern ganz nah haben – das Panoramafenster schaut direkt in den Wald.
+      text: Ferienhaus aus Holz mit 45 m², 2 Schlafzimmern, Terrasse, Panoramafenster und Sitzfenster. Hundefrei.
   foto: /assets/img/cabin-essplatz-zwei-fenster.jpg
   foto_klein: /assets/img/cabin-essplatz-zwei-fenster-1200.jpg
-  foto_alt: Essplatz mit Sitzfenster in einer Cabin, Panoramafenster Richtung Tal und zweites Fenster zur Seite
+  foto_alt: Essplatz in einer Cabin mit Panoramafenster Richtung Tal und Sitzfenster mit Bank
 
 highlights:
   - bild: /assets/img/cabin-sitzfenster-lesen.jpg

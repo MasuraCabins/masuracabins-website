@@ -15,18 +15,19 @@ lage:
   text: The Masura Cabins are three modern holiday homes on the Bürserberg plateau at around 900 m above sea level. From here you look out over the alpine town of Bludenz and into three valleys – from the Brandnertal all the way to the Arlberg. They are the perfect base for hiking, skiing and mountain-bike adventures right on the doorstep. Enjoy the peace of the mountains, the unique view and being close to the best of Vorarlberg’s nature and leisure activities.
 
 ausblicke:
-  titel: Three cabins, three views
-  intro: "Every cabin has a terrace and a panoramic window facing the valley with morning sun. The difference is the second window:"
+  titel: Three cabins, one panorama
+  intro: "Mondspitze, Zwölfer and Valbona are equipped identically and all have what matters most: a private terrace and a large panoramic window facing the valley, with morning sun and a view of the Rätikon mountains. On top of that, every cabin has a second window with a built-in bench – your favourite spot, where you feel inside and outside at the same time."
+  hund: "**Travelling with your dog?** Then Zwölfer is your cabin. Your four-legged friend is very welcome here; Mondspitze and Valbona stay dog-free."
   cabins:
     - name: Mondspitze
-      text: The southernmost cabin, with a huge panoramic window looking into the Brandnertal – almost like a living painting.
+      text: Wooden holiday home with 45 m², 2 bedrooms, terrace, panoramic window and window seat. Dog-free.
     - name: Zwölfer
-      text: Right in the middle, with the “more-view factor”. Dogs are only allowed here – Mondspitze and Valbona stay dog-free.
+      text: Wooden holiday home with 45 m², 2 bedrooms, terrace, panoramic window and window seat. The dog-friendly cabin.
     - name: Valbona
-      text: For everyone who likes nature up close – the panoramic window looks straight into the forest.
+      text: Wooden holiday home with 45 m², 2 bedrooms, terrace, panoramic window and window seat. Dog-free.
   foto: /assets/img/cabin-essplatz-zwei-fenster.jpg
   foto_klein: /assets/img/cabin-essplatz-zwei-fenster-1200.jpg
-  foto_alt: Dining area with window seat in a cabin, panoramic window towards the valley and a second window to the side
+  foto_alt: Dining area in a cabin with panoramic window towards the valley and a window seat with bench
 
 highlights:
   - bild: /assets/img/cabin-sitzfenster-lesen.jpg

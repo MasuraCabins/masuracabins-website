@@ -36,9 +36,7 @@
     <div class="txt stack" style="flex:1 1 380px">
       <h2>{{ c.ausblicke.titel }}</h2>
       <p class="muted">{{ c.ausblicke.intro }}</p>
-      <dl class="cabin-list">
-        {% for x in c.ausblicke.cabins %}<div><dt>{{ x.name }}</dt><dd>{{ x.text }}</dd></div>{% endfor %}
-      </dl>
+      <div class="masura-extra" style="margin-top:8px"><div class="prose muted">{{ c.ausblicke.hund | md | safe }}</div></div>
     </div>
     <figure class="media" style="flex:1 1 520px;margin:0">
       <picture><source media="(max-width: 800px)" srcset="{{ c.ausblicke.foto_klein }}"><img class="lage-foto" src="{{ c.ausblicke.foto }}" alt="{{ c.ausblicke.foto_alt }}" loading="lazy" width="1600" height="1067"></picture>

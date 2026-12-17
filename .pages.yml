@@ -444,6 +444,9 @@ content:
           - name: intro
             label: Einleitung
             type: text
+          - name: hund
+            label: Hund
+            type: text
           - name: cabins
             label: Cabins
             type: object
@@ -463,7 +466,7 @@ content:
             type: string
           - name: foto_alt
             label: Foto alt
-            type: text
+            type: string
       - name: highlights
         label: Highlights
         type: object
@@ -1496,6 +1499,9 @@ content:
             type: string
           - name: intro
             label: Einleitung
+            type: text
+          - name: hund
+            label: Hund
             type: text
           - name: cabins
             label: Cabins
