@@ -36,6 +36,16 @@ export default function (eleventyConfig) {
 
   // E-Mail-Adressen gegen Spam-Sammler verschleiern: im HTML steht nie die Adresse im Klartext,
   // main.js setzt sie beim Besucher wieder als normalen mailto-Link zusammen.
+  // Einheitlich: Links auf andere Websites öffnen in einem neuen Tab, eigene Seiten im selben Tab.
+  eleventyConfig.addTransform("externe-links", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/<a\b([^>]*?)\shref="(https?:\/\/[^"]+)"([^>]*)>/gi, (m, a, href, b) => {
+      if (/^https?:\/\/([a-z0-9-]+\.)*masuracabins\.(at|github\.io)/i.test(href)) return m;
+      let attrs = (a + b).replace(/\s(target|rel)="[^"]*"/gi, "");
+      return `<a${attrs} href="${href}" target="_blank" rel="noopener">`;
+    });
+  });
+
   eleventyConfig.addTransform("mail-schutz", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     const re = /([a-z0-9._-]+)@(masuracabins\.at)/gi;
