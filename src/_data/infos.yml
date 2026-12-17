@@ -102,7 +102,7 @@ abschnitte:
   - id: preise
     titel: Was kostet eine Nacht?
     text: |
-      Eine Cabin kostet ab {{PREIS_AB}} € pro Nacht für 2 Personen. Im Sommer liegen die Preise bei etwa {{PREIS_SOMMER}}, im Winter bei etwa {{PREIS_WINTER}}, über Weihnachten und Neujahr bei {{PREIS_WEIHNACHTEN}}. Jede weitere Person kostet {{PREIS_PERSON}} € pro Nacht, dazu kommen Endreinigung und Gästetaxe. Bettwäsche, Handtücher, WLAN und ab 2 Nächten die Premium Gästekarte sind inklusive. Den genauen Preis für deinen Zeitraum siehst du unter [Preise & Buchen](/buchen/#preise).
+      Eine Cabin kostet ab {{PREIS_AB}} € pro Nacht für 2 Personen. Die Preise schwanken je nach Saison. Jede weitere Person kostet {{PREIS_PERSON}} € pro Nacht, dazu kommen Endreinigung und Gästetaxe. Bettwäsche, Handtücher, WLAN und ab 2 Nächten die Premium Gästekarte sind inklusive. Den genauen Preis für deinen Zeitraum siehst du unter [Preise & Buchen](/buchen/#preise).
 
   - id: storno
     titel: Bezahlung, Endreinigung und Storno
@@ -122,4 +122,6 @@ abschnitte:
   - id: nachhaltigkeit
     titel: Nachhaltigkeit
     text: |
-      Die Cabins sind aus Holz und von regionalen Handwerkern gebaut. Geheizt wird mit Pellets, Strom liefert eine Photovoltaikanlage, bei Bedarf beziehen wir zusätzlich Ökostrom.
+      Die Cabins sind aus Holz und von regionalen Handwerkern gebaut. Geheizt wird mit Pellets, Strom liefert eine Photovoltaikanlage, bei Bedarf beziehen wir zusätzlich Ökostrom. Für die Reinigung und bei den Kosmetikartikeln in den Cabins verwenden wir biologisch abbaubare Produkte.
+
+      **Dein Beitrag:** Bitte trenn deinen Müll in Glas, Papier, Kunststoff und Metall, Biomüll und Restmüll. Die Entsorgungsstation findest du im Skiraum. Danke!
