@@ -100,7 +100,7 @@
     <div class="grid3 only-{{ key }}">
       {% for a in s.saison[key] %}
       <{% if a.link %}a href="{{ a.link }}" rel="noopener" target="_blank"{% else %}div{% endif %} class="card tall">
-        {% if a.bild %}<img src="{{ a.bild }}" alt="{{ a.bild_motiv }}" loading="lazy">{% else %}<div class="ph">{{ a.bild_motiv }}</div>{% endif %}
+        {% if a.bild %}<img src="{{ a.bild }}" alt="{{ a.bild_motiv }}" loading="lazy"{% if a.bild_position %} style="object-position:{{ a.bild_position }}"{% endif %}>{% else %}<div class="ph">{{ a.bild_motiv }}</div>{% endif %}
         <strong>{{ a.titel }}</strong>
         <span class="t">{{ a.text }}</span>
       </{% if a.link %}a{% else %}div{% endif %}>

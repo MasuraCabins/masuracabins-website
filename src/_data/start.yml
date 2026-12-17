@@ -106,6 +106,7 @@ saison:
       text: Singletrails und der Bikepark Brandnertal ganz in der Nähe.
       bild: /assets/img/biken.jpg
       bild_motiv: Mountainbiker im Sprung im Bikepark Brandnertal
+      bild_position: 24% 50%
   winter_extra:
     titel: "Nur für unsere Gäste: Wallride Bike & Snow Store"
     text: "Im Winter bekommst du 20 % Rabatt auf den Skiverleih und ein kostenloses Skidepot im Wallride Bike & Snow Store auf der Tschengla. Deine Ausrüstung kannst du vorab auf [wallride.at](https://www.wallride.at) buchen."
@@ -118,6 +119,7 @@ saison:
       text: Zu Fuß zur Einhornbahn I, mit der „alten Dame“ auf die Tschengla und weiter mit der neuen Loischkopfbahn.
       bild: /assets/img/skifahren.jpg
       bild_motiv: Kind und Erwachsener beim Skifahren im Pulverschnee
+      bild_position: 86% 50%
     - titel: Natur abseits der Piste
       link: https://www.vorarlberg-alpenregion.at/de/brandnertal/erlebnisse-im-winter.html
       text: Winterwandern, Rodeln und Langlaufen in ruhiger Bergwelt.

@@ -341,6 +341,9 @@ content:
               - name: bild_motiv
                 label: Bildbeschreibung
                 type: string
+              - name: bild_position
+                label: Bild position
+                type: image
           - name: winter_extra
             label: Winter extra
             type: object
@@ -381,6 +384,9 @@ content:
               - name: bild_motiv
                 label: Bildbeschreibung
                 type: string
+              - name: bild_position
+                label: Bild position
+                type: image
   - name: cabins
     label: Die Cabins
     type: file
