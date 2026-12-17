@@ -71,8 +71,8 @@ ausstattung:
     - bild: /assets/img/galerie/wohnraum-von-oben.jpg
       klein: /assets/img/galerie/wohnraum-von-oben-t.jpg
       motiv: Blick von der Galerie in den Wohn- und Essbereich
-    - bild: /assets/img/galerie/stockbett-kinderzimmer.jpg
-      klein: /assets/img/galerie/stockbett-kinderzimmer-t.jpg
+    - bild: /assets/img/galerie/stockbett-zweites-zimmer.jpg
+      klein: /assets/img/galerie/stockbett-zweites-zimmer-t.jpg
       motiv: Stockbett im zweiten Schlafzimmer
     - bild: /assets/img/galerie/doppelbett-galerie.jpg
       klein: /assets/img/galerie/doppelbett-galerie-t.jpg
@@ -88,9 +88,9 @@ ausstattung:
       klein: /assets/img/galerie/panorama-nebel-wald-buerserberg-t.jpg
       motiv: Nebel über dem Wald am Bürserberg
       breit: true
-    - bild: /assets/img/galerie/kueche.jpg
-      klein: /assets/img/galerie/kueche-t.jpg
-      motiv: Küchenzeile mit Herd, Geschirrspüler und Wasserkocher
+    - bild: /assets/img/galerie/kueche-mit-holzwand.jpg
+      klein: /assets/img/galerie/kueche-mit-holzwand-t.jpg
+      motiv: Küchenzeile mit Geschirrspüler und Herd vor der Holzwand
     - bild: /assets/img/galerie/badezimmer.jpg
       klein: /assets/img/galerie/badezimmer-t.jpg
       motiv: Badezimmer mit Dusche und Waschtisch
