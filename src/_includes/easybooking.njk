@@ -27,7 +27,7 @@
   window.addEventListener("message", function (e) {
     if (!/easy-booking\.at$/.test(e.origin.replace(/^https?:\/\//, ""))) return;
     var d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (x) { return; }
-    if (!d || d.sender !== "easybooking" || d.type !== "update" || d.step === undefined) return;
+    if (!d || d.sender !== "easybooking" || d.type !== "update" || d.step === undefined || d.step === null) return;
     if (step !== null && d.step !== step) {
       var box = document.getElementById("ebFrontEndFrame");
       var head = document.querySelector(".site-header");
