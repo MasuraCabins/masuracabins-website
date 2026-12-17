@@ -271,3 +271,5 @@ a.card:hover strong{text-decoration:underline;text-underline-offset:3px}
 .preis-ueberblick li{padding:18px 18px 18px 0;display:flex;flex-direction:column;gap:4px;font-size:15px;color:var(--muted)}
 .preis-ueberblick strong{font-size:26px;font-weight:500;color:var(--ink)}
 @media (max-width:800px){.preis-ueberblick{grid-template-columns:1fr 1fr}}
+/* easybooking-Buchungsfenster: Schrift an die Seite angleichen (nur größere Bildschirme) */
+@media (min-width:900px){#ebFrontEndFrame iframe{zoom:.88}}

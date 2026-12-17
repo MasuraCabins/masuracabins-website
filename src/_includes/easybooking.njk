@@ -10,8 +10,8 @@
       serialNo: "{{ site.easybooking.serialNo }}",
       localeId: {{ site.easybooking.localeId }},
       frameId: "ebFrontEndPlugin",
-      {% if modus == "direct" %}scrollOffset: 80,
-      hideFilters: "on",
+      scrollOffset: 90,
+      {% if modus == "direct" %}      hideFilters: "on",
       disableAutoTranslate: true,
       headingColor: "#1C1C1C",
       {% else %}encapsulated: true,
@@ -19,5 +19,22 @@
       fontColor: "{{ site.easybooking.schriftFarbe }}"
     });
   } else { setTimeout(check, 100); }
+})();
+// Nach jedem neuen Buchungsschritt (z. B. "Persönliche Angaben") an den Anfang der Buchung springen,
+// auch wenn der neue Schritt gleich hoch ist (dann scrollt easybooking selbst nicht).
+(function () {
+  var step = null;
+  window.addEventListener("message", function (e) {
+    if (!/easy-booking\.at$/.test(e.origin.replace(/^https?:\/\//, ""))) return;
+    var d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (!d || d.sender !== "easybooking" || d.type !== "update" || d.step === undefined) return;
+    if (step !== null && d.step !== step) {
+      var box = document.getElementById("ebFrontEndFrame");
+      var head = document.querySelector(".site-header");
+      var y = box.getBoundingClientRect().top + window.pageYOffset - (head ? head.offsetHeight : 0) - 16;
+      setTimeout(function () { window.scrollTo({ top: y, behavior: "smooth" }); }, 50);
+    }
+    step = d.step;
+  });
 })();
 </script>

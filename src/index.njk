@@ -12,7 +12,7 @@
     <img src="{{ s.hero.bild_winter }}" alt="{{ s.hero.alt_winter }}" style="object-position:50% 60%">
   </picture>
   <div class="wrap">
-    <h1>{{ s.hero.titel }}</h1>
+    <h1>{{ s.hero.titel | replace("beginnen da,", "beginnen da,") | replace("Pläne enden.", "Pläne enden.") }}</h1>
     <ul class="hero-facts" aria-label="Masura Cabins in Zahlen">
       {% for z in s.zahlen.liste %}<li><strong>{{ z.zahl }}</strong> {{ z.text }}</li>{% endfor %}
     </ul>
