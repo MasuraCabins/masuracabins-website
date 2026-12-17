@@ -1,5 +1,5 @@
 ---js
-{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang" }, permalink: (d) => (d.lang === "en" ? "/en" : "") + "/buchen/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).buchen.seo } }
+{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang", addAllPagesToCollections: true }, permalink: (d) => (d.lang === "en" ? "/en" : "") + "/buchen/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).buchen.seo } }
 ---
 {%- set b = en.buchen if lang == "en" else buchen -%}
 {%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}

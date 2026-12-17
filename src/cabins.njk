@@ -1,5 +1,5 @@
 ---js
-{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang" }, ogImage: "/assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg", permalink: (d) => (d.lang === "en" ? "/en" : "") + "/cabins/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).cabins.seo } }
+{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang", addAllPagesToCollections: true }, ogImage: "/assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg", permalink: (d) => (d.lang === "en" ? "/en" : "") + "/cabins/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).cabins.seo } }
 ---
 {%- set c = en.cabins if lang == "en" else cabins -%}
 {%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}

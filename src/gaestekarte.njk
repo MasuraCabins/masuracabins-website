@@ -1,5 +1,5 @@
 ---js
-{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang" }, permalink: (d) => (d.lang === "en" ? "/en" : "") + "/gaestekarte/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).gaestekarte.seo } }
+{ layout: "base.njk", pagination: { data: "sprachen", size: 1, alias: "lang", addAllPagesToCollections: true }, permalink: (d) => (d.lang === "en" ? "/en" : "") + "/gaestekarte/", eleventyComputed: { seo: (d) => (d.lang === "en" ? d.en : d).gaestekarte.seo } }
 ---
 {%- set g = en.gaestekarte if lang == "en" else gaestekarte -%}
 {%- set T = ui[lang] -%}{%- set st = en.start if lang == "en" else start -%}{%- set P = "/en" if lang == "en" else "" -%}
