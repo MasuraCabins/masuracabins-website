@@ -1,6 +1,6 @@
 seo:
   titel: Infos zu Anreise, Check-in, Skifahren und Wandern – Masura Cabins
-  beschreibung: Anreise nach Bürserberg, Check-in, Urlaub mit Hund, Skifahren mit der neuen Loischkopfbahn, Wandertipps, Bus ohne Auto, Einkaufen, Restaurants und Stornobedingungen.
+  beschreibung: Anreise nach Bürserberg, Check-in, Urlaub mit Hund, Skifahren mit der neuen Loischkopfbahn, Bikepark Brandnertal, Wandertipps, Bus ohne Auto, Einkaufen, Restaurants und Stornobedingungen.
 
 titel: Gut zu wissen
 intro: Anreise, Check-in, Ausflüge und alles, was du vor deinem Urlaub wissen willst.
@@ -51,6 +51,19 @@ abschnitte:
       **Neu: die Loischkopfbahn.** Seit der Wintersaison 2025/26 fährt auf der Tschengla die neue 10er-Gondel Loischkopfbahn. Sie ersetzt die frühere Einhornbahn II und die Loischbahn. Im Winter geht es damit bequem und warm auf den Berg, im Sommer ist sie mit eigenen Bikecabs das modernste Biketransportsystem Europas.
 
       **Unser Tipp für Skitage:** Lass das Auto stehen und geh zu Fuß zur Einhornbahn I. Mit dem alten Sessellift, unserer „alten Dame“, fährst du ganz nostalgisch hinauf auf die Tschengla und steigst dort in die topmoderne Loischkopfbahn um. Zurück geht es bei ausreichend Schnee auf Ski bis zur Talstation der Einhornbahn I und von dort zu Fuß zur Cabin.
+
+      **Skitickets früh kaufen:** Die Bergbahnen Brandnertal arbeiten mit dynamischen Preisen – je früher du dein Ticket kaufst, desto günstiger ist es. Auf online gekaufte Tickets gibt es zusätzlich 8 % Rabatt.
+
+      **Skiverleih mit Gästerabatt:** Im Wallride Bike & Snow Store auf der Tschengla bekommst du als unser Gast 20 % Rabatt auf den Skiverleih und ein kostenloses Skidepot. Deine Ausrüstung kannst du vorab auf [wallride.at](https://www.wallride.at) buchen.
+
+  - id: bikepark
+    titel: Bikepark Brandnertal
+    text: |
+      Der [Bikepark Brandnertal](https://www.bikepark-brandnertal.at/) gehört zu den Top 5 der Gravity-Card-Bikeparks. Dich erwarten über 30 km Strecken für jedes Level und mit dem Bikepark Brandolin ein kostenloser Bereich für Kinder und Einsteiger.
+
+      - **Anreise:** am besten mit dem Bus 581, der Bikes im Anhänger mit hinauf auf die Tschengla nimmt. Alternativ fährst du mit dem Auto auf die Tschengla.
+      - **Bergfahrt:** mit der neuen Loischkopfbahn und ihren eigenen Bikecabs
+      - **In der Cabin:** Im abschließbaren Ski- und Bikeraum findest du Luftpumpe, Montageständer und das nötigste Werkzeug für kleine Reparaturen.
 
   - id: wandern
     titel: "Wandern: unsere Lieblingstouren"

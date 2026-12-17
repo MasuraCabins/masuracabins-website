@@ -273,3 +273,6 @@ a.card:hover strong{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:800px){.preis-ueberblick{grid-template-columns:1fr 1fr}}
 /* easybooking-Buchungsfenster: Schrift an die Seite angleichen (nur größere Bildschirme) */
 @media (min-width:900px){#ebFrontEndFrame iframe{zoom:.88}}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:40px}
+.extras .masura-extra{margin-top:0;max-width:none}
+@media (max-width:800px){.extras{grid-template-columns:1fr;gap:28px}}

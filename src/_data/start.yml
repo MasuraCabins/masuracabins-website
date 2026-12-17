@@ -109,6 +109,9 @@ saison:
   winter_extra:
     titel: "Nur für unsere Gäste: Wallride Bike & Snow Store"
     text: "Im Winter bekommst du 20 % Rabatt auf den Skiverleih und ein kostenloses Skidepot im Wallride Bike & Snow Store auf der Tschengla. Deine Ausrüstung kannst du vorab auf [wallride.at](https://www.wallride.at) buchen."
+  skiticket:
+    titel: "Skitickets: früh buchen lohnt sich"
+    text: "Die Bergbahnen Brandnertal arbeiten mit dynamischen Preisen: Je früher du dein Skiticket kaufst, desto günstiger ist es. Dazu gibt es auf jedes online gekaufte Ticket 8 % Rabatt. Also am besten gleich nach der Buchung deiner Cabin das Ticket sichern."
   winter:
     - titel: Schifahren vor der Haustüre
       link: https://www.vorarlberg-alpenregion.at/de/brandnertal/bergbahnen-brandnertal-winter.html

@@ -351,6 +351,16 @@ content:
               - name: text
                 label: Text
                 type: text
+          - name: skiticket
+            label: Skiticket
+            type: object
+            fields:
+              - name: titel
+                label: Titel
+                type: string
+              - name: text
+                label: Text
+                type: text
           - name: winter
             label: Winter
             type: object
