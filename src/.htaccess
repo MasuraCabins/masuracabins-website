@@ -12,9 +12,22 @@ RewriteRule ^ https://www.masuracabins.at%{REQUEST_URI} [L,R=301]
 </IfModule>
 
 # Alte Adressen der WordPress-Seite → neue Seiten (301)
+# Alte WordPress-Adressen auf die neuen Seiten umleiten (301 = dauerhaft, Google überträgt das Ranking)
 Redirect 301 /buchen-und-preise/ /buchen/
-Redirect 301 /preise/ /buchen/#preise
+RewriteRule ^preise/?$ /buchen/#preise [NE,L,R=301]
 Redirect 301 /datenschutzerklaerung/ /datenschutz/
+Redirect 301 /masura-mountain-cabins/ /cabins/
+Redirect 301 /infos-faq/ /infos/
+Redirect 301 /premium-gaestekarte/ /gaestekarte/
+Redirect 301 /ueber-uns/ /kontakt/
+Redirect 301 /news/ /
+Redirect 301 /home-alternate/ /
+# Beispielbeiträge des alten Themes: gibt es nicht mehr
+Redirect gone /hallo-welt/
+Redirect gone /lessons-in-proportion-scale-and-materials/
+Redirect gone /exploiting-the-vertical-house-in-montreal/
+Redirect gone /compact-without-compromise/
+Redirect gone /new-design-guide-for-the-sunshine-coast/
 
 <IfModule mod_expires.c>
 ExpiresActive On
