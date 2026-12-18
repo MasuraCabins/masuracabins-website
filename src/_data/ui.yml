@@ -51,7 +51,7 @@ de:
   route: Route planen
   land: Österreich
   easybooking_locale: 2
-  ausstattung_betrieb: ["WLAN", "Parkplatz", "Wallbox für E-Autos", "Abschließbarer Ski- und Bikeraum", "Skischuhtrockner", "Eigene Terrasse mit Panoramablick", "Grillplatz mit Holz", "Sonnenwiese mit Liegestühlen", "Kinderspielhaus mit Schaukel", "Waschmaschine auf Anfrage", "Bettwäsche und Handtücher inklusive", "Premium Gästekarte ab 2 Nächten inklusive"]
+  ausstattung_betrieb: ["WLAN", "Parkplatz", "Wallbox für E-Autos", "Abschließbarer Ski- und Bikeraum", "Skischuhtrockner", "Eigene Terrasse mit Panoramablick", "Grillplatz mit Holz", "Sonnenwiese mit Liegestühlen", "Kinderspielhaus mit Schaukel", "Waschmaschine auf Anfrage", "Bettwäsche und Handtücher inklusive", "Premium Gästekarte ab 2 Nächten inklusive (ohne Skitickets)"]
   ausstattung_cabin: ["Küche mit Geschirrspüler", "Moccamaster Filterkaffeemaschine", "Regendusche", "TV mit Netflix und Prime", "Marshall Bluetooth-Lautsprecher", "Panoramasitzfenster", "Yogamatte", "Terrasse"]
   ferienhaus: Ferienhaus
   preis_einheit: "Nacht, 2 Personen"
@@ -109,7 +109,7 @@ en:
   route: Get directions
   land: Austria
   easybooking_locale: 1
-  ausstattung_betrieb: ["Wi-Fi", "Parking", "EV charging (wallbox)", "Lockable ski and bike room", "Ski boot dryer", "Private terrace with panoramic view", "Barbecue area with firewood", "Sunny lawn with loungers", "Children’s playhouse with swing", "Washing machine on request", "Bed linen and towels included", "Premium Guest Card included from 2 nights"]
+  ausstattung_betrieb: ["Wi-Fi", "Parking", "EV charging (wallbox)", "Lockable ski and bike room", "Ski boot dryer", "Private terrace with panoramic view", "Barbecue area with firewood", "Sunny lawn with loungers", "Children’s playhouse with swing", "Washing machine on request", "Bed linen and towels included", "Premium Guest Card included from 2 nights (ski passes not included)"]
   ausstattung_cabin: ["Kitchen with dishwasher", "Moccamaster filter coffee machine", "Rain shower", "TV with Netflix and Prime", "Marshall Bluetooth speaker", "Panoramic window seat", "Yoga mat", "Terrace"]
   ferienhaus: Holiday home
   preis_einheit: "night, 2 guests"

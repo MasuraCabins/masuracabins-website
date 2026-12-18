@@ -105,7 +105,7 @@ abschnitte:
   - id: preise
     titel: How much does a night cost?
     text: |
-      A cabin costs from €{{PREIS_AB}} per night for 2 people. Prices vary by season. Each additional person costs €{{PREIS_PERSON}} per night, plus final cleaning and the local tourist tax. Bed linen, towels, Wi-Fi and, from 2 nights, the Premium Guest Card are included. You can see the exact price for your dates under [Prices & Booking](/en/buchen/#preise).
+      A cabin costs from €{{PREIS_AB}} per night for 2 people. Prices vary by season. Each additional person costs €{{PREIS_PERSON}} per night, plus final cleaning and the local tourist tax. Bed linen, towels, Wi-Fi and, from 2 nights, the Premium Guest Card (ski passes not included) are included. You can see the exact price for your dates under [Prices & Booking](/en/buchen/#preise).
 
   - id: storno
     titel: Payment, final cleaning and cancellation

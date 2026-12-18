@@ -43,7 +43,7 @@ hideaway:
 
 gaestekarte:
   titel: Premium Guest Card
-  text: "**Mountain lifts included:** From 2 nights you get the Brandnertal Premium Guest Card – ride the mountain lifts for free as a pedestrian and enjoy many more free services and perks during your stay."
+  text: "**Mountain lifts included:** From 2 nights you get the Brandnertal Premium Guest Card – ride the mountain lifts for free as a pedestrian and enjoy many more free services and perks during your stay. Ski passes are not included."
   top_sommer:
     - Bergbahnen Brandnertal, Lünerseebahn and Muttersbergbahn free for pedestrians
     - Free entry to the Alvierbad outdoor pool in Brand
@@ -56,7 +56,7 @@ gaestekarte:
   bild_sommer: /assets/img/gaestekarte-sommer-4x3.jpg
   alt_sommer: Bergbahnen Brandnertal gondola at the top station in summer
   bild_winter: /assets/img/gaestekarte-winter-4x3.jpg
-  alt_winter: Family with skis on the slopes in the Brandnertal in front of snowy mountains
+  alt_winter: Family on a toboggan safari in the Brandnertal in front of snowy mountains
 
 disconnect:
   titel: Disconnect to Reconnect.

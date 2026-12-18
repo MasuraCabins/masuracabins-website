@@ -43,7 +43,7 @@ hideaway:
 
 gaestekarte:
   titel: Premium Gästekarte
-  text: "**Bergbahnen inklusive:** Ab 2 Nächten erhältst du die Premium-Gästekarte des Brandnertals – damit fährst du als Fußgänger gratis mit den Bergbahnen, dazu kommen viele weitere kostenlose Leistungen und Vorteile während deines Aufenthalts."
+  text: "**Bergbahnen inklusive:** Ab 2 Nächten erhältst du die Premium-Gästekarte des Brandnertals – damit fährst du als Fußgänger gratis mit den Bergbahnen, dazu kommen viele weitere kostenlose Leistungen und Vorteile während deines Aufenthalts. Skitickets sind nicht inkludiert."
   top_sommer:
     - Bergbahnen Brandnertal, Lünerseebahn und Muttersbergbahn als Fußgänger gratis
     - Alvierbad in Brand mit freiem Eintritt
@@ -56,7 +56,7 @@ gaestekarte:
   bild_sommer: /assets/img/gaestekarte-sommer-4x3.jpg
   alt_sommer: Gondel der Bergbahnen Brandnertal an der Bergstation im Sommer
   bild_winter: /assets/img/gaestekarte-winter-4x3.jpg
-  alt_winter: Familie mit Skiern auf der Piste im Brandnertal vor verschneiten Bergen
+  alt_winter: Familie bei der Rodelsafari im Brandnertal vor verschneiten Bergen
 
 disconnect:
   titel: Disconnect to Reconnect.

@@ -106,7 +106,7 @@ abschnitte:
   - id: preise
     titel: Was kostet eine Nacht?
     text: |
-      Eine Cabin kostet ab {{PREIS_AB}} € pro Nacht für 2 Personen. Die Preise schwanken je nach Saison. Jede weitere Person kostet {{PREIS_PERSON}} € pro Nacht, dazu kommen Endreinigung und Gästetaxe. Bettwäsche, Handtücher, WLAN und ab 2 Nächten die Premium Gästekarte sind inklusive. Den genauen Preis für deinen Zeitraum siehst du unter [Preise & Buchen](/buchen/#preise).
+      Eine Cabin kostet ab {{PREIS_AB}} € pro Nacht für 2 Personen. Die Preise schwanken je nach Saison. Jede weitere Person kostet {{PREIS_PERSON}} € pro Nacht, dazu kommen Endreinigung und Gästetaxe. Bettwäsche, Handtücher, WLAN und ab 2 Nächten die Premium Gästekarte (ohne Skitickets) sind inklusive. Den genauen Preis für deinen Zeitraum siehst du unter [Preise & Buchen](/buchen/#preise).
 
   - id: storno
     titel: Bezahlung, Endreinigung und Storno
