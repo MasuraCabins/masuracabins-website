@@ -4,12 +4,14 @@ seo:
 
 titel: Premium Guest Card
 text: "**Mountain lifts included:** From 2 nights, the Brandnertal Premium Guest Card is included in your price – digitally on your phone. Ride the mountain lifts for free as a pedestrian and enjoy many more offers in the region at no extra cost."
-seitenbild:
-  paar:
-    - bild: /assets/img/bergbahn-sommer.jpg
-      alt: Family hiking at the top station of the Panoramabahn in the Brandnertal
-    - bild: /assets/img/rodeln.jpg
-      alt: Tobogganing on the run to the Schattenlagant hut in the Brandnertal
+bild_sommer: /assets/img/gaestekarte-sommer.jpg
+bild_sommer_mobil: /assets/img/gaestekarte-sommer-mobil.jpg
+alt_sommer: Bergbahnen Brandnertal gondola at the top station in summer
+bild_winter: /assets/img/gaestekarte-winter.jpg
+bild_winter_mobil: /assets/img/gaestekarte-winter-mobil.jpg
+alt_winter: Family with skis on the slopes in the Brandnertal in front of snowy mountains
+mehr_text: Lots more included – all Premium Guest Card benefits (in German)
+mehr_link: https://www.vorarlberg-alpenregion.at/brandnertal/de/dein-urlaub/gaestekarte-premium#/unterkuenfte
 
 sommer:
   titel: In summer

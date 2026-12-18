@@ -40,6 +40,11 @@ de:
   dez_maerz: Dezember bis März
   weihnachten: Weihnachten & Neujahr
   weitere_person: "je weitere Person +{n} € pro Nacht"
+  weitere_person_kurz: Jede weitere Person
+  pro_nacht: pro Nacht
+  saison: Saison
+  saison_wert: je nach Zeitraum
+  saison_text: Die Preise schwanken je nach Saison – den genauen Preis siehst du in der Buchung.
   email: E-Mail
   adresse: Adresse
   lage_kurz: Bürserberg im Brandnertal, Vorarlberg – 6 km von Bludenz
@@ -93,6 +98,11 @@ en:
   dez_maerz: December to March
   weihnachten: Christmas & New Year
   weitere_person: "+€{n} per night for each additional guest"
+  weitere_person_kurz: Each additional guest
+  pro_nacht: per night
+  saison: Season
+  saison_wert: varies
+  saison_text: Prices vary by season – you’ll see the exact price when you book.
   email: Email
   adresse: Address
   lage_kurz: Bürserberg in the Brandnertal, Vorarlberg – 6 km from Bludenz

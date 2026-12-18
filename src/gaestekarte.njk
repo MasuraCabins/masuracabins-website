@@ -7,12 +7,15 @@
   <h1>{{ g.titel }}</h1>
   <div class="prose muted" style="max-width:720px">{{ g.text | md | safe }}</div>
 </section>
-{% set sb = g.seitenbild %}{% include "seitenbild.njk" %}
+<div class="seitenbild">
+  <picture class="only-sommer"><source media="(max-width: 800px)" srcset="{{ g.bild_sommer_mobil }}"><img src="{{ g.bild_sommer }}" alt="{{ g.alt_sommer }}" width="2000" height="875"></picture>
+  <picture class="only-winter"><source media="(max-width: 800px)" srcset="{{ g.bild_winter_mobil }}"><img src="{{ g.bild_winter }}" alt="{{ g.alt_winter }}" width="2000" height="875"></picture>
+</div>
 
 <section class="wrap" style="padding-bottom:clamp(64px,8vw,110px)">
   <div class="gk-cols">
     {% for key in ["sommer", "winter"] %}
-    <div>
+    <div class="gk-{{ key }}">
       <h2>{{ g[key].titel }}</h2>
       <span class="monate">{{ g[key].monate }}</span>
       <ul class="benefits">{% for x in g[key].liste %}<li><strong>{{ x.titel }}</strong><span class="muted">{{ x.text }}</span></li>{% endfor %}</ul>
@@ -21,6 +24,7 @@
     </div>
     {% endfor %}
   </div>
+  <p class="gk-mehr"><a class="link-arrow" href="{{ g.mehr_link }}">{{ g.mehr_text }}</a></p>
 </section>
 
 <section class="soft"><div class="wrap section center">

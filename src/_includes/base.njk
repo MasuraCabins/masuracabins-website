@@ -54,8 +54,8 @@ document.documentElement.setAttribute('data-season',s)})();
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="{{ T.menue }}">
     {% for item in NAV %}<a href="{{ P }}{{ item.url }}"{% if page.url == P + item.url %} aria-current="page"{% endif %}>{{ item.titel }}</a>{% endfor %}
-    <a href="{{ url_de if lang == "en" else url_en }}" hreflang="{{ "de" if lang == "en" else "en" }}">{{ T.andere_sprache }}</a>
     <a class="btn" href="{{ P }}/buchen/">{{ T.preise_buchen }}</a>
+    <div class="lang-row"><a href="{{ url_de }}" hreflang="de" lang="de"{% if lang == "de" %} aria-current="true"{% endif %}>DE</a> | <a href="{{ url_en }}" hreflang="en" lang="en"{% if lang == "en" %} aria-current="true"{% endif %}>EN</a></div>
   </nav>
 </header>
 

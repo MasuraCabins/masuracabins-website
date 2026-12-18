@@ -267,7 +267,7 @@ a.card:hover strong{text-decoration:underline;text-underline-offset:3px}
 .gk-cols h2{margin:0}
 .gk-cols .monate{display:block;font-size:16px;color:var(--muted);margin:6px 0 20px;letter-spacing:.02em}
 .gk-cols .benefits{grid-template-columns:1fr}
-.preis-ueberblick{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.preis-ueberblick{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
 .preis-ueberblick li{padding:18px 18px 18px 0;display:flex;flex-direction:column;gap:4px;font-size:15px;color:var(--muted)}
 .preis-ueberblick strong{font-size:26px;font-weight:500;color:var(--ink)}
 @media (max-width:800px){.preis-ueberblick{grid-template-columns:1fr 1fr}}
@@ -279,3 +279,12 @@ a.card:hover strong{text-decoration:underline;text-underline-offset:3px}
 .lang-switch{font-size:14px;font-weight:500;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:8px 6px;margin-right:6px}
 .lang-switch:hover{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:900px){.head-right .lang-switch{display:none}}
+/* Gästekarte: aktuelle Saison links */
+html[data-season=winter] .gk-winter{order:-1}
+.gk-mehr{margin-top:48px;font-size:18px}
+/* Sprachwahl im Handy-Menü */
+.mobile-nav .lang-row{border:0;font-size:15px;color:var(--muted);padding:18px 0 4px;letter-spacing:.06em}
+.mobile-nav .lang-row a{display:inline;border:0;font-size:15px;padding:0 2px;color:var(--muted)}
+.mobile-nav .lang-row a[aria-current]{color:var(--ink);font-weight:600;text-decoration:none}
+/* Handy: Platz unter dem Footer, damit der WhatsApp-Button nichts verdeckt */
+@media (max-width:960px){.foot-bottom{padding-bottom:96px}}

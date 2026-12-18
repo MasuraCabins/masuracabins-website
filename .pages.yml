@@ -642,21 +642,30 @@ content:
       - name: text
         label: Text
         type: text
-      - name: seitenbild
-        label: Seitenbild
-        type: object
-        fields:
-          - name: paar
-            label: Paar
-            type: object
-            list: true
-            fields:
-              - name: bild
-                label: Bild
-                type: image
-              - name: alt
-                label: Bildbeschreibung
-                type: string
+      - name: bild_sommer
+        label: Bild sommer
+        type: image
+      - name: bild_sommer_mobil
+        label: Bild sommer mobil
+        type: image
+      - name: alt_sommer
+        label: Alt sommer
+        type: string
+      - name: bild_winter
+        label: Bild winter
+        type: image
+      - name: bild_winter_mobil
+        label: Bild winter mobil
+        type: image
+      - name: alt_winter
+        label: Alt winter
+        type: string
+      - name: mehr_text
+        label: Mehr text
+        type: string
+      - name: mehr_link
+        label: Mehr link
+        type: text
       - name: sommer
         label: Sommer
         type: object
@@ -964,6 +973,21 @@ content:
           - name: weitere_person
             label: Weitere person
             type: string
+          - name: weitere_person_kurz
+            label: Weitere person kurz
+            type: string
+          - name: pro_nacht
+            label: Pro nacht
+            type: string
+          - name: saison
+            label: Saison
+            type: string
+          - name: saison_wert
+            label: Saison wert
+            type: string
+          - name: saison_text
+            label: Saison text
+            type: string
           - name: email
             label: Email
             type: string
@@ -1122,6 +1146,21 @@ content:
             type: string
           - name: weitere_person
             label: Weitere person
+            type: string
+          - name: weitere_person_kurz
+            label: Weitere person kurz
+            type: string
+          - name: pro_nacht
+            label: Pro nacht
+            type: string
+          - name: saison
+            label: Saison
+            type: string
+          - name: saison_wert
+            label: Saison wert
+            type: string
+          - name: saison_text
+            label: Saison text
             type: string
           - name: email
             label: Email
@@ -1698,21 +1737,30 @@ content:
       - name: text
         label: Text
         type: text
-      - name: seitenbild
-        label: Seitenbild
-        type: object
-        fields:
-          - name: paar
-            label: Paar
-            type: object
-            list: true
-            fields:
-              - name: bild
-                label: Bild
-                type: image
-              - name: alt
-                label: Bildbeschreibung
-                type: string
+      - name: bild_sommer
+        label: Bild sommer
+        type: image
+      - name: bild_sommer_mobil
+        label: Bild sommer mobil
+        type: image
+      - name: alt_sommer
+        label: Alt sommer
+        type: string
+      - name: bild_winter
+        label: Bild winter
+        type: image
+      - name: bild_winter_mobil
+        label: Bild winter mobil
+        type: image
+      - name: alt_winter
+        label: Alt winter
+        type: string
+      - name: mehr_text
+        label: Mehr text
+        type: string
+      - name: mehr_link
+        label: Mehr link
+        type: text
       - name: sommer
         label: Sommer
         type: object

@@ -28,9 +28,8 @@
   <div class="prose muted" style="max-width:640px">{{ b.preise.text | md | safe }}</div>
   <ul class="preis-ueberblick">
     <li><span>{{ T.ab }}</span><strong>{{ site.preise.ab }} €</strong><span>{{ T.pro_nacht_2 }}</span></li>
-    <li><span>{{ T.sommer }}</span><strong>{{ site.preise.sommer }}</strong><span>{{ T.mai_okt }}</span></li>
-    <li><span>{{ T.winter }}</span><strong>{{ site.preise.winter }}</strong><span>{{ T.dez_maerz }}</span></li>
-    <li><span>{{ T.weihnachten }}</span><strong>{{ site.preise.weihnachten }}</strong><span>{{ T.weitere_person | replace("{n}", site.preise.weitere_person) }}</span></li>
+    <li><span>{{ T.weitere_person_kurz }}</span><strong>+{{ site.preise.weitere_person }} €</strong><span>{{ T.pro_nacht }}</span></li>
+    <li><span>{{ T.saison }}</span><strong>{{ T.saison_wert }}</strong><span>{{ T.saison_text }}</span></li>
   </ul>
   <div class="eb-widget"><div id="pricesFrame"></div></div>
   {% include "easybooking-extras.njk" %}
