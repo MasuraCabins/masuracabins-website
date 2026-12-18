@@ -1,7 +1,7 @@
 # Baut die Website und lädt sie per FTP zu World4You hoch.
 # Die Zugangsdaten stehen als Secrets im Repository (Settings → Secrets and variables → Actions):
 #   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD, optional FTP_DIR (Zielordner, Standard ./)
-# Variable SITE_ENV (Settings → Variables): "test" = Testseite (nicht in Google), "live" = echte Seite.
+# Variable SITE_ENV (Settings → Variables): ohne Angabe = "live" (echte Seite). "test" = Testseite (nicht in Google).
 name: Website bauen und hochladen
 
 # Läuft automatisch bei jeder Änderung (auch aus Pages CMS) und kann manuell gestartet werden.
@@ -19,7 +19,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
-      SITE_ENV: ${{ vars.SITE_ENV || 'test' }}
+      SITE_ENV: ${{ vars.SITE_ENV || 'live' }}
       HAS_FTP: ${{ secrets.FTP_SERVER != '' }}
     steps:
       - uses: actions/checkout@v4
