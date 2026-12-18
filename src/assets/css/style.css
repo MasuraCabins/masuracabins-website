@@ -265,7 +265,7 @@ a.card:hover strong{text-decoration:underline;text-underline-offset:3px}
 .gk-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
 @media (max-width:860px){.gk-cols{grid-template-columns:1fr;gap:56px}}
 .gk-cols h2{margin:0}
-.gk-cols .monate{display:block;font-size:16px;color:var(--muted);margin:6px 0 20px;letter-spacing:.02em}
+.gk-cols .monate{display:block;font-size:16px;color:var(--muted);margin:8px 0 28px;letter-spacing:.02em}
 .gk-cols .benefits{grid-template-columns:1fr}
 .preis-ueberblick{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
 .preis-ueberblick li{padding:18px 18px 18px 0;display:flex;flex-direction:column;gap:4px;font-size:15px;color:var(--muted)}
