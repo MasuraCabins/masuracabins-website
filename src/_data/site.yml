@@ -31,3 +31,7 @@ easybooking:
 newsletter:
   # Brevo-Formularadresse, sobald eingerichtet. Leer = Formular zeigt Hinweis statt abzuschicken.
   formAction: ""
+matomo:
+  # Statistik ohne Cookies (selbst gehostet bei World4You). Leer = kein Tracking eingebaut.
+  url: ""     # z. B. https://statistik.masuracabins.at/
+  siteId: ""  # Website-ID aus Matomo, meist 1

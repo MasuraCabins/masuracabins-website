@@ -34,6 +34,30 @@
 if(s!=='sommer'&&s!=='winter'){var m=new Date().getMonth();s=(m>=10||m<=2)?'winter':'sommer'}
 document.documentElement.setAttribute('data-season',s)})();
 </script>
+{%- if site.matomo.url and site.matomo.siteId and not env.test %}
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['disableCookies']);
+  _paq.push(['setDoNotTrack', true]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u = "{{ site.matomo.url }}";
+    _paq.push(['setTrackerUrl', u + 'matomo.php']);
+    _paq.push(['setSiteId', '{{ site.matomo.siteId }}']);
+    var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+    g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+  })();
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a'); if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (/^tel:/.test(h)) _paq.push(['trackEvent', 'Kontakt', 'Telefon']);
+    else if (/wa\.me|whatsapp/.test(h)) _paq.push(['trackEvent', 'Kontakt', 'WhatsApp']);
+    else if (a.classList.contains('js-mail')) _paq.push(['trackEvent', 'Kontakt', 'E-Mail']);
+    else if (/\/buchen\//.test(h)) _paq.push(['trackEvent', 'Buchen', 'Button', location.pathname]);
+  });
+</script>
+{%- endif %}
 </head>
 <body>
 <a class="skip" href="#inhalt">{{ T.zum_inhalt }}</a>
