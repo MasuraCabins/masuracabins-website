@@ -102,6 +102,16 @@ content:
           - name: formAction
             label: FormAction
             type: string
+      - name: matomo
+        label: Matomo
+        type: object
+        fields:
+          - name: url
+            label: Adresse
+            type: string
+          - name: siteId
+            label: SiteId
+            type: string
   - name: start
     label: Startseite
     type: file
