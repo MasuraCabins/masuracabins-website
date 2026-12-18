@@ -53,10 +53,10 @@ gaestekarte:
     - Skifahren am Schedlerhoflift, Rodeln und Nachtrodeln inklusive Rodelverleih gratis
     - Bus und Bahn in ganz Vorarlberg kostenlos
   link: Alle Leistungen der Premium Gästekarte
-  bild_sommer: /assets/img/bergbahn-sommer.jpg
-  alt_sommer: Familie beim Wandern an der Bergstation der Panoramabahn im Brandnertal
-  bild_winter: /assets/img/bergbahn-winter.jpg
-  alt_winter: Familie im Sessellift der Glattjochbahn im Skigebiet Brandnertal
+  bild_sommer: /assets/img/gaestekarte-sommer-4x3.jpg
+  alt_sommer: Gondel der Bergbahnen Brandnertal an der Bergstation im Sommer
+  bild_winter: /assets/img/gaestekarte-winter-4x3.jpg
+  alt_winter: Familie mit Skiern auf der Piste im Brandnertal vor verschneiten Bergen
 
 disconnect:
   titel: Disconnect to Reconnect.
