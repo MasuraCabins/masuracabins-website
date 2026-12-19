@@ -32,7 +32,13 @@
 /* Saison vor dem Zeichnen setzen: Wahl aus dieser Sitzung, sonst nach Datum (1.11.–31.3. Winter, 1.4.–31.10. Sommer) */
 (function(){var s;try{s=sessionStorage.getItem('saison');localStorage.removeItem('saison')}catch(e){}
 if(s!=='sommer'&&s!=='winter'){var m=new Date().getMonth();s=(m>=10||m<=2)?'winter':'sommer'}
-document.documentElement.setAttribute('data-season',s)})();
+document.documentElement.setAttribute('data-season',s)
+{%- if page.url == "/" or page.url == "/en/" %}{% set h = (en.start if lang == "en" else start).hero %}
+/* nur das Headerbild der aktuellen Saison vorladen */
+var H={sommer:['{{ h.bild_sommer | webp }}','{{ h.bild_sommer_klein | webp }}'],winter:['{{ h.bild_winter | webp }}','{{ h.bild_winter_klein | webp }}']};
+var l=document.createElement('link');l.rel='preload';l.as='image';l.href=H[s][window.innerWidth<=800?1:0];l.setAttribute('fetchpriority','high');document.head.appendChild(l);
+{%- endif %}
+})();
 </script>
 {%- if site.matomo.url and site.matomo.siteId and not env.test %}
 <script>

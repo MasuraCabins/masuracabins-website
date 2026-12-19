@@ -5,6 +5,13 @@ Options -Indexes
 # Browser merken sich: diese Seite nur über HTTPS laden (HSTS, 1 Jahr)
 <IfModule mod_headers.c>
 Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+# Schutz-Header: kein Einbetten durch fremde Seiten, kein MIME-Raten, sparsamer Referrer, keine Kamera/Mikro/Standort
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), usb=()"
+# Erlaubte Quellen: eigene Seite, easybooking (Buchung), Matomo (Statistik)
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.easy-booking.at https://statistik.masuracabins.at; style-src 'self' 'unsafe-inline' https://www.easy-booking.at; img-src 'self' data: https://www.easy-booking.at https://statistik.masuracabins.at; font-src 'self' data: https://www.easy-booking.at; connect-src 'self' https://www.easy-booking.at https://statistik.masuracabins.at; frame-src https://www.easy-booking.at; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://www.easy-booking.at; object-src 'none'; upgrade-insecure-requests"
 </IfModule>
 
 <IfModule mod_rewrite.c>
@@ -40,9 +47,10 @@ Redirect gone /new-design-guide-for-the-sunshine-coast/
 ExpiresActive On
 ExpiresByType image/jpeg "access plus 1 year"
 ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/webp "access plus 1 year"
 ExpiresByType font/woff2 "access plus 1 year"
-ExpiresByType text/css "access plus 1 week"
-ExpiresByType application/javascript "access plus 1 week"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
 </IfModule>
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json text/plain

@@ -40,6 +40,9 @@ export default function (eleventyConfig) {
   // main.js setzt sie beim Besucher wieder als normalen mailto-Link zusammen.
   // Einheitlich: Links auf andere Websites öffnen in einem neuen Tab, eigene Seiten im selben Tab.
 
+  eleventyConfig.addFilter("webp", (u) =>
+    u && /\.jpg$/.test(u) && fs.existsSync("src" + decodeURI(u).replace(/\.jpg$/, ".webp")) ? u.replace(/\.jpg$/, ".webp") : u);
+
   // Bilder: wenn neben einem .jpg eine kleinere .webp liegt, wird in <img>/<source> die WebP-Datei verwendet.
   eleventyConfig.addTransform("webp", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
