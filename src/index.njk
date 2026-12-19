@@ -6,11 +6,11 @@
 <section class="hero" aria-label="{{ T.willkommen_aria }}">
   <picture class="only-sommer">
     <source media="(max-width: 800px)" srcset="{{ s.hero.bild_sommer_klein }}">
-    <img src="{{ s.hero.bild_sommer }}" alt="{{ s.hero.alt_sommer }}" fetchpriority="high">
+    <img src="{{ s.hero.bild_sommer }}" alt="{{ s.hero.alt_sommer }}" loading="lazy" fetchpriority="high">
   </picture>
   <picture class="only-winter">
     <source media="(max-width: 800px)" srcset="{{ s.hero.bild_winter_klein }}">
-    <img src="{{ s.hero.bild_winter }}" alt="{{ s.hero.alt_winter }}" style="object-position:50% 60%">
+    <img src="{{ s.hero.bild_winter }}" alt="{{ s.hero.alt_winter }}" loading="lazy" fetchpriority="high" style="object-position:50% 60%">
   </picture>
   <div class="wrap">
     <h1>{{ s.hero.titel | replace("beginnen da,", "beginnen da,") | replace("Pläne enden.", "Pläne enden.") }}</h1>

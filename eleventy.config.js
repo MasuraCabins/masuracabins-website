@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import yaml from "js-yaml";
 import markdownIt from "markdown-it";
 import { HtmlBasePlugin } from "@11ty/eleventy";
@@ -38,6 +39,15 @@ export default function (eleventyConfig) {
   // E-Mail-Adressen gegen Spam-Sammler verschleiern: im HTML steht nie die Adresse im Klartext,
   // main.js setzt sie beim Besucher wieder als normalen mailto-Link zusammen.
   // Einheitlich: Links auf andere Websites öffnen in einem neuen Tab, eigene Seiten im selben Tab.
+
+  // Bilder: wenn neben einem .jpg eine kleinere .webp liegt, wird in <img>/<source> die WebP-Datei verwendet.
+  eleventyConfig.addTransform("webp", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/<(img|source)\b[^>]*>/g, (tag) =>
+      tag.replace(/(\/assets\/img\/[^"'\s,]+)\.jpg/g, (m, base) =>
+        fs.existsSync("src" + decodeURI(base).replace(/^.*?\/assets/, "/assets") + ".webp") ? base + ".webp" : m));
+  });
+
   eleventyConfig.addTransform("externe-links", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     return content.replace(/<a\b([^>]*?)\shref="(https?:\/\/[^"]+)"([^>]*)>/gi, (m, a, href, b) => {

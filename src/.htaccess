@@ -2,6 +2,11 @@
 ErrorDocument 404 /404.html
 Options -Indexes
 
+# Browser merken sich: diese Seite nur über HTTPS laden (HSTS, 1 Jahr)
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+</IfModule>
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 # immer https und www
