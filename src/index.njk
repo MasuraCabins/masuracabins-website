@@ -26,9 +26,8 @@
     <label>{{ B.anreise }}<input type="date" name="arrivalDate" required></label>
     <label>{{ B.abreise }}<input type="date" name="departureDate" required></label>
     <label>{{ B.erwachsene }}<select name="numAdults">{% for n in [1,2,3,4] %}<option{% if n == 2 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
-    <label>{{ B.kinder }}<select name="numChildren">{% for n in [0,1,2,3] %}<option>{{ n }}</option>{% endfor %}</select></label>
     <button class="btn" type="submit">{{ B.button }}</button>
-    <p class="book-note">{{ B.zeile | preise(site) }}</p>
+    <p class="book-note">{{ B.kinder }} · {{ B.zeile | preise(site) }}</p>
   </form>
 </div>
 
