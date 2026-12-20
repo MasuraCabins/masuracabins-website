@@ -333,6 +333,7 @@ h1 em,h2 em{font-style:normal;color:var(--accent-2)}
 .rating-badges li{border:1px solid var(--line);padding:14px 18px;font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:2px;min-width:150px}
 .rating-badges strong{font-family:var(--display);font-weight:700;font-size:34px;line-height:1;color:var(--ink)}
 .rating-badges .kicker{font-size:12px;letter-spacing:.12em}
+@media (max-width:760px){.rating-badges{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:10px}.rating-badges li{min-width:0}.rating-badges li:first-child{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}}
 .quotes{gap:24px}
 .quotes figure{margin:0;background:var(--soft);padding:30px}
 .quotes blockquote{margin:0;font-size:18px;line-height:1.6}
