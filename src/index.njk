@@ -135,6 +135,7 @@
     </div>
     {% endfor %}
     <p class="more-areas only-winter">{{ s.saison.mehr_gebiete | mdi | safe }}</p>
+    <p class="more-areas only-sommer">{{ s.saison.tipp_sommer | mdi | safe }}</p>
     <div class="extras only-winter">
       <div class="masura-extra"><strong>{{ s.saison.skiticket.titel }}</strong><div class="prose muted">{{ s.saison.skiticket.text | md | safe }}</div></div>
       <div class="masura-extra"><strong>{{ s.saison.winter_extra.titel }}</strong><div class="prose muted">{{ s.saison.winter_extra.text | md | safe }}</div></div>
