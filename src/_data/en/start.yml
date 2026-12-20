@@ -23,11 +23,11 @@ zahlen:
   claim: Days off from everyday life.
 
 willkommen:
-  titel: High above the valley. *Right by the forest.*
+  titel: High above the valley. *Right at the forest’s edge.*
   text: |
-    At 900 metres on the Bürserberg, three wooden houses stand at the edge of the forest. In front of you lie three valleys, from the Brandnertal to the Arlberg. Behind you the forest begins, below you lies Bludenz.
+    Three wooden cabins sit at the edge of the forest, 900 metres up in Bürserberg. Ahead of you, three valleys stretch from the Brandnertal all the way to the Arlberg. The woods start right behind you, and the town of Bludenz lies far below.
 
-    What counts here isn’t how much you get done, but how long you stay out on the terrace. For two who want time for each other again. And for families who prefer forest paths to waiting in line.
+    Here, it’s not about how much you get done, but how long you linger on the terrace. Made for couples who want time for each other, and for families who’d rather explore forest trails than stand in queues.
   button: Show me the cabins
   bild: /assets/img/cabin-terrasse-bergblick.jpg
   bild_klein: /assets/img/cabin-terrasse-bergblick-1200.jpg
@@ -37,14 +37,14 @@ willkommen:
 hideaway:
   titel: Small. Thoughtful. *Yours.*
   fakten: 2 bedrooms · 1 bathroom · 45 m² · 2–4 guests
-  text: 45 m² of wood, built by local craftspeople. A kitchen you actually cook in. A window seat you won’t want to leave. Books, hand-picked games, a yoga mat, your first coffee and regional herbal tea are already there – all you bring is time. Mondspitze, Zwölfer and Valbona are equipped identically.
+  text: 45 m² of wood, built by local craftspeople. A kitchen you’ll actually want to cook in. A window seat you won’t want to leave. Books, hand-picked board games, a yoga mat, your first round of coffee and local herbal tea are already waiting – just bring time. Mondspitze, Zwölfer and Valbona are all fitted out the same way.
   link: What you’ll find in your cabin
   bild: /assets/img/cabin-wohnraum-holz.jpg
   alt: Guest with a mug at the window seat, dining table and sofa in the sunny wooden living room
 
 gaestekarte:
-  titel: Premium Guest Card. *Simply included.*
-  text: "Gondolas, buses, trains and much more: with the card you just hop on. Ski passes are not included."
+  titel: Premium Guest Card. *All aboard.*
+  text: "Gondolas, buses, trains and plenty more – just show your card and hop on. Ski passes are not included."
   top_sommer:
     - Bergbahnen Brandnertal, Lünerseebahn and Muttersbergbahn free for pedestrians
     - Free entry to the Alvierbad outdoor pool in Brand
@@ -59,10 +59,10 @@ gaestekarte:
   bild_winter: /assets/img/gaestekarte-winter-rodeln-4x3.jpg
   alt_winter: Family on a toboggan safari in the Brandnertal in front of snowy mountains
 
-  kicker: Included from 2 nights
+  kicker: Included with stays of 2+ nights
 disconnect:
   titel: Disconnect to Reconnect.
-  text: Phone on silent, hiking boots on. The mountain takes care of the rest.
+  text: Phone on silent, hiking boots on. The mountains take care of the rest.
   button: Book your getaway!
   bild: /assets/img/panoramafenster-auszeit.jpg
   bild_klein: /assets/img/panoramafenster-auszeit-1200.jpg
@@ -72,10 +72,10 @@ schritte:
   titel: Getting away *made easy.*
   liste:
     - titel: Pick your cabin.
-      text: Choose your dates, see which cabin is free, done. Takes less time than a coffee.
-    - titel: We get in touch.
-      text: With everything you need to know, from getting here to our favourite hikes.
-    - titel: Arrive. Feet up.
+      text: Choose your dates, see what’s free, done. Quicker than brewing a coffee.
+    - titel: We’ll be in touch.
+      text: With everything you need to know, from directions to our favourite hikes.
+    - titel: Arrive. Put your feet up.
       text: The rest is up to you. Or the view.
 
 lifestyle:
