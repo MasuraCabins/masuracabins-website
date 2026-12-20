@@ -25,7 +25,13 @@
   <form class="book-bar" action="{{ P }}/buchen/" method="get">
     <label>{{ B.anreise }}<input type="date" name="arrivalDate" required></label>
     <label>{{ B.abreise }}<input type="date" name="departureDate" required></label>
+    <label>{{ B.erwachsene }}<select name="numAdults">{% for n in [1,2,3,4] %}<option{% if n == 2 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+    <label>{{ B.kinder }}<select name="numChildren">{% for n in [0,1,2,3] %}<option>{{ n }}</option>{% endfor %}</select></label>
+    <input type="hidden" name="childrenDOBs" disabled>
     <button class="btn" type="submit">{{ B.button }}</button>
+    <div class="child-ages" hidden>
+      {% for n in [1,2,3] %}<label data-child="{{ n }}" hidden>{{ B.alter }} {{ n }}<select>{% for a in range(0, 18) %}<option value="{{ a }}"{% if a == 6 %} selected{% endif %}>{{ a }} {{ B.jahre }}</option>{% endfor %}</select></label>{% endfor %}
+    </div>
     <p class="book-note">{{ B.zeile | preise(site) }}</p>
   </form>
 </div>

@@ -136,7 +136,9 @@ buchungsleiste:
   anreise: Arrival
   abreise: Departure
   erwachsene: Adults
-  kinder: You can add children in the next step
+  kinder: Children
+  alter: Age child
+  jahre: years
   button: Show available cabins
   zeile: Airbnb Guest Favourite · 4.99 from 260 reviews · Premium Guest Card included · from €{{PREIS_AB}} per night
 bewertungen:

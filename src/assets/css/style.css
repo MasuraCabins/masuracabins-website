@@ -312,10 +312,14 @@ h1 em,h2 em{font-style:normal;color:var(--accent-2)}
 /* Buchungsleiste */
 .hero .wrap{padding-bottom:150px}
 .book-wrap{position:relative;z-index:2;margin-top:-88px}
-.book-bar{background:#fff;border:1px solid var(--line);padding:22px 26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(240px,1.2fr);gap:14px 16px;align-items:end}
+.book-bar{background:#fff;border:1px solid var(--line);padding:22px 26px;display:grid;grid-template-columns:repeat(2,minmax(0,1.3fr)) repeat(2,minmax(0,.8fr)) minmax(220px,1.3fr);gap:14px 16px;align-items:end}
 .book-bar label{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:var(--muted)}
 .book-bar input,.book-bar select{font:inherit;font-size:16px;color:var(--ink);min-height:48px;padding:0 12px;border:1px solid #C9D3D2;background:#fff;border-radius:0;width:100%;min-width:0}
 .book-bar .btn{width:100%}
+.child-ages{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px 16px}
+.child-ages[hidden],.child-ages label[hidden]{display:none}
+.child-ages label{flex:0 1 200px}
+@media (max-width:960px){.child-ages label{flex:1 1 140px}.child-ages{order:1}.book-bar .btn{order:2}.book-note{order:3}}
 .book-note{grid-column:1/-1;font-size:13px;color:var(--muted)}
 @media (max-width:960px){
   .hero .wrap{padding-bottom:56px}

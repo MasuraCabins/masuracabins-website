@@ -83,3 +83,30 @@
     if (!d.value || d.value <= a.value) d.value = plus(a.value, 3);
   });
 })();
+
+/* Buchungsleiste: Kinder + Alter -> Geburtsdaten für easybooking (childrenDOBs); max. 4 Personen */
+(function () {
+  var f = document.querySelector(".book-bar"); if (!f) return;
+  var ad = f.querySelector("[name=numAdults]"), ch = f.querySelector("[name=numChildren]");
+  var box = f.querySelector(".child-ages"), dobs = f.querySelector("[name=childrenDOBs]");
+  function sync() {
+    var c = +ch.value, a = +ad.value;
+    for (var i = 0; i < ch.options.length; i++) ch.options[i].disabled = +ch.options[i].value + a > 4;
+    for (var j = 0; j < ad.options.length; j++) ad.options[j].disabled = +ad.options[j].value + c > 4;
+    box.hidden = c === 0;
+    box.querySelectorAll("[data-child]").forEach(function (l) { l.hidden = +l.dataset.child > c; });
+  }
+  ad.addEventListener("change", sync); ch.addEventListener("change", sync); sync();
+  f.addEventListener("submit", function () {
+    var c = +ch.value, arr = f.querySelector("[name=arrivalDate]").value;
+    if (!c) { ch.disabled = true; dobs.disabled = true; return; }
+    var base = arr ? new Date(arr + "T12:00:00") : new Date(), list = [];
+    box.querySelectorAll("[data-child]").forEach(function (l) {
+      if (+l.dataset.child > c) return;
+      var age = +l.querySelector("select").value, d = new Date(base);
+      d.setFullYear(d.getFullYear() - age); d.setMonth(d.getMonth() - 6);
+      list.push(d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"));
+    });
+    dobs.value = list.join(","); dobs.disabled = false;
+  });
+})();
