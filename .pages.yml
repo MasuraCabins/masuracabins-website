@@ -133,7 +133,7 @@ content:
         fields:
           - name: titel
             label: Titel
-            type: text
+            type: string
           - name: untertitel
             label: Unterzeile
             type: string
@@ -195,6 +195,9 @@ content:
           - name: alt
             label: Bildbeschreibung
             type: string
+          - name: kicker
+            label: Kicker
+            type: string
       - name: hideaway
         label: Hideaway
         type: object
@@ -249,6 +252,9 @@ content:
             type: image
           - name: alt_winter
             label: Alt winter
+            type: string
+          - name: kicker
+            label: Kicker
             type: string
       - name: disconnect
         label: Disconnect
@@ -397,6 +403,91 @@ content:
               - name: bild_position
                 label: Bild position
                 type: image
+      - name: buchungsleiste
+        label: Buchungsleiste
+        type: object
+        fields:
+          - name: anreise
+            label: Anreise
+            type: string
+          - name: abreise
+            label: Abreise
+            type: string
+          - name: erwachsene
+            label: Erwachsene
+            type: string
+          - name: kinder
+            label: Kinder
+            type: string
+          - name: button
+            label: Button
+            type: string
+          - name: zeile
+            label: Zeile
+            type: text
+      - name: bewertungen
+        label: Bewertungen
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: favorit_titel
+            label: Favorit titel
+            type: string
+          - name: favorit_text
+            label: Favorit text
+            type: string
+          - name: airbnb_note
+            label: Airbnb note
+            type: string
+          - name: airbnb_text
+            label: Airbnb text
+            type: string
+          - name: google_note
+            label: Google note
+            type: string
+          - name: google_text
+            label: Google text
+            type: string
+          - name: stand
+            label: Stand
+            type: string
+          - name: zitate
+            label: Zitate
+            type: object
+            list: true
+            fields:
+              - name: text
+                label: Text
+                type: text
+              - name: name
+                label: Name
+                type: string
+              - name: info
+                label: Info
+                type: string
+      - name: instagram
+        label: Instagram
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: link
+            label: Link-Text
+            type: string
+          - name: bilder
+            label: Bilder
+            type: object
+            list: true
+            fields:
+              - name: bild
+                label: Bild
+                type: image
+              - name: alt
+                label: Bildbeschreibung
+                type: string
   - name: cabins
     label: Die Cabins
     type: file
@@ -907,7 +998,7 @@ content:
             type: string
           - name: nl_text
             label: Nl text
-            type: string
+            type: text
           - name: nl_placeholder
             label: Nl placeholder
             type: string
@@ -1081,7 +1172,7 @@ content:
             type: string
           - name: nl_text
             label: Nl text
-            type: string
+            type: text
           - name: nl_placeholder
             label: Nl placeholder
             type: string
@@ -1228,7 +1319,7 @@ content:
         fields:
           - name: titel
             label: Titel
-            type: text
+            type: string
           - name: untertitel
             label: Unterzeile
             type: string
@@ -1290,6 +1381,9 @@ content:
           - name: alt
             label: Bildbeschreibung
             type: string
+          - name: kicker
+            label: Kicker
+            type: string
       - name: hideaway
         label: Hideaway
         type: object
@@ -1344,6 +1438,9 @@ content:
             type: image
           - name: alt_winter
             label: Alt winter
+            type: string
+          - name: kicker
+            label: Kicker
             type: string
       - name: disconnect
         label: Disconnect
@@ -1492,6 +1589,91 @@ content:
               - name: bild_position
                 label: Bild position
                 type: image
+      - name: buchungsleiste
+        label: Buchungsleiste
+        type: object
+        fields:
+          - name: anreise
+            label: Anreise
+            type: string
+          - name: abreise
+            label: Abreise
+            type: string
+          - name: erwachsene
+            label: Erwachsene
+            type: string
+          - name: kinder
+            label: Kinder
+            type: string
+          - name: button
+            label: Button
+            type: string
+          - name: zeile
+            label: Zeile
+            type: text
+      - name: bewertungen
+        label: Bewertungen
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: favorit_titel
+            label: Favorit titel
+            type: string
+          - name: favorit_text
+            label: Favorit text
+            type: string
+          - name: airbnb_note
+            label: Airbnb note
+            type: string
+          - name: airbnb_text
+            label: Airbnb text
+            type: string
+          - name: google_note
+            label: Google note
+            type: string
+          - name: google_text
+            label: Google text
+            type: string
+          - name: stand
+            label: Stand
+            type: string
+          - name: zitate
+            label: Zitate
+            type: object
+            list: true
+            fields:
+              - name: text
+                label: Text
+                type: text
+              - name: name
+                label: Name
+                type: string
+              - name: info
+                label: Info
+                type: string
+      - name: instagram
+        label: Instagram
+        type: object
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+          - name: link
+            label: Link-Text
+            type: string
+          - name: bilder
+            label: Bilder
+            type: object
+            list: true
+            fields:
+              - name: bild
+                label: Bild
+                type: image
+              - name: alt
+                label: Bildbeschreibung
+                type: string
   - name: en-cabins
     label: EN · Die Cabins
     type: file

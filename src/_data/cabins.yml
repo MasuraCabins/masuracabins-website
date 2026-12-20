@@ -48,13 +48,13 @@ ausstattung:
   titel: Das findest du in deiner Cabin
   liste:
     - titel: Küche
-      text: Geschirrspüler, 4-Platten-Herd, Mikrowelle, Wasserkocher, Geschirr und Kochutensilien. Salz, Pfeffer, Essig, Öl und Spülmittel sind da.
+      text: "Geschirrspüler, 4-Platten-Herd, Mikrowelle, Wasserkocher, Geschirr und Kochutensilien. Für den Start ist alles da: die erste Ration Kaffee, Kräutertee aus der Region, Zucker, Salz, Pfeffer, Essig, Öl, Spülmittel und Geschirrspül-Tabs."
     - titel: Kaffee
       text: Moccamaster Filterkaffeemaschine, Bialetti Espressokocher und Bodum French Press.
     - titel: Badezimmer
-      text: WC und Dusche mit Regenbrause.
+      text: WC und Dusche mit Regenbrause. Handseife und Duschgel auf Molkebasis lassen wir extra für uns von [Metzler Naturhautnah](https://molkeprodukte.at) aus dem Bregenzerwald herstellen, natürliche Pflege direkt vom Bauernhof.
     - titel: Wohnen
-      text: Panoramasitzfenster, Marshall Bluetooth-Box, Yogamatte und TV mit Netflix und Prime, falls die Aussicht mal nicht so gut ist (dein eigenes Konto brauchst du dafür).
+      text: Panoramasitzfenster, Bücher, ausgesuchte Gesellschaftsspiele, Marshall Bluetooth-Box, Yogamatte und TV mit Netflix und Prime, falls die Aussicht mal nicht so gut ist (dein eigenes Konto brauchst du dafür).
     - titel: Schlafen
       text: Doppelbett in der Galerie, Stockbett in eigenem Zimmer.
     - titel: Terrasse

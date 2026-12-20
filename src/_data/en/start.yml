@@ -3,7 +3,7 @@ seo:
   beschreibung: Three modern wooden holiday homes for 2–4 guests in Bürserberg in the Brandnertal, Vorarlberg, Austria. Panoramic views, hiking from the door, ski lift within walking distance, Premium Guest Card included.
 
 hero:
-  titel: "Adventure begins\nwhere plans end."
+  titel: "Adventure begins *where plans end.*"
   untertitel: Three unique holiday homes with the best view in the Brandnertal
   bild_sommer: /assets/img/masura-cabins-buerserberg-sommer.jpg
   bild_sommer_klein: /assets/img/masura-cabins-buerserberg-sommer-1200.jpg
@@ -23,27 +23,28 @@ zahlen:
   claim: Days off from everyday life.
 
 willkommen:
-  titel: Welcome to the Masura Cabins
+  titel: High above the valley. *Right by the forest.*
   text: |
-    We make more room for you – for free time, relaxed moments and the pure here and now. In Bürserberg in the Brandnertal, right in the heart of Vorarlberg, our three Masura Cabins are waiting for you – modern wooden holiday homes with a stunning panoramic view of the mountains.
+    At 900 metres on the Bürserberg, three wooden houses stand at the edge of the forest. In front of you lie three valleys, from the Brandnertal to the Arlberg. Behind you the forest begins, below you lies Bludenz.
 
-    Whether it’s a romantic getaway for two, an active mountain holiday or a relaxed family break – the Masura Cabins combine comfort, nature and privacy into a very special holiday in the mountains.
-  button: Tell me more!
+    What counts here isn’t how much you get done, but how long you stay out on the terrace. For two who want time for each other again. And for families who prefer forest paths to waiting in line.
+  button: Show me the cabins
   bild: /assets/img/cabin-terrasse-bergblick.jpg
   bild_klein: /assets/img/cabin-terrasse-bergblick-1200.jpg
   alt: Cabin terrace overlooking the valley and the mountains
 
+  kicker: Welcome
 hideaway:
-  titel: Your cosy hideaway
+  titel: Small. Thoughtful. *Yours.*
   fakten: 2 bedrooms · 1 bathroom · 45 m² · 2–4 guests
-  text: Built sustainably by local craftspeople with great attention to detail, our chalets are the perfect retreat for anyone who loves peace, nature and design. Mondspitze, Zwölfer and Valbona are equipped identically – only the view is different every time.
+  text: 45 m² of wood, built by local craftspeople. A kitchen you actually cook in. A window seat you won’t want to leave. Books, hand-picked games, a yoga mat, your first coffee and regional herbal tea are already there – all you bring is time. Mondspitze, Zwölfer and Valbona are equipped identically.
   link: What you’ll find in your cabin
   bild: /assets/img/cabin-wohnraum-holz.jpg
   alt: Guest with a mug at the window seat, dining table and sofa in the sunny wooden living room
 
 gaestekarte:
-  titel: Premium Guest Card
-  text: "**Mountain lifts included:** From 2 nights you get the Brandnertal Premium Guest Card – ride the mountain lifts for free as a pedestrian and enjoy many more free services and perks during your stay. Ski passes are not included."
+  titel: Premium Guest Card. *Simply included.*
+  text: "Gondolas, buses, trains and much more: with the card you just hop on. Ski passes are not included."
   top_sommer:
     - Bergbahnen Brandnertal, Lünerseebahn and Muttersbergbahn free for pedestrians
     - Free entry to the Alvierbad outdoor pool in Brand
@@ -52,41 +53,42 @@ gaestekarte:
     - Bergbahnen Brandnertal and Muttersbergbahn free for pedestrians
     - Free skiing on the Schedlerhof lift, tobogganing and night tobogganing incl. toboggan rental
     - Free buses and trains throughout Vorarlberg
-  link: All Premium Guest Card benefits
+  link: All Guest Card benefits
   bild_sommer: /assets/img/gaestekarte-sommer-4x3.jpg
   alt_sommer: Bergbahnen Brandnertal gondola at the top station in summer
   bild_winter: /assets/img/gaestekarte-winter-rodeln-4x3.jpg
   alt_winter: Family on a toboggan safari in the Brandnertal in front of snowy mountains
 
+  kicker: Included from 2 nights
 disconnect:
   titel: Disconnect to Reconnect.
-  text: Pick your holiday home and switch off from everyday life. Reconnect with nature.
+  text: Phone on silent, hiking boots on. The mountain takes care of the rest.
   button: Book your getaway!
   bild: /assets/img/panoramafenster-auszeit.jpg
   bild_klein: /assets/img/panoramafenster-auszeit-1200.jpg
   alt: Guest sitting at the panoramic window of a cabin with a view of the mountains
 
 schritte:
-  titel: How to get away!
+  titel: Getting away *made easy.*
   liste:
-    - titel: Book your getaway.
-      text: Choose your cabin and your dates. You’re only a few clicks away ;)
-    - titel: We take care of the rest.
-      text: We’ll get in touch with everything you need to know for your time out with us.
-    - titel: Arrive and put your feet up.
-      text: Get cosy or spend time in nature. We have everything you need – and nothing you don’t.
+    - titel: Pick your cabin.
+      text: Choose your dates, see which cabin is free, done. Takes less time than a coffee.
+    - titel: We get in touch.
+      text: With everything you need to know, from getting here to our favourite hikes.
+    - titel: Arrive. Feet up.
+      text: The rest is up to you. Or the view.
 
 lifestyle:
   kicker: Experience the cabin lifestyle
   titel: Arrive and feel at home.
-  button: Prices and availability
+  button: See available dates
   bild: /assets/img/cabin-lifestyle-kaffee.jpg
   bild_klein: /assets/img/cabin-lifestyle-kaffee-mobil.jpg
   alt: Moccamaster coffee machine in front of the bookshelf in a Masura Cabin
 
 saison:
-  titel_sommer: Summer in the Brandnertal
-  titel_winter: Winter in the Brandnertal
+  titel_sommer: Summer *on your doorstep.*
+  titel_winter: Winter *on your doorstep.*
   mehr_button: More activities
   mehr_sommer: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
   mehr_winter: https://www.vorarlberg-alpenregion.at/de/winterwelt/outdoor-abenteuer-in-vorarlberg.html
@@ -120,9 +122,9 @@ saison:
       bild: /assets/img/skifahren.jpg
       bild_motiv: Child and adult skiing in powder snow
       bild_position: 86% 50%
-    - titel: Nature off the slopes
+    - titel: Tobogganing, winter hiking, cross-country skiing
       link: https://www.vorarlberg-alpenregion.at/de/brandnertal/erlebnisse-im-winter.html
-      text: Winter hiking, tobogganing and cross-country skiing in peaceful mountain scenery.
+      text: Quiet trails, crunching snow and free night tobogganing with the Guest Card.
       bild: /assets/img/winterwandern.jpg
       bild_motiv: Two hikers on the snowy path to the Schattenlagant hut
     - titel: Ski touring
@@ -130,3 +132,45 @@ saison:
       text: Untracked powder in the Rätikon for everyone who likes to earn their turns.
       bild: /assets/img/skitour.jpg
       bild_motiv: Ski tourers climbing in the Brandnertal
+buchungsleiste:
+  anreise: Arrival
+  abreise: Departure
+  erwachsene: Adults
+  kinder: Children
+  button: Show available cabins
+  zeile: Airbnb Guest Favourite · 4.99 from 260 reviews · Premium Guest Card included · from €{{PREIS_AB}} per night
+bewertungen:
+  titel: What our guests *say.*
+  favorit_titel: Airbnb Guest Favourite
+  favorit_text: Top 5 % of all homes
+  airbnb_note: '4.99'
+  airbnb_text: 260 reviews on Airbnb
+  google_note: '5.0'
+  google_text: 33 reviews on Google
+  stand: As of December 2026
+  zitate:
+    - text: The mornings start with clean mountain air and a breathtaking Alpine panorama. It’s the kind of place where you can reset your pace.
+      name: Kostas
+      info: March 2026 · Airbnb (translated)
+    - text: There is a children’s hut and a swing right next to the house, which made our kids very happy. The view is magical.
+      name: Pierre
+      info: Family · August 2026 · Airbnb (translated)
+    - text: We spent some wonderful, slow days in the cabin. It was the best-equipped Airbnb we have ever stayed in. All in all a place to arrive, switch off and feel at home.
+      name: Anna Sophie
+      info: January 2026 · Airbnb (translated)
+instagram:
+  titel: '#masuracabins'
+  link: Follow us on Instagram
+  bilder:
+    - bild: /assets/img/galerie/panorama-terrasse-nebelmeer-t.jpg
+      alt: Terrace above a sea of fog
+    - bild: /assets/img/galerie/moccamaster-kaffee-t.jpg
+      alt: Coffee from the Moccamaster
+    - bild: /assets/img/galerie/panorama-balkon-herbst-t.jpg
+      alt: Balcony with mountain view in autumn
+    - bild: /assets/img/galerie/doppelbett-galerie-t.jpg
+      alt: Double bed with wooden wall
+    - bild: /assets/img/galerie/marshall-lautsprecher-t.jpg
+      alt: Speaker in the living room
+    - bild: /assets/img/galerie/panorama-nebel-wald-buerserberg-t.jpg
+      alt: Fog in the forest on the Bürserberg

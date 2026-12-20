@@ -69,3 +69,17 @@
     a.href = "mailto:" + m; a.textContent = m;
   });
 })();
+
+/* Buchungsleiste: frühestes Datum heute, Abreise mindestens 1 Nacht nach Anreise (Vorschlag 3 Nächte) */
+(function () {
+  var f = document.querySelector(".book-bar"); if (!f) return;
+  var a = f.querySelector("[name=arrivalDate]"), d = f.querySelector("[name=departureDate]");
+  function iso(x) { return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); }
+  function plus(s, n) { var x = new Date(s + "T12:00:00"); x.setDate(x.getDate() + n); return iso(x); }
+  a.min = iso(new Date()); d.min = plus(a.min, 1);
+  a.addEventListener("change", function () {
+    if (!a.value) return;
+    d.min = plus(a.value, 1);
+    if (!d.value || d.value <= a.value) d.value = plus(a.value, 3);
+  });
+})();

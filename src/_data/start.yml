@@ -3,7 +3,7 @@ seo:
   beschreibung: Drei moderne Holz-Ferienhäuser für 2–4 Gäste in Bürserberg im Brandnertal, Vorarlberg. Panoramablick, Wandern ab der Tür, Skilift zu Fuß, Premium Gästekarte inklusive.
 
 hero:
-  titel: "Abenteuer beginnen da,\nwo Pläne enden."
+  titel: "Abenteuer beginnen da, *wo Pläne enden.*"
   untertitel: Drei einzigartige Ferienhäuser mit dem schönsten Panorama im Brandnertal
   bild_sommer: /assets/img/masura-cabins-buerserberg-sommer.jpg
   bild_sommer_klein: /assets/img/masura-cabins-buerserberg-sommer-1200.jpg
@@ -23,27 +23,28 @@ zahlen:
   claim: Tage frei vom Alltag.
 
 willkommen:
-  titel: Willkommen in den Masura Cabins
+  titel: Hoch über dem Tal. *Direkt am Wald.*
   text: |
-    Wir schaffen dir mehr Raum – für Freizeit, entspannte Momente und das pure Hier-und-Jetzt. In Bürserberg im Brandnertal, mitten in Vorarlberg, erwarten dich unsere drei Masura Cabins – moderne Ferienhäuser aus Holz mit einem beeindruckenden Panoramablick auf die Berge.
+    Auf 900 Metern am Bürserberg stehen drei Holzhäuser am Waldrand. Vor dir liegen drei Täler, vom Brandnertal bis zum Arlberg. Hinter dir beginnt der Wald, unter dir Bludenz.
 
-    Ob romantische Auszeit zu zweit, aktiver Bergurlaub oder entspannter Familienurlaub – die Masura Cabins verbinden Komfort, Natur und Privatsphäre zu einem besonderen Urlaubserlebnis in den Bergen.
-  button: Ich will mehr wissen!
+    Hier zählt nicht, wie viel du schaffst, sondern wie lange du auf der Terrasse sitzen bleibst. Für zwei, die wieder Zeit füreinander haben wollen. Und für Familien, die lieber Waldwege als Wartezeiten haben.
+  button: Zeig mir die Cabins
   bild: /assets/img/cabin-terrasse-bergblick.jpg
   bild_klein: /assets/img/cabin-terrasse-bergblick-1200.jpg
   alt: Terrasse einer Cabin mit Blick über das Tal und die Berge
 
+  kicker: Willkommen
 hideaway:
-  titel: Dein gemütliches Hideaway
+  titel: Klein. Durchdacht. *Deins.*
   fakten: 2 Schlafzimmer · 1 Bad · 45 m² · 2–4 Gäste
-  text: Die nachhaltig gebauten Chalets wurden von regionalen Handwerkern mit viel Liebe zum Detail geschaffen und bieten den perfekten Rückzugsort für alle, die Ruhe, Natur und Design schätzen. Mondspitze, Zwölfer und Valbona sind gleich ausgestattet – nur der Ausblick ist jedes Mal ein anderer.
+  text: 45 m² aus Holz, gebaut von Handwerkern aus der Region. Eine Küche, in der man wirklich kocht. Ein Sitzfenster, das man nicht mehr verlassen will. Bücher, ausgesuchte Spiele, Yogamatte, der erste Kaffee und Kräutertee aus der Region sind schon da, du bringst nur Zeit mit. Mondspitze, Zwölfer und Valbona sind gleich ausgestattet.
   link: Das findest du in deiner Cabin
   bild: /assets/img/cabin-wohnraum-holz.jpg
   alt: Gast mit Tasse am Sitzfenster, Esstisch und Sofa im sonnigen Wohnraum aus Holz
 
 gaestekarte:
-  titel: Premium Gästekarte
-  text: "**Bergbahnen inklusive:** Ab 2 Nächten erhältst du die Premium-Gästekarte des Brandnertals – damit fährst du als Fußgänger gratis mit den Bergbahnen, dazu kommen viele weitere kostenlose Leistungen und Vorteile während deines Aufenthalts. Skitickets sind nicht inkludiert."
+  titel: Premium Gästekarte. *Einfach dabei.*
+  text: "Gondeln, Bus und Bahn und vieles mehr: Mit der Karte steigst du einfach ein. Skitickets sind nicht inkludiert."
   top_sommer:
     - Bergbahnen Brandnertal, Lünerseebahn und Muttersbergbahn als Fußgänger gratis
     - Alvierbad in Brand mit freiem Eintritt
@@ -52,41 +53,42 @@ gaestekarte:
     - Bergbahnen Brandnertal und Muttersbergbahn als Fußgänger gratis
     - Skifahren am Schedlerhoflift, Rodeln und Nachtrodeln inklusive Rodelverleih gratis
     - Bus und Bahn in ganz Vorarlberg kostenlos
-  link: Alle Leistungen der Premium Gästekarte
+  link: Alle Leistungen der Gästekarte
   bild_sommer: /assets/img/gaestekarte-sommer-4x3.jpg
   alt_sommer: Gondel der Bergbahnen Brandnertal an der Bergstation im Sommer
   bild_winter: /assets/img/gaestekarte-winter-rodeln-4x3.jpg
   alt_winter: Familie bei der Rodelsafari im Brandnertal vor verschneiten Bergen
 
+  kicker: Ab 2 Nächten inklusive
 disconnect:
   titel: Disconnect to Reconnect.
-  text: Suche dir dein Ferienhaus aus und schalte ab vom Alltag. Verbinde dich mit der Natur.
+  text: Handy auf lautlos, Wanderschuhe an. Der Rest erledigt sich am Berg.
   button: Buche deine Auszeit!
   bild: /assets/img/panoramafenster-auszeit.jpg
   bild_klein: /assets/img/panoramafenster-auszeit-1200.jpg
   alt: Gast sitzt am Panoramafenster einer Cabin mit Blick auf die Berge
 
 schritte:
-  titel: How to get away!
+  titel: So einfach geht *Auszeit.*
   liste:
-    - titel: Buche deine Auszeit.
-      text: Suche dir deine Cabin und deine Reisezeit aus. Du bist nur ein paar Klicks entfernt ;)
-    - titel: Wir machen den Rest.
-      text: Wir melden uns mit allem, was du wissen musst für deine Verschnaufpause bei uns.
-    - titel: Ankommen und Füße hoch.
-      text: Mach’s dir gemütlich oder verbringe Zeit in der Natur. Wir haben alles, was du brauchst, und nichts, was du nicht brauchst.
+    - titel: Cabin aussuchen.
+      text: Datum wählen, freie Cabin sehen, fertig. Dauert kürzer als ein Kaffee.
+    - titel: Wir melden uns.
+      text: Mit allem, was du wissen musst, von der Anreise bis zu unseren Lieblingswanderungen.
+    - titel: Ankommen. Füße hoch.
+      text: Den Rest entscheidest du. Oder der Ausblick.
 
 lifestyle:
   kicker: Erlebe den Cabin Lifestyle
   titel: Ankommen und wohlfühlen.
-  button: Preise und Verfügbarkeiten
+  button: Freie Termine ansehen
   bild: /assets/img/cabin-lifestyle-kaffee.jpg
   bild_klein: /assets/img/cabin-lifestyle-kaffee-mobil.jpg
   alt: Moccamaster-Kaffeemaschine vor dem Bücherregal in einer Masura Cabin
 
 saison:
-  titel_sommer: Den Sommer im Brandnertal erleben
-  titel_winter: Den Winter im Brandnertal erleben
+  titel_sommer: Sommer *vor der Haustür.*
+  titel_winter: Winter *vor der Haustür.*
   mehr_button: Weitere Aktivitäten
   mehr_sommer: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
   mehr_winter: https://www.vorarlberg-alpenregion.at/de/winterwelt/outdoor-abenteuer-in-vorarlberg.html
@@ -120,9 +122,9 @@ saison:
       bild: /assets/img/skifahren.jpg
       bild_motiv: Kind und Erwachsener beim Skifahren im Pulverschnee
       bild_position: 86% 50%
-    - titel: Natur abseits der Piste
+    - titel: Rodeln, Winterwandern, Langlaufen
       link: https://www.vorarlberg-alpenregion.at/de/brandnertal/erlebnisse-im-winter.html
-      text: Winterwandern, Rodeln und Langlaufen in ruhiger Bergwelt.
+      text: Stille Wege, knirschender Schnee und Nachtrodeln mit der Gästekarte gratis.
       bild: /assets/img/winterwandern.jpg
       bild_motiv: Zwei Wanderinnen auf dem verschneiten Weg zur Schattenlaganthütte
     - titel: Skitouren
@@ -130,3 +132,45 @@ saison:
       text: Unverspurter Pulverschnee im Rätikon für alle, die gern selbst aufsteigen.
       bild: /assets/img/skitour.jpg
       bild_motiv: Skitourengeher beim Aufstieg im Brandnertal
+buchungsleiste:
+  anreise: Anreise
+  abreise: Abreise
+  erwachsene: Erwachsene
+  kinder: Kinder
+  button: Freie Cabins zeigen
+  zeile: Airbnb Gäste-Favorit · 4,99 aus 260 Bewertungen · Premium Gästekarte inklusive · ab {{PREIS_AB}} € pro Nacht
+bewertungen:
+  titel: Was unsere Gäste *sagen.*
+  favorit_titel: Airbnb Gäste-Favorit
+  favorit_text: Top 5 % aller Unterkünfte
+  airbnb_note: 4,99
+  airbnb_text: 260 Bewertungen auf Airbnb
+  google_note: 5,0
+  google_text: 33 Bewertungen auf Google
+  stand: Stand Dezember 2026
+  zitate:
+    - text: Die Morgen beginnen mit sauberer Bergluft und einem atemberaubenden Alpenpanorama. Es ist die Art von Ort, an dem du dein Tempo zurücksetzen kannst.
+      name: Kostas
+      info: März 2026 · Airbnb (übersetzt)
+    - text: Es gibt eine Kinderhütte und eine Schaukel direkt neben dem Haus, was unsere Kinder sehr glücklich gemacht hat. Die Aussicht ist magisch.
+      name: Pierre
+      info: Familie · August 2026 · Airbnb (übersetzt)
+    - text: Wir verbrachten einige wunderbare, entschleunigende Tage in der Cabin. Es war das bestausgestattete Airbnb, das wir bisher erlebt haben. Insgesamt ein Ort zum Ankommen, Abschalten und Wohlfühlen.
+      name: Anna Sophie
+      info: Jänner 2026 · Airbnb
+instagram:
+  titel: '#masuracabins'
+  link: Folge uns auf Instagram
+  bilder:
+    - bild: /assets/img/galerie/panorama-terrasse-nebelmeer-t.jpg
+      alt: Terrasse über dem Nebelmeer
+    - bild: /assets/img/galerie/moccamaster-kaffee-t.jpg
+      alt: Kaffee aus der Moccamaster
+    - bild: /assets/img/galerie/panorama-balkon-herbst-t.jpg
+      alt: Balkon mit Bergblick im Herbst
+    - bild: /assets/img/galerie/doppelbett-galerie-t.jpg
+      alt: Doppelbett mit Holzwand
+    - bild: /assets/img/galerie/marshall-lautsprecher-t.jpg
+      alt: Lautsprecher im Wohnraum
+    - bild: /assets/img/galerie/panorama-nebel-wald-buerserberg-t.jpg
+      alt: Nebel im Wald am Bürserberg

@@ -13,17 +13,30 @@
     <img src="{{ s.hero.bild_winter }}" alt="{{ s.hero.alt_winter }}" loading="lazy" fetchpriority="high" style="object-position:50% 60%">
   </picture>
   <div class="wrap">
-    <h1>{{ s.hero.titel | replace("beginnen da,", "beginnen da,") | replace("Pläne enden.", "Pläne enden.") }}</h1>
+    <h1>{{ s.hero.titel | mdi | safe }}</h1>
     <ul class="hero-facts" aria-label="{{ T.zahlen_aria }}">
       {% for z in s.zahlen.liste %}<li><strong>{{ z.zahl }}</strong> {{ z.text }}</li>{% endfor %}
     </ul>
   </div>
 </section>
 
+{%- set B = s.buchungsleiste %}
+<div class="wrap book-wrap">
+  <form class="book-bar" action="{{ P }}/buchen/" method="get">
+    <label>{{ B.anreise }}<input type="date" name="arrivalDate" required></label>
+    <label>{{ B.abreise }}<input type="date" name="departureDate" required></label>
+    <label>{{ B.erwachsene }}<select name="numAdults">{% for n in [1,2,3,4] %}<option{% if n == 2 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+    <label>{{ B.kinder }}<select name="numChildren">{% for n in [0,1,2,3] %}<option>{{ n }}</option>{% endfor %}</select></label>
+    <button class="btn" type="submit">{{ B.button }}</button>
+    <p class="book-note">{{ B.zeile | preise(site) }}</p>
+  </form>
+</div>
+
 <section class="wrap section">
   <div class="split">
     <div class="txt stack">
-      <h2>{{ s.willkommen.titel }}</h2>
+      <p class="kicker">{{ s.willkommen.kicker }}</p>
+      <h2>{{ s.willkommen.titel | mdi | safe }}</h2>
       <div class="prose muted">{{ s.willkommen.text | md | safe }}</div>
       <a class="btn btn-line" href="{{ P }}/cabins/">{{ s.willkommen.button }}</a>
     </div>
@@ -36,7 +49,7 @@
     <div class="split rev">
       <div class="media"><img src="{{ s.hideaway.bild }}" alt="{{ s.hideaway.alt }}" loading="lazy" width="1600" height="1066"></div>
       <div class="txt stack">
-        <h2>{{ s.hideaway.titel }}</h2>
+        <h2>{{ s.hideaway.titel | mdi | safe }}</h2>
         <p class="facts-line">{{ s.hideaway.fakten }}</p>
         <p class="muted">{{ s.hideaway.text }}</p>
         <a class="link-arrow" href="{{ P }}/cabins/#ausstattung">{{ s.hideaway.link }}</a>
@@ -48,7 +61,8 @@
 <section class="wrap section">
   <div class="split">
     <div class="txt stack">
-      <h2>{{ s.gaestekarte.titel }}</h2>
+      <p class="kicker">{{ s.gaestekarte.kicker }}</p>
+      <h2>{{ s.gaestekarte.titel | mdi | safe }}</h2>
       <div class="prose muted">{{ s.gaestekarte.text | md | safe }}</div>
       <ul class="list-lines only-sommer">{% for t in s.gaestekarte.top_sommer %}<li>{{ t }}</li>{% endfor %}</ul>
       <ul class="list-lines only-winter">{% for t in s.gaestekarte.top_winter %}<li>{{ t }}</li>{% endfor %}</ul>
@@ -70,10 +84,10 @@
 </section>
 
 <section class="wrap section">
-  <h2 style="margin-bottom:40px">{{ s.schritte.titel }}</h2>
+  <h2 style="margin-bottom:40px">{{ s.schritte.titel | mdi | safe }}</h2>
   <ol class="grid3 steps" style="list-style:none;margin:0;padding:0">
     {% for x in s.schritte.liste %}
-    <li><h3>{{ x.titel }}</h3><p class="muted">{{ x.text }}</p></li>
+    <li><span class="step-nr" aria-hidden="true">0{{ loop.index }}</span><h3>{{ x.titel }}</h3><p class="muted">{{ x.text }}</p></li>
     {% endfor %}
   </ol>
 </section>
@@ -86,14 +100,14 @@
   <div class="in">
     <p class="kicker">{{ s.lifestyle.kicker }}</p>
     <h2>{{ s.lifestyle.titel }}</h2>
-    <a class="btn btn-light" href="{{ P }}/buchen/#preise">{{ s.lifestyle.button }}</a>
+    <a class="btn btn-light" href="{{ P }}/buchen/">{{ s.lifestyle.button }}</a>
   </div>
 </section>
 
 <section class="soft">
   <div class="wrap section">
     <div class="row-between">
-      <h2><span class="only-sommer">{{ s.saison.titel_sommer }}</span><span class="only-winter">{{ s.saison.titel_winter }}</span></h2>
+      <h2><span class="only-sommer">{{ s.saison.titel_sommer | mdi | safe }}</span><span class="only-winter">{{ s.saison.titel_winter | mdi | safe }}</span></h2>
       <a class="btn btn-line only-sommer" href="{{ s.saison.mehr_sommer }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
       <a class="btn btn-line only-winter" href="{{ s.saison.mehr_winter }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
     </div>
@@ -112,6 +126,33 @@
       <div class="masura-extra"><strong>{{ s.saison.skiticket.titel }}</strong><div class="prose muted">{{ s.saison.skiticket.text | md | safe }}</div></div>
       <div class="masura-extra"><strong>{{ s.saison.winter_extra.titel }}</strong><div class="prose muted">{{ s.saison.winter_extra.text | md | safe }}</div></div>
     </div>
+  </div>
+</section>
+
+{%- set R = s.bewertungen %}
+<section class="wrap section reviews">
+  <div class="row-between">
+    <h2>{{ R.titel | mdi | safe }}</h2>
+    <ul class="rating-badges">
+      <li><span class="kicker">{{ R.favorit_titel }}</span>{{ R.favorit_text }}</li>
+      <li><strong>{{ R.airbnb_note }}</strong>{{ R.airbnb_text }}</li>
+      <li><strong>{{ R.google_note }}</strong>{{ R.google_text }}</li>
+    </ul>
+  </div>
+  <div class="grid3 quotes">
+    {% for z in R.zitate %}<figure><blockquote>{% if lang == "en" %}“{{ z.text }}”{% else %}„{{ z.text }}“{% endif %}</blockquote><figcaption>{{ z.name }} · {{ z.info }}</figcaption></figure>{% endfor %}
+  </div>
+  <p class="muted small">{{ R.stand }}</p>
+</section>
+
+{%- set I = s.instagram %}
+<section class="wrap insta">
+  <div class="row-between">
+    <h2>{{ I.titel }}</h2>
+    <a class="link-arrow" href="{{ site.instagram }}">{{ I.link }}</a>
+  </div>
+  <div class="insta-grid">
+    {% for b in I.bilder %}<a href="{{ site.instagram }}"><img src="{{ b.bild }}" alt="{{ b.alt }}" loading="lazy" width="600" height="600"></a>{% endfor %}
   </div>
 </section>
 

@@ -13,10 +13,10 @@ de:
   kontakt: Kontakt
   whatsapp: WhatsApp schreiben
   whatsapp_aria: Per WhatsApp schreiben
-  nl_titel: Erfahre Neues aus den Masura Cabins.
-  nl_text: Melde dich zu unserem Newsletter an, um besondere Angebote zu erhalten.
+  nl_titel: Post aus dem Brandnertal.
+  nl_text: Freie Termine, Angebote für Stammgäste und was gerade am Berg los ist. Ein paar Mal im Jahr, nie mehr.
   nl_placeholder: E-Mail-Adresse
-  nl_button: Newsletter abonnieren!
+  nl_button: Anmelden
   nl_hinweis: Du bekommst eine Mail zur Bestätigung. Abmelden geht jederzeit.
   nl_bald: Die Anmeldung ist bald möglich – bis dahin schreib uns gern an
   impressum: Impressum
@@ -71,10 +71,10 @@ en:
   kontakt: Contact
   whatsapp: Message us on WhatsApp
   whatsapp_aria: Message us on WhatsApp
-  nl_titel: News from the Masura Cabins.
-  nl_text: Sign up for our newsletter to get special offers.
+  nl_titel: Post from the Brandnertal.
+  nl_text: Available dates, offers for returning guests and what’s happening on the mountain. A few times a year, never more.
   nl_placeholder: Email address
-  nl_button: Subscribe
+  nl_button: Sign up
   nl_hinweis: You’ll get an email to confirm. You can unsubscribe at any time.
   nl_bald: Sign-up is coming soon – until then, feel free to write to us at
   impressum: Imprint
