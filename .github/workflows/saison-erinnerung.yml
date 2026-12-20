@@ -1,0 +1,38 @@
+# Erinnerung zum Saisonwechsel: legt am 1. April und 1. November ein GitHub-Issue an.
+# GitHub schickt dazu eine E-Mail an die Adresse des Kontos MasuraCabins.
+name: Saison-Erinnerung
+
+on:
+  schedule:
+    - cron: "0 7 1 4,11 *"   # 1. April und 1. November, 7:00 UTC (8/9 Uhr in Österreich)
+  workflow_dispatch:          # zum Testen von Hand auslösbar
+
+permissions:
+  issues: write
+
+jobs:
+  erinnerung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const monat = new Date().getUTCMonth() + 1;
+            const saison = monat >= 4 && monat <= 10 ? "Sommer" : "Winter";
+            const jahr = new Date().getUTCFullYear();
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Saisonwechsel ${saison} ${jahr}: Website kurz durchsehen`,
+              assignees: ["MasuraCabins"],
+              body: [
+                `Die Startseite zeigt ab jetzt automatisch die ${saison}-Ansicht. Bitte kurz prüfen:`,
+                "",
+                "- [ ] Bewertungen aktualisieren: Airbnb-Note und Anzahl (alle drei Cabins zusammen), Google-Note und Anzahl, „Stand“ (Editor → „Startseite“ und „EN · Startseite“ → Bewertungen)",
+                "- [ ] „ab“-Preis und Preisangaben prüfen (Editor → „Grunddaten“ → Preise)",
+                `- [ ] ${saison}-Bilder und Aktivitäten auf der Startseite und der Gästekarte-Seite durchsehen`,
+                "- [ ] Gästekarte-Leistungen der neuen Saison prüfen",
+                "",
+                "Wenn alles erledigt ist, dieses Issue einfach schließen."
+              ].join("\n")
+            });
