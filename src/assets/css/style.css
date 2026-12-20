@@ -314,8 +314,10 @@ h1 em,h2 em{font-style:normal;color:var(--accent-2)}
 .book-wrap{position:relative;z-index:2;margin-top:-88px}
 .book-bar{background:#fff;border:1px solid var(--line);padding:22px 26px;display:grid;grid-template-columns:repeat(2,minmax(0,1.3fr)) repeat(2,minmax(0,.8fr)) minmax(220px,1.3fr);gap:14px 16px;align-items:end}
 .book-bar label{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:var(--muted)}
-.book-bar input,.book-bar select{font:inherit;font-size:16px;color:var(--ink);min-height:48px;padding:0 12px;border:1px solid #C9D3D2;background:#fff;border-radius:0;width:100%;min-width:0}
-.book-bar .btn{width:100%}
+.book-bar input,.book-bar select{font:inherit;font-size:16px;color:var(--ink);min-height:48px;height:48px;padding:0 12px;border:1px solid #C9D3D2;background:#fff;border-radius:0;width:100%;min-width:0}
+.book-bar .btn{width:100%;min-height:48px;height:48px;padding:0 20px}
+.book-bar input{-webkit-appearance:none;appearance:none;display:block;height:48px;line-height:46px;text-align:left}
+.book-bar input::-webkit-date-and-time-value{text-align:left}
 .child-ages{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px 16px}
 .child-ages[hidden],.child-ages label[hidden]{display:none}
 .child-ages label{flex:0 1 200px}
@@ -324,10 +326,10 @@ h1 em,h2 em{font-style:normal;color:var(--accent-2)}
 @media (max-width:960px){
   .hero .wrap{padding-bottom:56px}
   .book-wrap{margin-top:0;padding-top:20px}
-  .book-bar{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px;border:0;padding-left:0;padding-right:0}
+  .book-bar{grid-template-columns:repeat(2,minmax(0,1fr));padding:20px}
   .book-bar .btn{grid-column:1/-1}
-  .book-bar input{-webkit-appearance:none;appearance:none;display:block;line-height:46px;text-align:left}
 }
+@media (max-width:600px){.book-bar{border:0;padding:18px 0 0}}
 /* Bewertungen */
 .rating-badges{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
 .rating-badges li{border:1px solid var(--line);padding:14px 18px;font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:2px;min-width:150px}
