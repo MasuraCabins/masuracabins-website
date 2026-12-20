@@ -54,9 +54,9 @@ gaestekarte:
     - Free skiing on the Schedlerhof lift, tobogganing and night tobogganing incl. toboggan rental
     - Free buses and trains throughout Vorarlberg
   link: All Guest Card benefits
-  bild_sommer: /assets/img/gaestekarte-sommer-4x3.jpg
+  bild_sommer: /assets/img/gaestekarte-sommer-4x3-look.jpg
   alt_sommer: Bergbahnen Brandnertal gondola at the top station in summer
-  bild_winter: /assets/img/gaestekarte-winter-rodeln-4x3.jpg
+  bild_winter: /assets/img/gaestekarte-winter-rodeln-4x3-look.jpg
   alt_winter: Family on a toboggan safari in the Brandnertal in front of snowy mountains
 
   kicker: Included with stays of 2+ nights
@@ -99,7 +99,7 @@ saison:
       link: https://www.komoot.com/user/5120324804562
       link_text: Our tours on komoot
       text: Lace up and go – behind the cabins a path leads through the forest straight to the hiking trail. You’ll find our favourite tours on komoot.
-      bild: /assets/img/wandern-huette.jpg
+      bild: /assets/img/wandern-huette-look.jpg
       bild_motiv: Hiking couple taking a break in front of an alpine hut in the Brandnertal
     - titel: Nature and mountain tours in the Rätikon
       link: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
@@ -109,7 +109,7 @@ saison:
     - titel: Biking and bike park
       link: https://www.bikepark-brandnertal.at/
       text: Singletrails and the Bikepark Brandnertal close by.
-      bild: /assets/img/biken.jpg
+      bild: /assets/img/biken-look.jpg
       bild_motiv: Mountain biker jumping in the Bikepark Brandnertal
       bild_position: 24% 50%
   winter_extra:

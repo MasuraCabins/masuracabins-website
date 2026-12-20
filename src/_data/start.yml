@@ -54,9 +54,9 @@ gaestekarte:
     - Skifahren am Schedlerhoflift, Rodeln und Nachtrodeln inklusive Rodelverleih gratis
     - Bus und Bahn in ganz Vorarlberg kostenlos
   link: Alle Leistungen der Gästekarte
-  bild_sommer: /assets/img/gaestekarte-sommer-4x3.jpg
+  bild_sommer: /assets/img/gaestekarte-sommer-4x3-look.jpg
   alt_sommer: Gondel der Bergbahnen Brandnertal an der Bergstation im Sommer
-  bild_winter: /assets/img/gaestekarte-winter-rodeln-4x3.jpg
+  bild_winter: /assets/img/gaestekarte-winter-rodeln-4x3-look.jpg
   alt_winter: Familie bei der Rodelsafari im Brandnertal vor verschneiten Bergen
 
   kicker: Ab 2 Nächten inklusive
@@ -99,7 +99,7 @@ saison:
       link: https://www.komoot.com/de-de/user/5120324804562
       link_text: Unsere Touren auf komoot
       text: Schuhe an und los – hinter den Cabins geht es quer durch den Wald direkt zum Wanderweg. Unsere Lieblingstouren findest du auf komoot.
-      bild: /assets/img/wandern-huette.jpg
+      bild: /assets/img/wandern-huette-look.jpg
       bild_motiv: Wanderpaar rastet vor einer Alphütte im Brandnertal
     - titel: Natur und Bergtouren im Rätikon
       link: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
@@ -109,7 +109,7 @@ saison:
     - titel: Biken und Bikepark
       link: https://www.bikepark-brandnertal.at/
       text: Singletrails und der Bikepark Brandnertal ganz in der Nähe.
-      bild: /assets/img/biken.jpg
+      bild: /assets/img/biken-look.jpg
       bild_motiv: Mountainbiker im Sprung im Bikepark Brandnertal
       bild_position: 24% 50%
   winter_extra:
