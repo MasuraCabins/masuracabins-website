@@ -81,13 +81,21 @@
   </div>
 </section>
 
-<section class="wrap section">
-  <h2 style="margin-bottom:40px">{{ s.schritte.titel | mdi | safe }}</h2>
-  <ol class="grid3 steps" style="list-style:none;margin:0;padding:0">
-    {% for x in s.schritte.liste %}
-    <li><span class="step-nr" aria-hidden="true">0{{ loop.index }}</span><h3>{{ x.titel }}</h3><p class="muted">{{ x.text }}</p></li>
-    {% endfor %}
-  </ol>
+
+{%- set R = s.bewertungen %}
+<section class="wrap section reviews">
+  <div class="row-between">
+    <h2>{{ R.titel | mdi | safe }}</h2>
+    <ul class="rating-badges">
+      <li><span class="kicker">{{ R.favorit_titel }}</span>{{ R.favorit_text }}</li>
+      <li><strong>{{ R.airbnb_note }}</strong>{{ R.airbnb_text }}</li>
+      <li><strong>{{ R.google_note }}</strong>{{ R.google_text }}</li>
+    </ul>
+  </div>
+  <div class="grid3 quotes">
+    {% for z in R.zitate %}<figure><blockquote>{% if lang == "en" %}“{{ z.text }}”{% else %}„{{ z.text }}“{% endif %}</blockquote><figcaption>{{ z.name }} · {{ z.info }}</figcaption></figure>{% endfor %}
+  </div>
+  <p class="muted small">{{ R.stand }}</p>
 </section>
 
 <section class="banner">
@@ -127,20 +135,14 @@
   </div>
 </section>
 
-{%- set R = s.bewertungen %}
-<section class="wrap section reviews">
-  <div class="row-between">
-    <h2>{{ R.titel | mdi | safe }}</h2>
-    <ul class="rating-badges">
-      <li><span class="kicker">{{ R.favorit_titel }}</span>{{ R.favorit_text }}</li>
-      <li><strong>{{ R.airbnb_note }}</strong>{{ R.airbnb_text }}</li>
-      <li><strong>{{ R.google_note }}</strong>{{ R.google_text }}</li>
-    </ul>
-  </div>
-  <div class="grid3 quotes">
-    {% for z in R.zitate %}<figure><blockquote>{% if lang == "en" %}“{{ z.text }}”{% else %}„{{ z.text }}“{% endif %}</blockquote><figcaption>{{ z.name }} · {{ z.info }}</figcaption></figure>{% endfor %}
-  </div>
-  <p class="muted small">{{ R.stand }}</p>
+
+<section class="wrap section">
+  <h2 style="margin-bottom:40px">{{ s.schritte.titel | mdi | safe }}</h2>
+  <ol class="grid3 steps" style="list-style:none;margin:0;padding:0">
+    {% for x in s.schritte.liste %}
+    <li><span class="step-nr" aria-hidden="true">0{{ loop.index }}</span><h3>{{ x.titel }}</h3><p class="muted">{{ x.text }}</p></li>
+    {% endfor %}
+  </ol>
 </section>
 
 {%- set I = s.instagram %}

@@ -334,7 +334,7 @@ h1 em,h2 em{font-style:normal;color:var(--accent-2)}
 .quotes blockquote{margin:0;font-size:18px;line-height:1.6}
 .quotes figcaption{margin-top:16px;font-size:14px;color:var(--muted)}
 .reviews .small{font-size:13px;margin-top:14px}
-.reviews{padding-bottom:40px}
+
 /* Instagram-Streifen */
 .insta{padding-bottom:var(--gap)}
 .insta h2{font-size:clamp(32px,3.4vw,48px);text-transform:none}
