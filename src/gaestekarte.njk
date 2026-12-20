@@ -4,7 +4,7 @@
 {%- set g = en.gaestekarte if lang == "en" else gaestekarte -%}
 {%- set T = ui[lang] -%}{%- set st = en.start if lang == "en" else start -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="wrap page-head">
-  <h1>{{ g.titel }}</h1>
+  <h1>{{ g.titel | mdi | safe }}</h1>
   <div class="prose muted" style="max-width:720px">{{ g.text | md | safe }}</div>
 </section>
 <div class="seitenbild" style="margin-bottom:0">

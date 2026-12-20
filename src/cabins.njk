@@ -5,7 +5,7 @@
 {%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="wrap page-head">
   <span class="kicker">{{ c.kopf.kicker }}</span>
-  <h1>{{ c.kopf.titel }}</h1>
+  <h1>{{ c.kopf.titel | mdi | safe }}</h1>
   <p class="facts-line">{{ c.kopf.fakten }}</p>
 </section>
 <div class="wrap">

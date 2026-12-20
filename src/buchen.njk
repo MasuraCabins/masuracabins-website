@@ -4,7 +4,7 @@
 {%- set b = en.buchen if lang == "en" else buchen -%}
 {%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="wrap page-head">
-  <h1>{{ b.titel }}</h1>
+  <h1>{{ b.titel | mdi | safe }}</h1>
   <p class="muted">{{ b.intro }}</p>
   <div class="direkt-box"><strong>{{ b.direkt.titel }}</strong><span class="muted">{{ b.direkt.text }}</span></div>
 </section>

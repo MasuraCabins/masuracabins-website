@@ -4,7 +4,7 @@
 {%- set i = en.infos if lang == "en" else infos -%}
 {%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="page-head" style="max-width:1000px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)">
-  <h1>{{ i.titel }}</h1>
+  <h1>{{ i.titel | mdi | safe }}</h1>
   <p class="muted">{{ i.intro }}</p>
 </section>
 <section class="infos">

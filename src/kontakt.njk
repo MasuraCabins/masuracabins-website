@@ -5,7 +5,7 @@
 {%- set T = ui[lang] -%}{%- set P = "/en" if lang == "en" else "" -%}
 <section class="wrap page-head split" style="align-items:stretch">
   <div class="txt stack">
-    <h1>{{ k.titel }}</h1>
+    <h1>{{ k.titel | mdi | safe }}</h1>
     <p class="muted">{{ k.intro }}</p>
     <div style="display:flex;flex-wrap:wrap;gap:12px">
       <a class="btn" href="https://wa.me/{{ site.whatsapp | wa }}">{{ T.whatsapp }}</a>

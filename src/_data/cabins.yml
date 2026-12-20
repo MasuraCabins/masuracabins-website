@@ -4,7 +4,7 @@ seo:
 
 kopf:
   kicker: Bürserberg im Brandnertal
-  titel: Die Masura Cabins
+  titel: "Drei Cabins. *Ein Panorama.*"
   fakten: 2 Schlafzimmer · 1 Bad · 45 m² · 2–4 Gäste
   bild: /assets/img/ferienhaeuser-brandnertal-reihe.jpg
   bild_klein: /assets/img/ferienhaeuser-brandnertal-reihe-1200.jpg
@@ -15,7 +15,7 @@ lage:
   text: Die Masura Cabins sind drei moderne Ferienhäuser auf dem Hochplateau Bürserberg auf rund 900 m Seehöhe. Von hier überblickst du die Alpenstadt Bludenz und drei Täler – Brandnertal, Klostertal und Walgau. Der Blick reicht von den Bergen des Brandnertals bis an den Arlberg. Sie sind der ideale Ausgangspunkt für Wanderungen, Skiurlaub und Mountainbike-Abenteuer direkt vor der Tür. Genieße die Ruhe der Berge, den einzigartigen Ausblick und die Nähe zu den schönsten Natur- und Freizeitangeboten Vorarlbergs.
 
 ausblicke:
-  titel: Drei Cabins, ein Panorama
+  titel: Der Ausblick
   intro: "Mondspitze, Zwölfer und Valbona sind gleich ausgestattet und haben alle, was zählt: eine eigene Terrasse und ein großes Panoramafenster Richtung Tal, mit Morgensonne und Blick auf die Berge des Rätikons. Dazu kommt in jeder Cabin ein zweites Fenster mit Sitzbank – dein Lieblingsplatz, an dem du gleichzeitig drinnen und draußen bist."
   hund: "**Mit Hund unterwegs?** Dann ist die Zwölfer deine Cabin. Dein Vierbeiner ist hier herzlich willkommen, Mondspitze und Valbona bleiben hundefrei."
   # Namen und Kurzbeschreibungen der Cabins für Google und KI-Suchen (werden auf der Seite nicht angezeigt)
