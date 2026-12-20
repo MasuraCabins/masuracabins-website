@@ -130,6 +130,7 @@
         {% if a.bild %}<img src="{{ a.bild }}" alt="{{ a.bild_motiv }}" loading="lazy"{% if a.bild_position %} style="object-position:{{ a.bild_position }}"{% endif %}>{% else %}<div class="ph">{{ a.bild_motiv }}</div>{% endif %}
         <strong>{{ a.titel }}</strong>
         <span class="t">{{ a.text }}</span>
+        {% if a.link_text %}<span class="link-arrow card-link">{{ a.link_text }}</span>{% endif %}
       </{% if a.link %}a{% else %}div{% endif %}>
       {% endfor %}
     </div>

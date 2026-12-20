@@ -97,6 +97,7 @@ saison:
   sommer:
     - titel: Wandern direkt ab der Cabin
       link: https://www.komoot.com/de-de/user/5120324804562
+      link_text: Unsere Touren auf komoot
       text: Schuhe an und los – hinter den Cabins geht es quer durch den Wald direkt zum Wanderweg. Unsere Lieblingstouren findest du auf komoot.
       bild: /assets/img/wandern-huette.jpg
       bild_motiv: Wanderpaar rastet vor einer Alphütte im Brandnertal
