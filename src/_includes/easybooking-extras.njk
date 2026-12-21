@@ -23,7 +23,11 @@
   }
   var target = document.getElementById("verfuegbarkeit");
   if (/^#(verfuegbarkeit|preise)$/.test(location.hash) || !target || !("IntersectionObserver" in window)) return start();
-  var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: "800px 0px" });
-  io.observe(target);
+  /* Erst beobachten, wenn die Buchungsmaske oben ihre Höhe hat, sonst liegt der Kalender anfangs scheinbar im Bild */
+  function watch() {
+    var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: "300px 0px" });
+    io.observe(target);
+  }
+  if (document.readyState === "complete") setTimeout(watch, 1500); else window.addEventListener("load", function () { setTimeout(watch, 1500); });
 })();
 </script>
