@@ -18,12 +18,12 @@
       "address": {"@type": "PostalAddress", "streetAddress": "{{ site.adresse.strasse }}", "postalCode": "{{ site.adresse.plz }}", "addressLocality": "{{ site.adresse.ort }}", "addressRegion": "Vorarlberg", "addressCountry": "AT"},
       "containedInPlace": {"@type": "Place", "name": "Brandnertal, Vorarlberg"},
       "geo": {"@type": "GeoCoordinates", "latitude": {{ site.geo.lat }}, "longitude": {{ site.geo.lng }}},
-      "hasMap": "https://www.google.com/maps/search/?api=1&query={{ site.geo.lat }},{{ site.geo.lng }}",
+      "hasMap": "{{ site.google_profil }}",
       "checkinTime": "16:00",
       "checkoutTime": "10:00",
       "petsAllowed": "{{ ldt.hund_ld }}",
       "numberOfRooms": 3,
-      "sameAs": ["{{ site.instagram }}", "{{ site.komoot }}"],
+      "sameAs": ["{{ site.instagram }}", "{{ site.komoot }}", "{{ site.google_profil }}"],
       "amenityFeature": [
         {% for a in ldt.ausstattung_betrieb %}{"@type": "LocationFeatureSpecification", "name": "{{ a }}", "value": true}{% if not loop.last %},{% endif %}
         {% endfor %}
