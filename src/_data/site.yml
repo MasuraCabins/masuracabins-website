@@ -31,6 +31,10 @@ easybooking:
 newsletter:
   # Brevo-Formularadresse, sobald eingerichtet. Leer = Formular zeigt Hinweis statt abzuschicken.
   formAction: ""
+airbnb:
+  Mondspitze: https://www.airbnb.at/rooms/53513591
+  Zwölfer: https://www.airbnb.at/rooms/53626341
+  Valbona: https://www.airbnb.at/rooms/53628103
 geo:
   lat: 47.148528
   lng: 9.780696

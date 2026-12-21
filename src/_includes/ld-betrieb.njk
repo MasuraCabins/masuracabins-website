@@ -41,6 +41,7 @@
           "numberOfBathroomsTotal": 1,
           "occupancy": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4},
           "petsAllowed": {{ "true" if c.name == "Zwölfer" else "false" }},
+          {% if site.airbnb[c.name] %}"sameAs": ["{{ site.airbnb[c.name] }}"],{% endif %}
           "bed": [{"@type": "BedDetails", "typeOfBed": "{{ "Double bed" if lang == "en" else "Doppelbett" }}", "numberOfBeds": 1}, {"@type": "BedDetails", "typeOfBed": "{{ "Bunk bed" if lang == "en" else "Stockbett" }}", "numberOfBeds": 1}],
           "amenityFeature": [
             {% for a in ldt.ausstattung_cabin %}{"@type": "LocationFeatureSpecification", "name": "{{ a }}", "value": true}{% if not loop.last %},{% endif %}
