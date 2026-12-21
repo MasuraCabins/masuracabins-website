@@ -20,6 +20,12 @@
     });
   } else { setTimeout(check, 100); }
 })();
+// Titel für Screenreader am eingebetteten Buchungsfenster
+(function () {
+  var box = document.getElementById("ebFrontEndFrame"); if (!box || !window.MutationObserver) return;
+  var t = "{{ 'Online-Buchung (easybooking)' if (lang or 'de') == 'de' else 'Online booking (easybooking)' }}";
+  new MutationObserver(function () { var f = box.querySelector("iframe"); if (f && !f.title) f.title = t; }).observe(box, { childList: true, subtree: true });
+})();
 // Nach jedem neuen Buchungsschritt (z. B. "Persönliche Angaben") an den Anfang der Buchung springen,
 // auch wenn der neue Schritt gleich hoch ist (dann scrollt easybooking selbst nicht).
 (function () {

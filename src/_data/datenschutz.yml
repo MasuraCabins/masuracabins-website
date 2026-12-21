@@ -25,7 +25,7 @@ text: |
 
   ## 3. Hosting und Server-Logfiles
 
-  Unsere Website liegt bei der World4You Internet Services GmbH auf Servern in Österreich. Bei jedem Aufruf speichert der Server automatisch technische Daten in Logfiles: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem sowie die Website, von der du kommst (nur deren Adresse).
+  Unsere Website liegt bei der World4You Internet Services GmbH auf Servern in Österreich. Bei jedem Aufruf speichert der Server automatisch technische Daten in Logfiles: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem sowie die Seite, von der du kommst.
 
   Diese Daten brauchen wir, um die Website sicher und stabil zu betreiben und Angriffe abzuwehren (Art. 6 Abs. 1 lit. f DSGVO). Wir führen sie nicht mit anderen Daten zusammen. Die Logfiles werden nach kurzer Zeit automatisch gelöscht.
 
@@ -43,7 +43,7 @@ text: |
 
   Um zu verstehen, wie unsere Website genutzt wird, und sie zu verbessern, verwenden wir die Open-Source-Software Matomo. Matomo läuft auf unserem eigenen Webspace bei World4You in Österreich. Die Daten werden nicht an Matomo oder andere Dritte weitergegeben.
 
-  Matomo ist so eingestellt, dass keine Cookies gesetzt werden und du nicht über mehrere Besuche hinweg wiedererkannt wirst. Deine IP-Adresse wird sofort gekürzt (anonymisiert), sodass kein Rückschluss auf dich möglich ist. Erfasst werden zum Beispiel aufgerufene Seiten, Verweildauer, die zuvor besuchte Seite, ungefähres Land, Gerätetyp und Browser sowie Klicks auf Buchungs- und Kontaktlinks.
+  Matomo ist so eingestellt, dass keine Cookies gesetzt werden und du nicht über mehrere Besuche hinweg wiedererkannt wirst. Deine IP-Adresse wird sofort gekürzt (anonymisiert), sodass kein Rückschluss auf dich möglich ist. Erfasst werden zum Beispiel aufgerufene Seiten, Verweildauer, die Website, von der du kommst (nur deren Adresse), ungefähres Land, Gerätetyp und Browser sowie Klicks auf Buchungs- und Kontaktlinks. Eingaben wie Reisedaten oder Angaben zu Kindern aus der Buchungsleiste werden nicht erfasst. Die einzelnen Besuchsdaten löschen wir nach 180 Tagen; danach bleiben nur zusammengefasste Zahlen ohne Personenbezug (zum Beispiel Besuche pro Monat).
 
   Rechtsgrundlage ist unser berechtigtes Interesse an einer anonymen Reichweitenmessung (Art. 6 Abs. 1 lit. f DSGVO). Du kannst der Messung jederzeit widersprechen. Entferne dazu einfach den Haken unten. Dann wird in deinem Browser vermerkt, dass du nicht gezählt werden möchtest, und Matomo wird auf unserer Website für dich nicht mehr geladen. Dieser Vermerk wird nur in deinem Browser gespeichert (kein Cookie) und gilt, bis du ihn änderst oder deine Browserdaten löschst. Hast du in deinem Browser „Do Not Track“ aktiviert, wirst du ebenfalls nicht erfasst.
 

@@ -48,6 +48,9 @@ var l=document.createElement('link');l.rel='preload';l.as='image';l.href=H[s][wi
   _paq.push(['setDoNotTrack', true]);
   (function() {
     try { if (localStorage.getItem('mc-statistik') === 'aus') return; } catch (e) {}
+    _paq.push(['disableBrowserFeatureDetection']);
+    /* Adresse ohne Parameter erfassen: keine Reisedaten oder Geburtsdaten in der Statistik */
+    _paq.push(['setCustomUrl', location.origin + location.pathname]);
     _paq.push(['trackPageView']);
     _paq.push(['enableLinkTracking']);
     var u = "{{ site.matomo.url }}";
@@ -58,6 +61,7 @@ var l=document.createElement('link');l.rel='preload';l.as='image';l.href=H[s][wi
   })();
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a'); if (!a) return;
+    try { if (localStorage.getItem('mc-statistik') === 'aus') return; } catch (x) {}
     var h = a.getAttribute('href') || '';
     if (/^tel:/.test(h)) _paq.push(['trackEvent', 'Kontakt', 'Telefon']);
     else if (/wa\.me|whatsapp/.test(h)) _paq.push(['trackEvent', 'Kontakt', 'WhatsApp']);

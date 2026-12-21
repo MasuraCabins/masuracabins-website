@@ -1,19 +1,29 @@
-{#- easybooking Belegungskalender und Preisliste (wie auf der alten Seite /preise/). Braucht jQuery aus easybooking.njk. -#}
-<link rel="stylesheet" href="https://www.easy-booking.at/ebPlugins/smallSearch/css/jquery-ui.custom.min.css">
-<link rel="stylesheet" href="https://www.easy-booking.at/ebPlugins/categories/css/jquery.fancybox.css">
-<link rel="stylesheet" href="https://www.easy-booking.at/ebPlugins/_css/font-awesome.css">
-<link rel="stylesheet" href="https://www.easy-booking.at/ebPlugins/availability/css/availability.css">
-<link rel="stylesheet" href="https://www.easy-booking.at/ebPlugins/prices/css/pricelist.css">
-<script src="https://www.easy-booking.at/ebPlugins/smallSearch/js/jquery-ui.custom.min.js"></script>
-<script src="https://www.easy-booking.at/ebPlugins/categories/js/jquery.fancybox.js"></script>
-<script src="https://www.easy-booking.at/ebPlugins/availability/jquery.easybooking.availability.js"></script>
-<script src="https://www.easy-booking.at/ebPlugins/prices/jquery.easybooking.pricelist.v2.js"></script>
+{#- easybooking Belegungskalender und Preisliste. Braucht jQuery aus easybooking.njk.
+    Wird erst geladen, wenn der Bereich in die Nähe des Bildschirms kommt (spart Ladezeit oben auf der Seite). -#}
 <script>
-(function check(){
-  var $ = window.jQuery;
-  if (!$ || !$.fn.ebAvailabilityCalendar || !$.fn.ebPricelist) { return setTimeout(check, 200); }
-  var base = { customerId: {{ site.easybooking.customerId }}, serialNo: "{{ site.easybooking.serialNo }}", localeId: {{ ui[lang or "de"].easybooking_locale }} };
-  $("#ebAvailability").ebAvailabilityCalendar($.extend({}, base, { categories: "all", startDate: "default", showForm: true }));
-  $("#pricesFrame").ebPricelist($.extend({}, base, { loadCSS: true, arrivalDate: "", category: "all", showAvailability: true, enquiryPage: "popup", bookingPage: "popup", bookingEngine: 2 }));
+(function () {
+  var EB = "https://www.easy-booking.at/ebPlugins/";
+  var css = ["smallSearch/css/jquery-ui.custom.min.css", "categories/css/jquery.fancybox.css", "_css/font-awesome.css", "availability/css/availability.css", "prices/css/pricelist.css"];
+  var js = ["smallSearch/js/jquery-ui.custom.min.js", "categories/js/jquery.fancybox.js", "availability/jquery.easybooking.availability.js", "prices/jquery.easybooking.pricelist.v2.js"];
+  var started = false;
+  function start() {
+    if (started) return; started = true;
+    css.forEach(function (h) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = EB + h; document.head.appendChild(l); });
+    (function next(i) {
+      if (i >= js.length) return init();
+      var s = document.createElement("script"); s.src = EB + js[i]; s.onload = function () { next(i + 1); }; document.head.appendChild(s);
+    })(0);
+  }
+  function init() {
+    var $ = window.jQuery;
+    if (!$ || !$.fn.ebAvailabilityCalendar || !$.fn.ebPricelist) { return setTimeout(init, 200); }
+    var base = { customerId: {{ site.easybooking.customerId }}, serialNo: "{{ site.easybooking.serialNo }}", localeId: {{ ui[lang or "de"].easybooking_locale }} };
+    $("#ebAvailability").ebAvailabilityCalendar($.extend({}, base, { categories: "all", startDate: "default", showForm: true }));
+    $("#pricesFrame").ebPricelist($.extend({}, base, { loadCSS: true, arrivalDate: "", category: "all", showAvailability: true, enquiryPage: "popup", bookingPage: "popup", bookingEngine: 2 }));
+  }
+  var target = document.getElementById("verfuegbarkeit");
+  if (/^#(verfuegbarkeit|preise)$/.test(location.hash) || !target || !("IntersectionObserver" in window)) return start();
+  var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: "800px 0px" });
+  io.observe(target);
 })();
 </script>
