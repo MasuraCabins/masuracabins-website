@@ -101,7 +101,7 @@ saison:
       bild: /assets/img/wandern-huette-look.jpg
       bild_motiv: Hiking couple taking a break in front of an alpine hut in the Brandnertal
     - titel: Nature and mountain tours in the Rätikon
-      link: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
+      link: https://www.vorarlberg-alpenregion.at/brandnertal/en/our-diversity/active/hiking-mountaineering
       text: From easy alpine walks to summit and hut tours.
       bild: /assets/img/luenersee.jpg
       bild_motiv: Hiker with a backpack above Lake Lünersee in autumn
@@ -125,12 +125,12 @@ saison:
       bild_motiv: Child and adult skiing in powder snow
       bild_position: 86% 50%
     - titel: Tobogganing, winter hiking, cross-country skiing
-      link: https://www.vorarlberg-alpenregion.at/de/brandnertal/erlebnisse-im-winter.html
+      link: https://www.vorarlberg-alpenregion.at/brandnertal/en/our-diversity/active
       text: Quiet trails, crunching snow and free night tobogganing with the Guest Card.
       bild: /assets/img/winterwandern.jpg
       bild_motiv: Two hikers on the snowy path to the Schattenlagant hut
     - titel: Ski touring
-      link: https://www.vorarlberg-alpenregion.at/de/tours/faregg-tour-buerserberg.html
+      link: https://www.vorarlberg-alpenregion.at/brandnertal/en/our-diversity/active/ski-tours
       text: Untracked powder in the Rätikon for everyone who likes to earn their turns.
       bild: /assets/img/skitour.jpg
       bild_motiv: Ski tourers climbing in the Brandnertal
