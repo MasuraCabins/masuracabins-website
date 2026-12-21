@@ -17,6 +17,8 @@
       "paymentAccepted": "Überweisung, Bar",
       "address": {"@type": "PostalAddress", "streetAddress": "{{ site.adresse.strasse }}", "postalCode": "{{ site.adresse.plz }}", "addressLocality": "{{ site.adresse.ort }}", "addressRegion": "Vorarlberg", "addressCountry": "AT"},
       "containedInPlace": {"@type": "Place", "name": "Brandnertal, Vorarlberg"},
+      "geo": {"@type": "GeoCoordinates", "latitude": {{ site.geo.lat }}, "longitude": {{ site.geo.lng }}},
+      "hasMap": "https://www.google.com/maps/search/?api=1&query={{ site.geo.lat }},{{ site.geo.lng }}",
       "checkinTime": "16:00",
       "checkoutTime": "10:00",
       "petsAllowed": "{{ ldt.hund_ld }}",
