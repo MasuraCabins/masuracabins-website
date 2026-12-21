@@ -27,7 +27,7 @@ text: |
 
   Unsere Website liegt bei der World4You Internet Services GmbH auf Servern in Österreich. Bei jedem Aufruf speichert der Server automatisch technische Daten in Logfiles: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem sowie die Seite, von der du kommst.
 
-  Diese Daten brauchen wir, um die Website sicher und stabil zu betreiben und Angriffe abzuwehren (Art. 6 Abs. 1 lit. f DSGVO). Wir führen sie nicht mit anderen Daten zusammen. Die Logfiles werden nach kurzer Zeit automatisch gelöscht.
+  Diese Daten brauchen wir, um die Website sicher und stabil zu betreiben und Angriffe abzuwehren (Art. 6 Abs. 1 lit. f DSGVO). Wir führen sie nicht mit anderen Daten zusammen. Die Logfiles werden nur so lange aufbewahrt, wie es für den sicheren Betrieb und die Fehlersuche nötig ist, und danach von unserem Hoster automatisch gelöscht. Länger speichern wir sie nur, wenn sie zur Aufklärung eines konkreten Angriffs oder Sicherheitsvorfalls gebraucht werden.
 
   Schriftarten und Icons laden wir direkt von unserem eigenen Server. Dabei werden keine Daten an Google oder andere Anbieter übertragen.
 
