@@ -33,5 +33,5 @@ newsletter:
   formAction: ""
 matomo:
   # Statistik ohne Cookies (selbst gehostet bei World4You). Leer = kein Tracking eingebaut.
-  url: ""     # z. B. https://statistik.masuracabins.at/
-  siteId: ""  # Website-ID aus Matomo, meist 1
+  url: "https://statistik.masuracabins.at/"
+  siteId: "1"
