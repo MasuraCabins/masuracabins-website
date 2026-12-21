@@ -386,3 +386,8 @@ h1 em,h2 em{font-style:normal;color:var(--accent-2)}
   .reviews .rating-badges li.fav .laurel{width:56px;height:56px}
   .reviews .rating-badges li.fav strong{font-size:38px}
 }
+/* Datenschutz: Statistik-Widerspruch */
+.optout{border:1px solid var(--line);background:var(--soft);padding:18px 22px;margin:8px 0 24px}
+.optout label{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer}
+.optout input{width:20px;height:20px;accent-color:var(--accent)}
+.optout-status{margin:8px 0 0;color:var(--muted);font-size:.95em}

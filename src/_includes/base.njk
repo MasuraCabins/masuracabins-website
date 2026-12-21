@@ -46,9 +46,10 @@ var l=document.createElement('link');l.rel='preload';l.as='image';l.href=H[s][wi
   var _paq = window._paq = window._paq || [];
   _paq.push(['disableCookies']);
   _paq.push(['setDoNotTrack', true]);
-  _paq.push(['trackPageView']);
-  _paq.push(['enableLinkTracking']);
   (function() {
+    try { if (localStorage.getItem('mc-statistik') === 'aus') return; } catch (e) {}
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
     var u = "{{ site.matomo.url }}";
     _paq.push(['setTrackerUrl', u + 'matomo.php']);
     _paq.push(['setSiteId', '{{ site.matomo.siteId }}']);
