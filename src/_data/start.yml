@@ -146,8 +146,8 @@ buchungsleiste:
   zeile: Airbnb Gäste-Favorit · 4,99 aus 260 Bewertungen · Premium Gästekarte inklusive · ab {{PREIS_AB}} € pro Nacht
 bewertungen:
   titel: Was unsere Gäste *sagen.*
-  favorit_titel: Airbnb Gäste-Favorit
-  favorit_text: Top 5 % aller Unterkünfte
+  favorit_note: Top 5 %
+  favorit_text: Airbnb Gäste-Favorit
   airbnb_note: 4,99
   airbnb_text: 260 Bewertungen auf Airbnb
   google_note: 5,0

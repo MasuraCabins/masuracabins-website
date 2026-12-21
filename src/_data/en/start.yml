@@ -146,8 +146,8 @@ buchungsleiste:
   zeile: Airbnb Guest Favourite · 4.99 from 260 reviews · Premium Guest Card included · from €{{PREIS_AB}} per night
 bewertungen:
   titel: What our guests *say.*
-  favorit_titel: Airbnb Guest Favourite
-  favorit_text: Top 5 % of all homes
+  favorit_note: Top 5 %
+  favorit_text: Airbnb Guest Favourite
   airbnb_note: '4.99'
   airbnb_text: 260 reviews on Airbnb
   google_note: '5.0'
