@@ -92,8 +92,7 @@ saison:
   mehr_gebiete: '**Und für Abwechslung:** Silvretta Montafon und Ski Arlberg erreichst du in rund einer halben Stunde, perfekt für einen Tagesausflug.'
   tipp_sommer: '**Österreichs schönster Platz ganz in der Nähe:** Der Lünersee, Sieger bei „9 Plätze – 9 Schätze“, mit der Gästekarte inklusive Bergbahn.'
   mehr_button: Weitere Aktivitäten
-  mehr_sommer: https://www.vorarlberg-alpenregion.at/de/bergwelt/sommerurlaub-in-der-alpenregion-vorarlberg.html
-  mehr_winter: https://www.vorarlberg-alpenregion.at/de/winterwelt/outdoor-abenteuer-in-vorarlberg.html
+  mehr_link: https://www.vorarlberg-alpenregion.at/brandnertal/de/unsere-vielfalt/aktiv
   sommer:
     - titel: Wandern direkt ab der Cabin
       link: https://www.komoot.com/de-de/user/5120324804562

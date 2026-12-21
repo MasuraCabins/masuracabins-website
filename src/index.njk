@@ -120,8 +120,7 @@
   <div class="wrap section">
     <div class="row-between">
       <h2><span class="only-sommer">{{ s.saison.titel_sommer | mdi | safe }}</span><span class="only-winter">{{ s.saison.titel_winter | mdi | safe }}</span></h2>
-      <a class="btn btn-line only-sommer" href="{{ s.saison.mehr_sommer }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
-      <a class="btn btn-line only-winter" href="{{ s.saison.mehr_winter }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
+      <a class="btn btn-line mehr-oben" href="{{ s.saison.mehr_link }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
     </div>
     {% for key in ["sommer", "winter"] %}
     <div class="grid3 only-{{ key }}">
@@ -141,6 +140,7 @@
       <div class="masura-extra"><strong>{{ s.saison.skiticket.titel }}</strong><div class="prose muted">{{ s.saison.skiticket.text | md | safe }}</div></div>
       <div class="masura-extra"><strong>{{ s.saison.winter_extra.titel }}</strong><div class="prose muted">{{ s.saison.winter_extra.text | md | safe }}</div></div>
     </div>
+    <a class="btn btn-line mehr-unten" href="{{ s.saison.mehr_link }}" rel="noopener" target="_blank">{{ s.saison.mehr_button }}</a>
   </div>
 </section>
 

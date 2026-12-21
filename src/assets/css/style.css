@@ -395,3 +395,6 @@ h1 em,h2 em{font-style:normal;color:var(--accent-2)}
 .infos{max-width:var(--max)}
 .infos .acc .body{max-width:820px}
 .page-head .muted{max-width:820px}
+/* "Weitere Aktivitäten": Desktop in der Überschriftzeile, Handy am Ende des Abschnitts */
+.mehr-unten{display:none}
+@media (max-width:760px){.mehr-oben{display:none}.mehr-unten{display:inline-flex;margin-top:28px}}
