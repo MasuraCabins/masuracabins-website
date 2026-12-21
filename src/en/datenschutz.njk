@@ -1,12 +1,12 @@
 ---js
 { layout: "base.njk", lang: "en", permalink: "/en/datenschutz/", seo: { titel: "Privacy policy – Masura Cabins", beschreibung: "How Masura Cabins processes personal data on the website, when you book and during your stay." } }
 ---
-{%- set optout %}<div class="optout" id="statistik-optout"><label><input type="checkbox" id="statistik-check" checked> Besucherstatistik für diesen Browser zulassen</label><p class="optout-status" aria-live="polite"></p></div>
-<script>(function(){var c=document.getElementById('statistik-check'),p=document.querySelector('.optout-status');function aus(){try{return localStorage.getItem('mc-statistik')==='aus'}catch(e){return false}}function zeigen(){var a=aus();c.checked=!a;p.textContent=a?'Du wirst auf dieser Website nicht gezählt.':'Deine Besuche fließen anonym in die Statistik ein.'}c.addEventListener('change',function(){try{if(c.checked){localStorage.removeItem('mc-statistik')}else{localStorage.setItem('mc-statistik','aus');window._paq&&_paq.push(['requireConsent'])}}catch(e){}zeigen()});zeigen()})();</script>{% endset %}
+{%- set optout %}<div class="optout" id="statistik-optout"><label><input type="checkbox" id="statistik-check" checked> Allow visitor statistics for this browser</label><p class="optout-status" aria-live="polite"></p></div>
+<script>(function(){var c=document.getElementById('statistik-check'),p=document.querySelector('.optout-status');function aus(){try{return localStorage.getItem('mc-statistik')==='aus'}catch(e){return false}}function zeigen(){var a=aus();c.checked=!a;p.textContent=a?'You are not being counted on this website.':'Your visits are counted anonymously in our statistics.'}c.addEventListener('change',function(){try{if(c.checked){localStorage.removeItem('mc-statistik')}else{localStorage.setItem('mc-statistik','aus');window._paq&&_paq.push(['requireConsent'])}}catch(e){}zeigen()});zeigen()})();</script>{% endset %}
 <section class="wrap page-head legal"><h1>Privacy policy</h1>
-  <p class="muted">Our privacy policy is currently available in German only. Below you’ll find the German version, which is the binding one. If you have any questions about your data or want to exercise your rights, write to us at any time at {{ site.email }}.</p>
+  <p class="muted">This is an English translation of our privacy policy. In case of doubt, the <a href="/datenschutz/">German version</a> prevails.</p>
 </section>
-<section class="wrap legal prose" style="padding-bottom:var(--gap)" lang="de">
-  {{ datenschutz.text | md | replace('<p>[[statistik-optout]]</p>', optout) | safe }}
-  <p style="margin-top:32px">Stand: {{ datenschutz.stand }}</p>
+<section class="wrap legal prose" style="padding-bottom:var(--gap)">
+  {{ en.datenschutz.text | md | replace('<p>[[statistik-optout]]</p>', optout) | safe }}
+  <p style="margin-top:32px">Last updated: {{ en.datenschutz.stand }}</p>
 </section>
